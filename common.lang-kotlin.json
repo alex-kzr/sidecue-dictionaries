@@ -1,0 +1,574 @@
+{
+  "schemaVersion": "1",
+  "id": "common.lang-kotlin",
+  "name": "Kotlin: типы и корутины",
+  "description": "Практические термины языка, стандартных API и инструментов. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.kotlin",
+      "canonical": "Kotlin",
+      "aliases": [
+        "котлин",
+        "котлина",
+        "котлине"
+      ],
+      "description": "Язык программирования",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.null-safety",
+      "canonical": "null safety",
+      "aliases": [
+        "нал сейфти",
+        "нул сейфти",
+        "безопасность относительно null"
+      ],
+      "description": "Проверки типов, явно различающие допустимость null для значений.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "kotlin.nullable-type",
+      "canonical": "nullable type",
+      "aliases": [
+        "наллабл тайп",
+        "нуллабл тип",
+        "тип допускающий null"
+      ],
+      "description": "Тип с суффиксом ?, допускающий null наряду с обычными значениями.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.safe-call",
+      "canonical": "safe call",
+      "aliases": [
+        "сейф кол",
+        "безопасный вызов",
+        "оператор безопасного вызова"
+      ],
+      "description": "Оператор ?. с возвратом null при null у получателя.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.elvis-operator",
+      "canonical": "Elvis operator",
+      "aliases": [
+        "элвис оператор",
+        "оператор элвиса",
+        "оператор элвис"
+      ],
+      "description": "Выбор запасного выражения, когда основное выражение равно null.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.not-null-assertion",
+      "canonical": "not-null assertion",
+      "aliases": [
+        "нот нал ассершн",
+        "утверждение ненулевого значения",
+        "двойной восклицательный знак"
+      ],
+      "description": "Оператор !!, вызывающий исключение при null вместо обычного значения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "kotlin.smart-cast",
+      "canonical": "smart cast",
+      "aliases": [
+        "смарт каст",
+        "умное приведение",
+        "умное приведение типов",
+        "смарткаст"
+      ],
+      "description": "Уточнение типа компилятором после подходящей проверки при выполнении условий устойчивости.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.lateinit",
+      "canonical": "lateinit",
+      "aliases": [
+        "лейт инит",
+        "лэйтинит",
+        "отложенная инициализация свойства"
+      ],
+      "description": "Модификатор отложенной инициализации допустимого ненулевого изменяемого свойства.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "kotlin.lazy",
+      "canonical": "lazy",
+      "aliases": [
+        "лейзи котлин",
+        "котлин лэйзи",
+        "ленивая инициализация"
+      ],
+      "description": "Делегат вычисления и сохранения значения свойства при первом обращении.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.data-class",
+      "canonical": "data class",
+      "aliases": [
+        "дата класс котлин",
+        "котлин датакласс",
+        "класс данных",
+        "дата-класс"
+      ],
+      "description": "Класс с генерацией сравнения, копирования и разложения по свойствам конструктора.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.sealed-class",
+      "canonical": "sealed class",
+      "aliases": [
+        "силд класс котлин",
+        "запечатанный класс котлин",
+        "запечатанный класс",
+        "закрытая иерархия классов"
+      ],
+      "description": "Класс с ограниченными непосредственными наследниками в том же пакете и модуле.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.object-declaration",
+      "canonical": "object declaration",
+      "aliases": [
+        "обджект декларация",
+        "объявление объекта",
+        "объявление объекта котлин"
+      ],
+      "description": "Объявление именованного объекта с единственным экземпляром.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "kotlin.companion-object",
+      "canonical": "companion object",
+      "aliases": [
+        "компаньон обджект",
+        "объект компаньон",
+        "объект-компаньон",
+        "компаньон"
+      ],
+      "description": "Объект внутри класса для членов, доступных через имя класса.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.extension-function",
+      "canonical": "extension function",
+      "aliases": [
+        "экстеншн фанкшн",
+        "функция расширения",
+        "функция-расширение",
+        "расширение котлин"
+      ],
+      "description": "Функция с получателем, вызываемая как метод без изменения его класса.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.delegated-property",
+      "canonical": "delegated property",
+      "aliases": [
+        "делегейтед проперти",
+        "делегированное свойство",
+        "делегирование свойств"
+      ],
+      "description": "Свойство, передающее операции доступа объекту-делегату через by.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.inline-function",
+      "canonical": "inline function",
+      "aliases": [
+        "инлайн фанкшн",
+        "инлайн функция",
+        "встраиваемая функция",
+        "инлайн-функция"
+      ],
+      "description": "Функция, тело и допустимые лямбды которой компилятор встраивает в места вызова.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.reified-type",
+      "canonical": "reified type parameter",
+      "aliases": [
+        "реифайд тайп параметр",
+        "реифицированный параметр типа",
+        "овеществлённый параметр типа"
+      ],
+      "description": "Параметр inline-функции, доступный для операций с типом в её теле.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.declaration-variance",
+      "canonical": "declaration-site variance",
+      "aliases": [
+        "декларейшн сайт вэйрианс",
+        "вариантность объявления",
+        "вариантность в месте объявления"
+      ],
+      "description": "Объявление ковариантности out или контравариантности in у параметра типа.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "kotlin.star-projection",
+      "canonical": "star projection",
+      "aliases": [
+        "стар проджекшн",
+        "звёздная проекция",
+        "звездочная проекция"
+      ],
+      "description": "Безопасное представление неизвестного аргумента типа через *.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "kotlin.suspend",
+      "canonical": "suspend",
+      "aliases": [
+        "саспенд",
+        "суспенд",
+        "приостанавливаемая функция",
+        "саспенд функция"
+      ],
+      "description": "Модификатор функции, которая может приостанавливать корутину без блокировки потока.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.coroutine",
+      "canonical": "Coroutine",
+      "aliases": [
+        "корутина",
+        "сопрограмма",
+        "корутины"
+      ],
+      "description": "Лёгкая приостанавливаемая задача",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.kotlinx-coroutines",
+      "canonical": "kotlinx.coroutines",
+      "aliases": [
+        "котлин икс корутины",
+        "котлин экс корутайнс",
+        "библиотека корутин котлин"
+      ],
+      "description": "Библиотека Kotlin с построителями корутин, диспетчерами и асинхронными примитивами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.coroutine-scope",
+      "canonical": "CoroutineScope",
+      "aliases": [
+        "корутин скоуп",
+        "корутина скоуп",
+        "область видимости корутин",
+        "скоуп корутины"
+      ],
+      "description": "Интерфейс области запуска корутин, содержащей их контекст.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.coroutine-context",
+      "canonical": "CoroutineContext",
+      "aliases": [
+        "корутин контекст",
+        "корутина контекст",
+        "контекст корутины"
+      ],
+      "description": "Набор элементов контекста исполнения корутины, включая диспетчер и Job.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.job",
+      "canonical": "Job",
+      "aliases": [
+        "джоб котлин",
+        "котлин джоб",
+        "задача корутины"
+      ],
+      "description": "Дескриптор жизненного цикла корутины с состояниями завершения и отмены.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.supervisor-job",
+      "canonical": "SupervisorJob",
+      "aliases": [
+        "супервайзер джоб",
+        "супервизор джоб",
+        "супервизор задач"
+      ],
+      "description": "Job, допускающий независимые ошибки дочерних корутин.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.deferred",
+      "canonical": "Deferred",
+      "aliases": [
+        "диферд",
+        "деферред котлин",
+        "отложенный результат корутины"
+      ],
+      "description": "Job с асинхронным результатом, получаемым через await.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.launch",
+      "canonical": "launch",
+      "aliases": [
+        "лонч котлин",
+        "котлин лаунч",
+        "запуск корутины"
+      ],
+      "description": "Построитель корутины без возвращаемого результата, выдающий Job.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.async",
+      "canonical": "Kotlin async",
+      "aliases": [
+        "котлин асинк",
+        "котлин эйсинк",
+        "асинхронный запуск корутины с результатом"
+      ],
+      "description": "Построитель корутины с возвращаемым через Deferred результатом.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.with-context",
+      "canonical": "withContext",
+      "aliases": [
+        "виз контекст",
+        "вит контекст",
+        "переключение контекста корутины"
+      ],
+      "description": "Выполнение приостанавливаемого блока в дополненном контексте с ожиданием результата.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.dispatchers-io",
+      "canonical": "Dispatchers.IO",
+      "aliases": [
+        "диспетчерс ай о",
+        "диспетчеры ай о",
+        "диспетчер ввода-вывода"
+      ],
+      "description": "Диспетчер для переноса блокирующих операций ввода-вывода на рабочие потоки.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.dispatchers-default",
+      "canonical": "Dispatchers.Default",
+      "aliases": [
+        "диспетчерс дефолт",
+        "диспетчеры дефолт",
+        "диспетчер по умолчанию"
+      ],
+      "description": "Диспетчер общего назначения для вычислительной работы корутин.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.coroutine-scope-builder",
+      "canonical": "coroutineScope()",
+      "aliases": [
+        "корутин скоуп билдер",
+        "функция корутин скоуп",
+        "билдер области корутин"
+      ],
+      "description": "Создание области корутин, ожидающей завершения своего блока и дочерних корутин.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.supervisor-scope",
+      "canonical": "supervisorScope",
+      "aliases": [
+        "супервайзер скоуп",
+        "супервизор скоуп",
+        "область супервизора"
+      ],
+      "description": "Область корутин с независимой обработкой ошибок дочерних задач.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.structured-concurrency",
+      "canonical": "structured concurrency",
+      "aliases": [
+        "стракчерд конкарренси",
+        "структурированная конкурентность",
+        "структурированный параллелизм"
+      ],
+      "description": "Организация корутин в иерархию с согласованным жизненным циклом.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.cancellation",
+      "canonical": "coroutine cancellation",
+      "aliases": [
+        "корутин кэнселлейшн",
+        "отмена корутины котлин",
+        "отмена корутины"
+      ],
+      "description": "Кооперативное прекращение корутины через отмену её Job.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.flow",
+      "canonical": "Flow",
+      "aliases": [
+        "флоу котлин",
+        "котлин флоу",
+        "асинхронный поток данных",
+        "флоу в котлине"
+      ],
+      "description": "Интерфейс асинхронной последовательности значений с приостанавливаемым сбором.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.flow-of",
+      "canonical": "flowOf",
+      "aliases": [
+        "флоу оф",
+        "флоуоф",
+        "поток из значений"
+      ],
+      "description": "Создание Flow, последовательно выдающего заданные значения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "kotlin.flow-builder",
+      "canonical": "flow()",
+      "aliases": [
+        "флоу билдер",
+        "флоу построитель",
+        "построитель потока"
+      ],
+      "description": "Построитель холодного Flow с выдачей значений через emit.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.state-flow",
+      "canonical": "StateFlow",
+      "aliases": [
+        "стейт флоу",
+        "стейтфлоу",
+        "поток состояния"
+      ],
+      "description": "Горячий Flow текущего состояния, доступного через value.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "kotlin.shared-flow",
+      "canonical": "SharedFlow",
+      "aliases": [
+        "шэрд флоу",
+        "шердфлоу",
+        "общий поток",
+        "шаред флоу"
+      ],
+      "description": "Горячий Flow для рассылки значений подписчикам с настраиваемым повтором.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.mutable-state-flow",
+      "canonical": "MutableStateFlow",
+      "aliases": [
+        "мьютабл стейт флоу",
+        "мутабл стейтфлоу",
+        "изменяемый поток состояния"
+      ],
+      "description": "Изменяемый StateFlow с обновлением текущего значения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.channel",
+      "canonical": "Channel",
+      "aliases": [
+        "чаннел котлин",
+        "котлин ченнел",
+        "канал корутин",
+        "канал котлин"
+      ],
+      "description": "Асинхронный канал передачи значений между корутинами через send и receive.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "kotlin.sequence",
+      "canonical": "Sequence",
+      "aliases": [
+        "сиквенс котлин",
+        "котлин секвенс",
+        "последовательность котлин"
+      ],
+      "description": "Ленивая последовательность, обрабатывающая элементы по мере запроса.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "kotlin.scope-functions",
+      "canonical": "scope functions",
+      "aliases": [
+        "скоуп фанкшнс",
+        "функции области котлин",
+        "функции области видимости"
+      ],
+      "description": "Функции let, run, with, apply и also для работы с объектом внутри блока.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "kotlin.type-alias",
+      "canonical": "typealias",
+      "aliases": [
+        "тайп элиас",
+        "тайпалиас",
+        "псевдоним типа"
+      ],
+      "description": "Дополнительное имя существующего типа, не создающее нового типа.",
+      "enabled": true,
+      "priority": 75
+    }
+  ],
+  "projectId": null
+}

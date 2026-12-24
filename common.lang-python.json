@@ -1,0 +1,568 @@
+{
+  "schemaVersion": "1",
+  "id": "common.lang-python",
+  "name": "Python: язык и стандартная библиотека",
+  "description": "Практические термины языка, стандартных API и инструментов. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.python",
+      "canonical": "Python",
+      "aliases": [
+        "питон",
+        "пайтон",
+        "питона",
+        "питоне",
+        "пайтоне"
+      ],
+      "description": "Язык программирования.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.cpython",
+      "canonical": "CPython",
+      "aliases": [
+        "си питон",
+        "си пайтон",
+        "сипитон"
+      ],
+      "description": "Реализация Python, исполняющая скомпилированный из исходного кода байткод.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.asyncio",
+      "canonical": "asyncio",
+      "aliases": [
+        "асинкио",
+        "асинк ай о",
+        "асинсио",
+        "асинк ио"
+      ],
+      "description": "Стандартная библиотека конкурентного исполнения с синтаксисом async и await.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "python.asyncio-run",
+      "canonical": "asyncio.run",
+      "aliases": [
+        "асинкио ран",
+        "асинк ай о ран",
+        "запуск цикла событий асинкио"
+      ],
+      "description": "Запуск асинхронной точки входа с управлением циклом событий.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.create-task",
+      "canonical": "asyncio.create_task",
+      "aliases": [
+        "асинкио криэйт таск",
+        "асинкио создать таск",
+        "создание задачи асинкио"
+      ],
+      "description": "Планирование корутины как задачи в работающем цикле событий.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.task",
+      "canonical": "asyncio.Task",
+      "aliases": [
+        "асинкио таск",
+        "задача асинкио"
+      ],
+      "description": "Объект, управляющий исполнением корутины и её результатом.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.task-group",
+      "canonical": "asyncio.TaskGroup",
+      "aliases": [
+        "асинкио таск груп",
+        "асинкио группа задач",
+        "группа задач асинкио"
+      ],
+      "description": "Контекстный менеджер совместного жизненного цикла группы асинхронных задач.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.gather",
+      "canonical": "asyncio.gather",
+      "aliases": [
+        "асинкио гэзер",
+        "асинкио газер",
+        "сбор результатов корутин"
+      ],
+      "description": "Совместное ожидание нескольких awaitable с упорядоченным списком результатов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.cancelled-error",
+      "canonical": "asyncio.CancelledError",
+      "aliases": [
+        "асинкио кэнселд эррор",
+        "асинкио канселд эррор",
+        "исключение отмены задачи"
+      ],
+      "description": "Исключение, сообщающее об отмене асинхронной задачи.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.future",
+      "canonical": "asyncio.Future",
+      "aliases": [
+        "асинкио фьючер",
+        "фьюча асинкио"
+      ],
+      "description": "Объект будущего результата, связывающий обратные вызовы с асинхронным ожиданием.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.async-def",
+      "canonical": "async def",
+      "aliases": [
+        "асинк деф",
+        "эйсинк деф",
+        "асинхронная функция питона"
+      ],
+      "description": "Объявление корутинной функции или асинхронного генератора.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.await",
+      "canonical": "Python await",
+      "aliases": [
+        "питон авейт",
+        "пайтон эвейт",
+        "ожидание корутины",
+        "авейт"
+      ],
+      "description": "Выражение ожидания объекта awaitable внутри корутинной функции.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.venv",
+      "canonical": "venv",
+      "aliases": [
+        "венв",
+        "ви энв",
+        "виртуальное окружение",
+        "венва",
+        "виртуальное окружение питона"
+      ],
+      "description": "Модуль создания изолированных окружений Python с отдельными установленными пакетами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.pip",
+      "canonical": "pip",
+      "aliases": [
+        "пип",
+        "пип пакет менеджер",
+        "менеджер пакетов питона"
+      ],
+      "description": "Инструмент установки пакетов Python из индексов и других источников.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.pyproject-toml",
+      "canonical": "pyproject.toml",
+      "aliases": [
+        "пай проджект томл",
+        "пайпроджект томл",
+        "пайпроджект томэль"
+      ],
+      "description": "Файл метаданных проекта, требований сборки и настроек инструментов Python.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.wheel",
+      "canonical": "wheel",
+      "aliases": [
+        "вил",
+        "уил",
+        "вил пакет",
+        "колесо питона"
+      ],
+      "description": "Формат готового к установке дистрибутива Python с расширением whl.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.generator",
+      "canonical": "generator",
+      "aliases": [
+        "дженерейтор",
+        "генератор питон",
+        "генератор питона"
+      ],
+      "description": "Итератор, выдающий значения по мере исполнения генераторной функции.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.yield",
+      "canonical": "yield",
+      "aliases": [
+        "йилд",
+        "илд питон",
+        "оператор йелд",
+        "йелд"
+      ],
+      "description": "Выражение выдачи значения с приостановкой исполнения генератора.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.yield-from",
+      "canonical": "yield from",
+      "aliases": [
+        "йилд фром",
+        "илд фром",
+        "йелд фром",
+        "делегирование генератору"
+      ],
+      "description": "Делегирование выдачи значений и протокола генератора другому итерируемому объекту.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.iterator",
+      "canonical": "Python iterator",
+      "aliases": [
+        "питон итератор",
+        "пайтон итератор",
+        "итератор питона"
+      ],
+      "description": "Объект протокола последовательного получения элементов через __next__.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.decorator",
+      "canonical": "decorator",
+      "aliases": [
+        "декорейтор",
+        "декоратор питон",
+        "декоратор",
+        "декораторы"
+      ],
+      "description": "Преобразование функции или класса при объявлении с использованием синтаксиса @.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.context-manager",
+      "canonical": "context manager",
+      "aliases": [
+        "контекст менеджер",
+        "контекстный менеджер питон",
+        "менеджер контекста",
+        "контекстный менеджер"
+      ],
+      "description": "Объект, управляющий входом и выходом из блока with.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.contextmanager",
+      "canonical": "contextlib.contextmanager",
+      "aliases": [
+        "контекст либ контекст менеджер",
+        "декоратор менеджера контекста"
+      ],
+      "description": "Декоратор создания контекстного менеджера из генераторной функции.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.dataclass",
+      "canonical": "dataclass",
+      "aliases": [
+        "дата класс питон",
+        "датакласс питон",
+        "датакласс",
+        "класс данных питона"
+      ],
+      "description": "Декоратор генерации методов класса по аннотированным полям.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.dataclasses-field",
+      "canonical": "dataclasses.field",
+      "aliases": [
+        "дата классы филд",
+        "датаклассы филд",
+        "поле датакласса"
+      ],
+      "description": "Настройка поля dataclass, включая фабрику значения по умолчанию.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.typing",
+      "canonical": "typing",
+      "aliases": [
+        "тайпинг",
+        "модуль типизации"
+      ],
+      "description": "Модуль средств аннотирования типов для анализаторов и инструментов Python.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "python.type-hints",
+      "canonical": "type hints",
+      "aliases": [
+        "тайп хинтс",
+        "тайп хинты",
+        "подсказки типов",
+        "аннотации типов"
+      ],
+      "description": "Аннотации ожидаемых типов, обычно проверяемые отдельным статическим анализатором.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.protocol",
+      "canonical": "typing.Protocol",
+      "aliases": [
+        "тайпинг протокол",
+        "тайпинг протокол класс",
+        "протокол типизации"
+      ],
+      "description": "Базовый класс структурных интерфейсов для статической проверки типов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.typed-dict",
+      "canonical": "typing.TypedDict",
+      "aliases": [
+        "тайпинг тайпд дикт",
+        "тайпинг типизированный словарь",
+        "типизированный словарь"
+      ],
+      "description": "Описание словаря с заданными ключами и типами значений для анализатора.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.type-var",
+      "canonical": "typing.TypeVar",
+      "aliases": [
+        "тайпинг тайп вар",
+        "тайпинг тайпвар",
+        "переменная типа"
+      ],
+      "description": "Переменная типа для определения обобщённых интерфейсов и функций.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.generic",
+      "canonical": "typing.Generic",
+      "aliases": [
+        "тайпинг дженерик",
+        "тайпинг генерик",
+        "обобщённый класс питона"
+      ],
+      "description": "Базовый класс объявления обобщённых классов с параметрами типов.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.annotated",
+      "canonical": "typing.Annotated",
+      "aliases": [
+        "тайпинг аннотейтед",
+        "тайпинг аннотированный",
+        "аннотированный тип"
+      ],
+      "description": "Аннотация типа с дополнительными метаданными для инструментов.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.list-comprehension",
+      "canonical": "list comprehension",
+      "aliases": [
+        "лист компрехеншен",
+        "списковое включение",
+        "генератор списка",
+        "списковое выражение"
+      ],
+      "description": "Создание списка выражением с перебором элементов и необязательным условием.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.dict-comprehension",
+      "canonical": "dict comprehension",
+      "aliases": [
+        "дикт компрехеншен",
+        "словарное включение",
+        "генератор словаря",
+        "словарное выражение"
+      ],
+      "description": "Создание словаря выражением, вычисляющим ключи и значения при переборе.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.f-string",
+      "canonical": "f-string",
+      "aliases": [
+        "эф стринг",
+        "эф строка",
+        "эф-строка",
+        "форматированная строка"
+      ],
+      "description": "Строковый литерал с вычисляемыми выражениями и форматированием внутри фигурных скобок.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "python.unpacking",
+      "canonical": "unpacking",
+      "aliases": [
+        "анпакинг",
+        "распаковка питон",
+        "распаковка",
+        "распаковка последовательности"
+      ],
+      "description": "Разворачивание элементов последовательности или отображения в присваивании либо вызове.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.positional-only",
+      "canonical": "positional-only parameter",
+      "aliases": [
+        "позишнл онли параметр",
+        "только позиционный параметр",
+        "исключительно позиционный параметр"
+      ],
+      "description": "Параметр до разделителя /, передаваемый исключительно по позиции.",
+      "enabled": true,
+      "priority": 65
+    },
+    {
+      "id": "python.keyword-only",
+      "canonical": "keyword-only parameter",
+      "aliases": [
+        "киворд онли параметр",
+        "только именованный параметр",
+        "исключительно именованный параметр"
+      ],
+      "description": "Параметр после *, передаваемый исключительно по имени.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "python.slots",
+      "canonical": "__slots__",
+      "aliases": [
+        "слотс",
+        "дандер слотс",
+        "слоты класса"
+      ],
+      "description": "Объявление набора слотов экземпляра, влияющее на хранение его атрибутов.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "python.descriptor",
+      "canonical": "descriptor",
+      "aliases": [
+        "дескриптор питон",
+        "пайтон дескриптор",
+        "дескриптор атрибута"
+      ],
+      "description": "Объект, управляющий доступом к атрибуту через методы протокола дескрипторов.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.property",
+      "canonical": "property",
+      "aliases": [
+        "проперти питон",
+        "пайтон проперти",
+        "свойство питона"
+      ],
+      "description": "Встроенное средство определения вычисляемого атрибута с геттером и необязательным сеттером.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "python.classmethod",
+      "canonical": "classmethod",
+      "aliases": [
+        "класс метод питон",
+        "пайтон классметод",
+        "метод класса",
+        "классметод"
+      ],
+      "description": "Декоратор метода, получающего класс первым аргументом.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.staticmethod",
+      "canonical": "staticmethod",
+      "aliases": [
+        "статик метод питон",
+        "пайтон статикметод",
+        "статический метод",
+        "статикметод"
+      ],
+      "description": "Декоратор метода без неявной передачи экземпляра или класса.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "python.lru-cache",
+      "canonical": "functools.lru_cache",
+      "aliases": [
+        "фанктулз эл ар ю кэш",
+        "фанктулс лру кэш",
+        "лру кеш",
+        "кэширование с вытеснением давно неиспользуемых элементов"
+      ],
+      "description": "Декоратор кэширования результатов функции с вытеснением давно неиспользованных записей.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "python.gil",
+      "canonical": "GIL",
+      "aliases": [
+        "джил",
+        "джи ай эл",
+        "глобальная блокировка интерпретатора",
+        "гил"
+      ],
+      "description": "Блокировка некоторых сборок CPython, ограничивающая одновременное исполнение байткода потоками.",
+      "enabled": true,
+      "priority": 80
+    }
+  ],
+  "projectId": null
+}

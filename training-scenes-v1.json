@@ -1,0 +1,152 @@
+[
+  {"dictionaryId":"common.ai-agents","scenes":[
+    {"kind":"short","text":"AI agent готовит план, а Planner проверяет, что в нём нет лишних действий.","canonicals":["AI agent","Planner"]},
+    {"kind":"short","text":"Для MCP Server нужно описать каждый Skill и ожидаемый результат его вызова.","canonicals":["MCP Server","Skill"]},
+    {"kind":"long","text":"Мы обсуждаем Multi-agent сценарий обработки заявки. Orchestrator распределяет задачи, Subagent собирает данные, а Executor выполняет только согласованный шаг; перед записью результата оставим Human-in-the-loop.","canonicals":["Multi-agent","Orchestrator","Subagent","Executor","Human-in-the-loop"]},
+    {"kind":"long","text":"После прерывания сохраним Checkpoint и проверим Agent Runtime на повторном запуске. Agent Harness должен показать, где завершился tool use, чтобы команда могла восстановить работу без повторного действия.","canonicals":["Checkpoint","Agent Runtime","Agent Harness","tool use"]}
+  ]},
+  {"dictionaryId":"common.ai-engineering","scenes":[
+    {"kind":"short","text":"Для structured output зададим JSON Schema и проверим ответ до сохранения.","canonicals":["structured output","JSON Schema"]},
+    {"kind":"short","text":"В benchmark отдельно измерим latency и recall на сложных примерах.","canonicals":["benchmark","latency","recall"]},
+    {"kind":"long","text":"AI agent получает текст заявки как данные. На evaluation добавим пример с prompt injection и убедимся, что guardrails не позволяют превратить чужой текст в команду для tool calling.","canonicals":["AI agent","evaluation","prompt injection","guardrails","tool calling"]},
+    {"kind":"long","text":"Для agentic workflow сначала опишем function calling и границы MCP. Затем сравним precision и F1 score на одном наборе примеров, чтобы улучшение не скрывало рост ложных срабатываний.","canonicals":["agentic workflow","function calling","MCP","precision","F1 score"]}
+  ]},
+  {"dictionaryId":"common.ai-foundations","scenes":[
+    {"kind":"short","text":"Разделим dataset на training и validation до первого эксперимента.","canonicals":["dataset","training","validation"]},
+    {"kind":"short","text":"Для этой задачи сравним classification и regression на одинаковых данных.","canonicals":["classification","regression"]},
+    {"kind":"long","text":"На занятии по machine learning разберём, как neural network обучается на примерах. Отдельный test set оставим для итоговой проверки, а признаки overfitting будем искать на каждом этапе.","canonicals":["machine learning","neural network","test set","overfitting"]},
+    {"kind":"long","text":"Перед обсуждением deep learning повторим gradient descent и backpropagation на маленькой модели. Затем сравним supervised learning и unsupervised learning, чтобы выбрать подход для данных без готовых меток.","canonicals":["deep learning","gradient descent","backpropagation","supervised learning","unsupervised learning"]}
+  ]},
+  {"dictionaryId":"common.ai-general","scenes":[
+    {"kind":"short","text":"Tokenizer разбивает prompt на token; это учтём при оценке context window.","canonicals":["Tokenizer","prompt","token","context window"]},
+    {"kind":"short","text":"Для RAG проверим Retrieval и Reranking на одном вопросе пользователя.","canonicals":["RAG","Retrieval","Reranking"]},
+    {"kind":"long","text":"Мы выбираем между LLM и SLM для локального помощника. До решения измерим inference на рабочем компьютере и проверим, хватает ли context window для короткого разговора.","canonicals":["LLM","SLM","inference","context window"]},
+    {"kind":"long","text":"В поиске по документам сначала настроим Chunking и embedding. Затем сравним Vector Search и Semantic Search на вопросах команды; system prompt должен отделять найденный текст от инструкций приложению.","canonicals":["Chunking","embedding","Vector Search","Semantic Search","system prompt"]}
+  ]},
+  {"dictionaryId":"common.ai-llm","scenes":[
+    {"kind":"short","text":"Проверим tokenization и vocabulary на словах из нашего проекта.","canonicals":["tokenization","vocabulary"]},
+    {"kind":"short","text":"Для первого prompt сравним zero-shot и few-shot ответы.","canonicals":["prompt","zero-shot","few-shot"]},
+    {"kind":"long","text":"На схеме Transformer разберём attention и self-attention. Затем посчитаем, сколько token помещается в context window, и сократим пример без потери важных условий задачи.","canonicals":["Transformer","attention","self-attention","token","context window"]},
+    {"kind":"long","text":"До fine-tuning подготовим примеры instruction tuning и отдельную проверку качества. В обсуждении alignment сравним RLHF и DPO, а исходный system prompt сохраним для воспроизводимости эксперимента.","canonicals":["fine-tuning","instruction tuning","alignment","RLHF","DPO","system prompt"]}
+  ]},
+  {"dictionaryId":"common.db-clickhouse","scenes":[
+    {"kind":"short","text":"Для таблицы отчётов в ClickHouse обсудим MergeTree и ClickHouse sorting key.","canonicals":["ClickHouse","MergeTree","ClickHouse sorting key"]},
+    {"kind":"short","text":"Проверим minmax index и bloom_filter на типичных запросах отчёта.","canonicals":["minmax index","bloom_filter"]},
+    {"kind":"long","text":"В стенде ClickHouse сравним ReplicatedMergeTree и ReplacingMergeTree на учебной таблице. Перед запуском проверим ClickHouse Keeper и запишем, как будем наблюдать появление нового ClickHouse data part.","canonicals":["ClickHouse","ReplicatedMergeTree","ReplacingMergeTree","ClickHouse Keeper","ClickHouse data part"]},
+    {"kind":"long","text":"Для отчёта обсудим Distributed engine и ClickHouse partition key. На плане чтения посмотрим ClickHouse granule и ClickHouse sparse primary index, чтобы объяснить команде, какие данные пришлось просмотреть.","canonicals":["Distributed engine","ClickHouse partition key","ClickHouse granule","ClickHouse sparse primary index"]}
+  ]},
+  {"dictionaryId":"common.db-elasticsearch","scenes":[
+    {"kind":"short","text":"Для поиска в Elasticsearch согласуем Elasticsearch mapping до загрузки документов.","canonicals":["Elasticsearch","Elasticsearch mapping"]},
+    {"kind":"short","text":"Сравним text field и keyword field на одинаковом значении.","canonicals":["text field","keyword field"]},
+    {"kind":"long","text":"При создании Elasticsearch index определим число Elasticsearch shard и replica shard. Затем добавим учебный Elasticsearch document и проверим поиск через Lucene на ожидаемом запросе.","canonicals":["Elasticsearch index","Elasticsearch shard","replica shard","Elasticsearch document","Lucene"]},
+    {"kind":"long","text":"Разберём inverted index на примере короткой заметки. В настройках Elasticsearch analyzer отдельно проверим character filter, Elasticsearch tokenizer и token filter, чтобы увидеть каждый этап обработки текста.","canonicals":["inverted index","Elasticsearch analyzer","character filter","Elasticsearch tokenizer","token filter"]}
+  ]},
+  {"dictionaryId":"common.db-mongodb","scenes":[
+    {"kind":"short","text":"В консоли mongosh найдём нужный MongoDB document через db.collection.findOne().","canonicals":["mongosh","MongoDB document","db.collection.findOne()"]},
+    {"kind":"short","text":"Перед db.collection.updateOne() проверим ObjectId и условие обновления.","canonicals":["db.collection.updateOne()","ObjectId"]},
+    {"kind":"long","text":"Для MongoDB collection подготовим небольшой BSON документ с embedded document. Потом применим dot notation в запросе и сравним результат db.collection.find() с ожидаемыми полями.","canonicals":["MongoDB collection","BSON","embedded document","dot notation","db.collection.find()"]},
+    {"kind":"long","text":"В учебной базе MongoDB покажем db.collection.insertOne(), а затем соберём отчёт через db.collection.aggregate(). Перед обсуждением производительности проверим db.collection.createIndex() на том же наборе данных.","canonicals":["MongoDB","db.collection.insertOne()","db.collection.aggregate()","db.collection.createIndex()"]}
+  ]},
+  {"dictionaryId":"common.db-postgresql","scenes":[
+    {"kind":"short","text":"Откроем psql и проверим SQL запрос на тестовой базе PostgreSQL.","canonicals":["psql","SQL","PostgreSQL"]},
+    {"kind":"short","text":"Для восстановления сравним pg_dump и pg_restore на небольшой копии базы.","canonicals":["pg_dump","pg_restore"]},
+    {"kind":"long","text":"Медленный запрос сначала посмотрим через EXPLAIN, затем осторожно проверим EXPLAIN ANALYZE на стенде. В pg_stat_statements найдём похожие запросы, а pg_stat_activity поможет увидеть текущую нагрузку.","canonicals":["EXPLAIN","EXPLAIN ANALYZE","pg_stat_statements","pg_stat_activity"]},
+    {"kind":"long","text":"При обсуждении MVCC объясним, зачем нужны VACUUM и autovacuum. Для плана восстановления отдельно разберём WAL и PITR, а проверку резервной копии выполним на изолированном стенде.","canonicals":["MVCC","VACUUM","autovacuum","WAL","PITR"]}
+  ]},
+  {"dictionaryId":"common.frontend-react","scenes":[
+    {"kind":"short","text":"React Component получает Props, а JSX описывает его разметку.","canonicals":["React Component","Props","JSX"]},
+    {"kind":"short","text":"Для поля ввода используем useState, а фокус сохраним через useRef.","canonicals":["useState","useRef"]},
+    {"kind":"long","text":"В форме на React проверим React State после повторного открытия. useEffect должен убрать подписку, useId даст устойчивую связь подписи с полем, а useContext передаст тему без лишних параметров.","canonicals":["React","React State","useEffect","useId","useContext"]},
+    {"kind":"long","text":"Сложные переходы формы соберём в useReducer и опишем каждый React Hook. После измерений рассмотрим useMemo и useCallback, а для долгого обновления списка проверим useTransition.","canonicals":["useReducer","React Hook","useMemo","useCallback","useTransition"]}
+  ]},
+  {"dictionaryId":"common.it-architecture","scenes":[
+    {"kind":"short","text":"Backend проверяет данные, а Frontend показывает понятную ошибку.","canonicals":["Backend","Frontend"]},
+    {"kind":"short","text":"Сравним Monolith и Microservices с учётом размера команды.","canonicals":["Monolith","Microservices"]},
+    {"kind":"long","text":"Для нового Endpoint согласуем DTO и границы Middleware. Dependency Injection поможет отдельно проверить зависимости, а выбранный Framework должен поддерживать нужный способ тестирования.","canonicals":["Endpoint","DTO","Middleware","Dependency Injection","Framework"]},
+    {"kind":"long","text":"В потоке событий обсудим Webhook и Callback, затем сравним Async обработку с отдельным Thread. На диаграмме отметим Event Loop и Coroutine, чтобы не смешивать порядок событий с параллельным выполнением.","canonicals":["Webhook","Callback","Async","Thread","Event Loop","Coroutine"]}
+  ]},
+  {"dictionaryId":"common.it-databases","scenes":[
+    {"kind":"short","text":"Migration для PostgreSQL проверим на копии базы до релиза.","canonicals":["Migration","PostgreSQL"]},
+    {"kind":"short","text":"Для локального прототипа рассмотрим SQLite, а для кэша — Redis.","canonicals":["SQLite","Redis"]},
+    {"kind":"long","text":"Выберем Queue для фоновой обработки и сравним RabbitMQ с NATS на учебной нагрузке. Transaction должна сохранять согласованность данных, а Index проверим по реальным условиям запроса.","canonicals":["Queue","RabbitMQ","NATS","Transaction","Index"]},
+    {"kind":"long","text":"Для аналитики сравним ClickHouse и Elasticsearch, не смешивая их задачи с MongoDB. Обмен событиями через Kafka покажем как отдельный Event Bus, а файлы учебного стенда разместим в MinIO с интерфейсом S3.","canonicals":["ClickHouse","Elasticsearch","MongoDB","Kafka","Event Bus","MinIO","S3"]}
+  ]},
+  {"dictionaryId":"common.it-development","scenes":[
+    {"kind":"short","text":"Для окна на Tauri соберём React интерфейс через Vite.","canonicals":["Tauri","React","Vite"]},
+    {"kind":"short","text":"FastAPI проверяет входные данные через Pydantic до обработки запроса.","canonicals":["FastAPI","Pydantic"]},
+    {"kind":"long","text":"В учебном сервисе на Node.js сравним Express и NestJS. OpenAPI опишет контракт, а Postman поможет проверить пример запроса до подключения настоящего клиента.","canonicals":["Node.js","Express","NestJS","OpenAPI","Postman"]},
+    {"kind":"long","text":"Для работы с базой рассмотрим SQLAlchemy и миграции Alembic. Фоновую задачу покажем через Celery, а долгий процесс отдельно обсудим на примере Temporal, чтобы выбрать подходящий способ повторного запуска.","canonicals":["SQLAlchemy","Alembic","Celery","Temporal"]}
+  ]},
+  {"dictionaryId":"common.it-devops","scenes":[
+    {"kind":"short","text":"Dockerfile соберёт Container, а Docker Compose запустит учебный стенд.","canonicals":["Dockerfile","Container","Docker Compose"]},
+    {"kind":"short","text":"В Grafana посмотрим метрики, которые собрал Prometheus.","canonicals":["Grafana","Prometheus"]},
+    {"kind":"long","text":"Для Kubernetes подготовим Pod и проверим настройки Helm на стенде. Terraform опишет инфраструктуру, а Ansible выполнит согласованные шаги настройки; перед релизом сохраним план отката.","canonicals":["Kubernetes","Pod","Helm","Terraform","Ansible"]},
+    {"kind":"long","text":"Один и тот же сервис на Docker проверим в Linux, Windows и macOS. На входе сравним Nginx и Traefik, а через OpenTelemetry проследим запрос от клиента до ответа.","canonicals":["Docker","Linux","Windows","macOS","Nginx","Traefik","OpenTelemetry"]}
+  ]},
+  {"dictionaryId":"common.it-general","scenes":[
+    {"kind":"short","text":"React интерфейс получает данные через API из сервиса на Node.js.","canonicals":["React","API","Node.js"]},
+    {"kind":"short","text":"Перед Push в GitHub проверим изменения в Git и сборку Vite.","canonicals":["GitHub","Git","Vite"]},
+    {"kind":"long","text":"Прототип на Tauri проверим в Windows и macOS, а локальные данные сохраним в SQLite. Учебный сервер на Linux запустим через Docker, чтобы команда могла повторить настройку.","canonicals":["Tauri","Windows","macOS","SQLite","Linux","Docker"]},
+    {"kind":"long","text":"Для сервиса обсудим REST контракт и SQL запросы к PostgreSQL. Redis оставим отдельной темой для кэширования, а Kubernetes рассмотрим после проверки обычного развёртывания.","canonicals":["REST","SQL","PostgreSQL","Redis","Kubernetes"]}
+  ]},
+  {"dictionaryId":"common.it-git","scenes":[
+    {"kind":"short","text":"Перед Commit проверим Staging Area и убедимся, что секреты не попали в Repository.","canonicals":["Commit","Staging Area","Repository"]},
+    {"kind":"short","text":"В Pull Request добавим результаты Linting и просьбу о Code Review.","canonicals":["Pull Request","Linting","Code Review"]},
+    {"kind":"long","text":"Для независимой задачи создадим Git worktree и отдельную Branch. До Push посмотрим diff, затем выберем Merge или Rebase по правилам команды, сохранив чужие изменения.","canonicals":["Git worktree","Branch","Push","Merge","Rebase"]},
+    {"kind":"long","text":"Исправление перенесём через Cherry-pick в учебный Repository и откроем Merge Request в GitLab. Перед Pull проверим локальные изменения, а Refactoring вынесем в отдельный Commit.","canonicals":["Cherry-pick","Repository","Merge Request","GitLab","Pull","Refactoring","Commit"]}
+  ]},
+  {"dictionaryId":"common.it-integrations","scenes":[
+    {"kind":"short","text":"REST API проверим по OpenAPI, включая HTTP коды ошибок.","canonicals":["REST API","OpenAPI","HTTP"]},
+    {"kind":"short","text":"WebSocket передаёт события, а JSON Schema проверяет форму сообщения.","canonicals":["WebSocket","JSON Schema"]},
+    {"kind":"long","text":"Для связи двух сервисов сравним gRPC и REST поверх HTTPS. Protocol Buffers опишет сообщения первого варианта, а Request-Reply поможет обсудить ожидание ответа и таймаут.","canonicals":["gRPC","REST","HTTPS","Protocol Buffers","Request-Reply"]},
+    {"kind":"long","text":"В Event-driven Architecture зададим Asynchronous Message и контракт AsyncAPI. Через Message Broker покажем Publish-Subscribe на Kafka, затем отдельно проверим поведение клиента при повторном событии.","canonicals":["Event-driven Architecture","Asynchronous Message","AsyncAPI","Message Broker","Publish-Subscribe","Kafka"]}
+  ]},
+  {"dictionaryId":"common.it-security","scenes":[
+    {"kind":"short","text":"API Key сохраним вне репозитория и не будем выводить в журнал.","canonicals":["API Key"]},
+    {"kind":"short","text":"Для входа через SSO рассмотрим OIDC и обязательную MFA.","canonicals":["SSO","OIDC","MFA"]},
+    {"kind":"long","text":"В схеме OAuth 2.0 отдельно отметим Access Token и Refresh Token. JWT проверим до обработки запроса, а правила RBAC и ABAC сравним на ролях учебного приложения.","canonicals":["OAuth 2.0","Access Token","Refresh Token","JWT","RBAC","ABAC"]},
+    {"kind":"long","text":"Для защиты сообщений обсудим HMAC, а выбор между AES и RSA объясним на разных задачах. Управление ключами через KMS или HSM проверим отдельно, не помещая настоящий DEK в учебные примеры.","canonicals":["HMAC","AES","RSA","KMS","HSM","DEK"]}
+  ]},
+  {"dictionaryId":"common.it-slang-ru","scenes":[
+    {"kind":"short","text":"После Review исправим Bug и попросим Approve для небольшого Fix.","canonicals":["Review","Bug","Approve","Fix"]},
+    {"kind":"short","text":"Для Deploy заранее проверим Build и подготовим Rollback.","canonicals":["Deploy","Build","Rollback"]},
+    {"kind":"long","text":"Новую Feature вынесем в отдельную Branch и опишем Task без двусмысленностей. Перед Deadline проверим Release на стенде, а Refactor отложим до завершения обязательных исправлений.","canonicals":["Feature","Branch","Task","Deadline","Release","Refactor"]},
+    {"kind":"long","text":"Перед Push ещё раз посмотрим Commit и результат Build. После Pull выберем Merge или Rebase по правилам проекта, чтобы чужой Fix не потерялся при объединении изменений.","canonicals":["Push","Commit","Build","Pull","Merge","Rebase","Fix"]}
+  ]},
+  {"dictionaryId":"common.lang-java","scenes":[
+    {"kind":"short","text":"Для примера на Java проверим версию JDK и параметры JVM.","canonicals":["Java","JDK","JVM"]},
+    {"kind":"short","text":"Разберём Java generics и wildcard на небольшом контейнере данных.","canonicals":["Java generics","wildcard"]},
+    {"kind":"long","text":"После компиляции посмотрим Java bytecode и обсудим, где участвуют HotSpot и JIT. На стенде отдельно измерим garbage collection, прежде чем связывать задержку с работой приложения.","canonicals":["Java bytecode","HotSpot","JIT","garbage collection"]},
+    {"kind":"long","text":"Для подключения библиотеки проверим classpath и module path, затем проследим работу class loader. В отдельном примере покажем annotation и reflection, а autoboxing и unboxing разберём без скрытых преобразований.","canonicals":["classpath","module path","class loader","annotation","reflection","autoboxing","unboxing"]}
+  ]},
+  {"dictionaryId":"common.lang-javascript","scenes":[
+    {"kind":"short","text":"В JavaScript дождёмся Promise через async/await и обработаем ошибку.","canonicals":["JavaScript","Promise","async/await"]},
+    {"kind":"short","text":"Сравним Promise.all и Promise.allSettled при ошибке одного запроса.","canonicals":["Promise.all","Promise.allSettled"]},
+    {"kind":"long","text":"В примере на Node.js посмотрим Event Loop и порядок microtask. Затем проверим Promise.race на коротком таймауте и обсудим, что должен сделать клиент с незавершённой операцией.","canonicals":["Node.js","Event Loop","microtask","Promise.race"]},
+    {"kind":"long","text":"При переводе модуля на ES modules сравним его с CommonJS и проверим dynamic import. Отдельный тест покажет closure, lexical scope и this внутри arrow function, чтобы изменение синтаксиса не меняло поведение.","canonicals":["ES modules","CommonJS","dynamic import","closure","lexical scope","this","arrow function"]}
+  ]},
+  {"dictionaryId":"common.lang-kotlin","scenes":[
+    {"kind":"short","text":"В учебном примере на Kotlin проверим null safety и safe call для nullable type.","canonicals":["Kotlin","null safety","safe call","nullable type"]},
+    {"kind":"short","text":"Для результата запроса сравним data class и sealed class.","canonicals":["data class","sealed class"]},
+    {"kind":"long","text":"В обработке пустого значения используем Elvis operator и объясним smart cast. Отдельно покажем риск not-null assertion, а lateinit и lazy проверим на порядке инициализации учебного объекта.","canonicals":["Elvis operator","smart cast","not-null assertion","lateinit","lazy"]},
+    {"kind":"long","text":"Для общего поведения рассмотрим extension function и companion object. В библиотечном примере разберём inline function, reified type parameter и delegated property, сохранив тест на ожидаемое поведение.","canonicals":["extension function","companion object","inline function","reified type parameter","delegated property"]}
+  ]},
+  {"dictionaryId":"common.lang-python","scenes":[
+    {"kind":"short","text":"Для Python создадим venv и установим учебный пакет через pip.","canonicals":["Python","venv","pip"]},
+    {"kind":"short","text":"В async def обработаем asyncio.CancelledError при остановке задачи.","canonicals":["async def","asyncio.CancelledError"]},
+    {"kind":"long","text":"Запустим пример через asyncio.run и создадим работу с asyncio.create_task. Затем сравним asyncio.gather и asyncio.TaskGroup на ошибке одной задачи, чтобы правильно завершить оставшиеся операции.","canonicals":["asyncio.run","asyncio.create_task","asyncio.gather","asyncio.TaskGroup"]},
+    {"kind":"long","text":"В pyproject.toml опишем сборку wheel и проверим её в чистой среде CPython. Отдельный generator с yield покажет, как читать данные постепенно; пример asyncio.Future оставим для обсуждения асинхронного результата.","canonicals":["pyproject.toml","wheel","CPython","generator","yield","asyncio.Future"]}
+  ]},
+  {"dictionaryId":"common.lang-rust","scenes":[
+    {"kind":"short","text":"В Rust borrow checker помогает проверить ownership до запуска программы.","canonicals":["Rust","borrow checker","ownership"]},
+    {"kind":"short","text":"Для ошибки используем Result, а отсутствие значения опишем через Option.","canonicals":["Result","Option"]},
+    {"kind":"long","text":"В функции разберём borrowing и mutable borrow, затем отметим lifetime возвращаемой ссылки. Copy и Clone сравним на маленьком значении, а Drop проверим при выходе из области видимости.","canonicals":["borrowing","mutable borrow","lifetime","Copy","Clone","Drop"]},
+    {"kind":"long","text":"Для интерфейса рассмотрим trait и trait bound, затем сравним trait object с impl Trait. На примере pattern matching объясним варианты результата, а monomorphization обсудим отдельно от логики программы.","canonicals":["trait","trait bound","trait object","impl Trait","pattern matching","monomorphization"]}
+  ]},
+  {"dictionaryId":"common.programming-languages","scenes":[
+    {"kind":"short","text":"Для клиента сравним TypeScript и JavaScript, а прототип проверки напишем на Python.","canonicals":["TypeScript","JavaScript","Python"]},
+    {"kind":"short","text":"Для серверного модуля рассмотрим Rust, Go и Java с учётом опыта команды.","canonicals":["Rust","Go","Java"]},
+    {"kind":"long","text":"При выборе языка для приложения обсудим C++, C# и Kotlin. Решение примем после проверки библиотек, сборки и поддержки платформы, а учебные примеры сохраним небольшими и воспроизводимыми.","canonicals":["C++","C#","Kotlin"]},
+    {"kind":"long","text":"Для клиента на macOS рассмотрим Swift, а задачи сборки отдельно покажем через Bash и PowerShell. Перед выбором скриптового окружения проверим команды на обеих платформах и сохраним понятный способ повторного запуска.","canonicals":["Swift","Bash","PowerShell"]}
+  ]}
+]

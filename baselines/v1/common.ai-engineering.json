@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-engineering",
+  "name": "AI: агенты, оценка и эксплуатация",
+  "description": "Интеграция моделей и инструментов, оценка ответов и эксплуатация. Фреймворки обозначены отдельно от понятий. Подключение всего набора не гарантирует качество распознавания.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "aie.mcp",
+      "canonical": "MCP",
+      "aliases": [
+        "эм си пи"
+      ],
+      "description": "Model Context Protocol: протокол взаимодействия AI-приложений с инструментами и данными.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.tool-calling",
+      "canonical": "tool calling",
+      "aliases": [
+        "тул коллинг",
+        "вызов инструментов"
+      ],
+      "description": "Запрос моделью выполнения доступного инструмента.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.function-calling",
+      "canonical": "function calling",
+      "aliases": [
+        "фанкшн коллинг",
+        "вызов функций"
+      ],
+      "description": "Структурированное обращение модели к объявленной функции.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.ai-agent",
+      "canonical": "AI agent",
+      "aliases": [
+        "эй ай агент",
+        "ИИ-агент"
+      ],
+      "description": "Программная система, использующая модель для последовательного выполнения задач.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.agentic-workflow",
+      "canonical": "agentic workflow",
+      "aliases": [
+        "агентный процесс"
+      ],
+      "description": "Процесс работы с последовательностью действий AI-агентов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.tool-use",
+      "canonical": "tool use",
+      "aliases": [
+        "использование инструментов"
+      ],
+      "description": "Использование моделью внешних функций или источников данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.orchestration",
+      "canonical": "orchestration",
+      "aliases": [
+        "оркестрация"
+      ],
+      "description": "Координация шагов, моделей и инструментов в процессе.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.structured-output",
+      "canonical": "structured output",
+      "aliases": [
+        "структурированный ответ"
+      ],
+      "description": "Ответ модели в заданной машинно-проверяемой структуре.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.json-schema",
+      "canonical": "JSON Schema",
+      "aliases": [
+        "джейсон схема"
+      ],
+      "description": "Стандарт описания и проверки структуры JSON-данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.guardrails",
+      "canonical": "guardrails",
+      "aliases": [
+        "гардрейлс",
+        "защитные ограничения"
+      ],
+      "description": "Проверки и ограничения входов, действий или ответов модели.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.prompt-injection",
+      "canonical": "prompt injection",
+      "aliases": [
+        "промпт-инъекция"
+      ],
+      "description": "Попытка изменить инструкции модели через недоверенные данные.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.jailbreak",
+      "canonical": "jailbreak",
+      "aliases": [
+        "джейлбрейк"
+      ],
+      "description": "Попытка обойти заданные ограничения поведения модели.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.evaluation",
+      "canonical": "evaluation",
+      "aliases": [
+        "эвальюэйшн",
+        "оценка модели"
+      ],
+      "description": "Проверка качества и поведения модели на выбранных задачах.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.benchmark",
+      "canonical": "benchmark",
+      "aliases": [
+        "бенчмарк"
+      ],
+      "description": "Набор задач и методика сравнительной проверки.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.precision",
+      "canonical": "precision",
+      "aliases": [
+        "точность положительных предсказаний"
+      ],
+      "description": "Доля верных положительных результатов среди всех положительных предсказаний.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.recall",
+      "canonical": "recall",
+      "aliases": [
+        "полнота"
+      ],
+      "description": "Доля найденных объектов положительного класса среди всех объектов этого класса.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.f1-score",
+      "canonical": "F1 score",
+      "aliases": [
+        "эф один",
+        "эф один скор"
+      ],
+      "description": "Гармоническое среднее precision и recall.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.latency",
+      "canonical": "latency",
+      "aliases": [
+        "латенси",
+        "задержка ответа"
+      ],
+      "description": "Время от запроса до соответствующего результата.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.throughput",
+      "canonical": "throughput",
+      "aliases": [
+        "пропускная способность"
+      ],
+      "description": "Количество обработанной работы за единицу времени.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.batching",
+      "canonical": "batching",
+      "aliases": [
+        "батчинг"
+      ],
+      "description": "Совместная обработка нескольких запросов или примеров.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.streaming",
+      "canonical": "streaming",
+      "aliases": [
+        "стриминг",
+        "потоковая выдача"
+      ],
+      "description": "Постепенная передача результатов по мере их появления.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.quantization",
+      "canonical": "quantization",
+      "aliases": [
+        "квантизация"
+      ],
+      "description": "Представление значений модели с уменьшенной числовой точностью.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.lora",
+      "canonical": "LoRA",
+      "aliases": [
+        "лора"
+      ],
+      "description": "Low-Rank Adaptation: метод адаптации модели с низкоранговыми матрицами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.qlora",
+      "canonical": "QLoRA",
+      "aliases": [
+        "кью лора"
+      ],
+      "description": "Метод дообучения с квантованной базовой моделью и адаптерами LoRA.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.distillation",
+      "canonical": "distillation",
+      "aliases": [
+        "дистилляция"
+      ],
+      "description": "Передача поведения одной модели другой через обучающие сигналы.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.onnx",
+      "canonical": "ONNX",
+      "aliases": [
+        "онникс"
+      ],
+      "description": "Open Neural Network Exchange: формат представления моделей.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "aie.pytorch",
+      "canonical": "PyTorch",
+      "aliases": [
+        "пайторч"
+      ],
+      "description": "Фреймворк машинного обучения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.tensorflow",
+      "canonical": "TensorFlow",
+      "aliases": [
+        "тензорфлоу"
+      ],
+      "description": "Фреймворк машинного обучения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.vllm",
+      "canonical": "vLLM",
+      "aliases": [
+        "ви эл эл эм"
+      ],
+      "description": "Библиотека исполнения и обслуживания языковых моделей.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.hugging-face",
+      "canonical": "Hugging Face",
+      "aliases": [
+        "хаггинг фейс"
+      ],
+      "description": "Платформа и экосистема инструментов для работы с моделями.",
+      "enabled": true,
+      "priority": 85
+    }
+  ]
+}

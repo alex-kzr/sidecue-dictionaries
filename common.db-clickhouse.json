@@ -1,0 +1,597 @@
+{
+  "schemaVersion": "1",
+  "id": "common.db-clickhouse",
+  "name": "Базы данных: ClickHouse",
+  "description": "ClickHouse: MergeTree, части данных, репликация, представления, мутации, кодеки и диагностика.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.clickhouse",
+      "canonical": "ClickHouse",
+      "aliases": [
+        "кликхаус",
+        "клик хаус",
+        "кликхауса",
+        "кликхаусе"
+      ],
+      "description": "Колоночная аналитическая СУБД",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.mergetree",
+      "canonical": "MergeTree",
+      "aliases": [
+        "мёрдж три",
+        "мерджтри",
+        "мердж три",
+        "мержтри"
+      ],
+      "description": "Семейство хранения с сортированными частями данных и их фоновым слиянием.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "clickhouse.replicated-mergetree",
+      "canonical": "ReplicatedMergeTree",
+      "aliases": [
+        "репликейтед мёрдж три",
+        "репликейтед мерджтри",
+        "реплицируемый мерджтри"
+      ],
+      "description": "Вариант MergeTree с репликацией частей между узлами.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "clickhouse.replacing-mergetree",
+      "canonical": "ReplacingMergeTree",
+      "aliases": [
+        "реплейсинг мёрдж три",
+        "риплейсинг мерджтри",
+        "реплейсинг мерджтри"
+      ],
+      "description": "Удаляет дубликаты по ключу сортировки при слияниях с учётом необязательной версии.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.summing-mergetree",
+      "canonical": "SummingMergeTree",
+      "aliases": [
+        "самминг мёрдж три",
+        "сумминг мерджтри",
+        "самминг мерджтри"
+      ],
+      "description": "При слияниях складывает указанные числовые столбцы строк с одинаковым ключом.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.aggregating-mergetree",
+      "canonical": "AggregatingMergeTree",
+      "aliases": [
+        "агрегейтинг мёрдж три",
+        "агрегейтинг мерджтри",
+        "агрегирующий мерджтри"
+      ],
+      "description": "Объединяет состояния агрегатных функций по ключу при слияниях частей.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.collapsing-mergetree",
+      "canonical": "CollapsingMergeTree",
+      "aliases": [
+        "коллапсинг мёрдж три",
+        "колэпсинг мерджтри",
+        "коллапсинг мерджтри"
+      ],
+      "description": "Схлопывает пары строк состояния и отмены с противоположным знаком.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "clickhouse.distributed",
+      "canonical": "Distributed engine",
+      "aliases": [
+        "дистрибьютед энджин",
+        "дистрибьютед движок",
+        "распределённый движок",
+        "распределённая таблица"
+      ],
+      "description": "Маршрутизирует запросы и вставки к таблицам на шардах кластера.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.keeper",
+      "canonical": "ClickHouse Keeper",
+      "aliases": [
+        "кликхаус кипер",
+        "клик хаус кипер",
+        "кипер кликхауса"
+      ],
+      "description": "Сервис координации с совместимым с ZooKeeper протоколом для метаданных и репликации.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.data-part",
+      "canonical": "ClickHouse data part",
+      "aliases": [
+        "кликхаус дейта парт",
+        "кликхаус дата парт",
+        "часть данных",
+        "парт кликхауса",
+        "парты"
+      ],
+      "description": "Отдельная часть данных MergeTree, создаваемая вставкой или слиянием.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.granule",
+      "canonical": "ClickHouse granule",
+      "aliases": [
+        "кликхаус граньюл",
+        "кликхаус гранула",
+        "гранула данных",
+        "гранула"
+      ],
+      "description": "Минимальная неделимая группа строк, читаемая при выборке из MergeTree.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.mark",
+      "canonical": "ClickHouse mark",
+      "aliases": [
+        "кликхаус марк",
+        "кликхаус метка",
+        "метка гранулы"
+      ],
+      "description": "Указатель положения гранулы в файлах столбцов части данных.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "clickhouse.sparse-primary-index",
+      "canonical": "ClickHouse sparse primary index",
+      "aliases": [
+        "кликхаус спарс праймари индекс",
+        "разреженный индекс кликхаус",
+        "разреженный первичный индекс"
+      ],
+      "description": "Индекс значений ключа на границах гранул; не обеспечивает уникальность строк.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.sorting-key",
+      "canonical": "ClickHouse sorting key",
+      "aliases": [
+        "кликхаус сортинг ки",
+        "кликхаус сортинг кей",
+        "ключ сортировки"
+      ],
+      "description": "Выражение ORDER BY, определяющее порядок строк внутри частей MergeTree.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.partition-key",
+      "canonical": "ClickHouse partition key",
+      "aliases": [
+        "кликхаус партишн ки",
+        "кликхаус партишн кей",
+        "ключ партиционирования",
+        "ключ секционирования"
+      ],
+      "description": "Выражение PARTITION BY для разделения частей данных по секциям.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.data-skipping-index",
+      "canonical": "ClickHouse data skipping index",
+      "aliases": [
+        "кликхаус дейта скиппинг индекс",
+        "кликхаус скип индекс",
+        "индекс пропуска данных",
+        "скип индекс"
+      ],
+      "description": "Сводные данные по блокам для пропуска блоков, не подходящих условию.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.minmax",
+      "canonical": "minmax index",
+      "aliases": [
+        "минмакс индекс",
+        "мин макс индекс",
+        "индекс минимум максимум"
+      ],
+      "description": "Индекс пропуска с минимальным и максимальным значением выражения в блоке.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "clickhouse.bloom-filter",
+      "canonical": "bloom_filter",
+      "aliases": [
+        "блум фильтр",
+        "блум филтер",
+        "фильтр блума",
+        "блум-фильтр"
+      ],
+      "description": "Вероятностный индекс пропуска для проверки присутствия значений в блоке.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "clickhouse.projection",
+      "canonical": "ClickHouse projection",
+      "aliases": [
+        "кликхаус проджекшн",
+        "кликхаус проекция",
+        "проекция кликхауса"
+      ],
+      "description": "Дополнительное представление данных части для альтернативного порядка или агрегации.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.incremental-materialized-view",
+      "canonical": "ClickHouse incremental materialized view",
+      "aliases": [
+        "кликхаус инкрементал материалайзд вью",
+        "инкрементальное представление кликхаус",
+        "инкрементальное материализованное представление"
+      ],
+      "description": "Выполняет преобразование новых вставляемых блоков и записывает результат в целевую таблицу.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "clickhouse.refreshable-materialized-view",
+      "canonical": "ClickHouse refreshable materialized view",
+      "aliases": [
+        "кликхаус рефрешабл материалайзд вью",
+        "обновляемое представление кликхаус",
+        "обновляемое материализованное представление"
+      ],
+      "description": "Пересчитывает результат запроса по расписанию, заменяя или дополняя сохранённые данные.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.mutation",
+      "canonical": "ClickHouse mutation",
+      "aliases": [
+        "кликхаус мьютейшн",
+        "кликхаус мутация",
+        "мутация данных",
+        "мутации в кликхаусе"
+      ],
+      "description": "Изменение существующих данных MergeTree через преобразование частей таблицы.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.alter-update",
+      "canonical": "ALTER TABLE ... UPDATE",
+      "aliases": [
+        "алтер тейбл апдейт",
+        "олтер тейбл апдейт",
+        "мутация обновления"
+      ],
+      "description": "Команда ClickHouse для мутации значений столбцов строк по условию.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.alter-delete",
+      "canonical": "ALTER TABLE ... DELETE",
+      "aliases": [
+        "алтер тейбл дилит",
+        "олтер тейбл дилит",
+        "мутация удаления"
+      ],
+      "description": "Команда ClickHouse для удаления строк по условию через мутацию частей.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.lightweight-delete",
+      "canonical": "ClickHouse DELETE FROM",
+      "aliases": [
+        "кликхаус дилит фром",
+        "кликхаус делит фром",
+        "легковесное удаление"
+      ],
+      "description": "Легковесное удаление с отметкой строк; место освобождается при последующих слияниях.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.optimize-final",
+      "canonical": "OPTIMIZE TABLE ... FINAL",
+      "aliases": [
+        "оптимайз тейбл финал",
+        "оптимайз тейбл файнал",
+        "принудительное слияние частей"
+      ],
+      "description": "Принудительное слияние активных частей выбранных секций таблицы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.final",
+      "canonical": "ClickHouse FINAL",
+      "aliases": [
+        "кликхаус финал",
+        "кликхаус файнал",
+        "модификатор финал"
+      ],
+      "description": "Применяет правила слияния движка при чтении, включая дедупликацию ReplacingMergeTree.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "clickhouse.prewhere",
+      "canonical": "PREWHERE",
+      "aliases": [
+        "преуэр",
+        "при уэр",
+        "превэр"
+      ],
+      "description": "Фильтрует строки после чтения нужных для условия столбцов, до остальных столбцов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.array-join",
+      "canonical": "ARRAY JOIN",
+      "aliases": [
+        "эррей джойн",
+        "аррей джоин",
+        "разворачивание массива"
+      ],
+      "description": "Разворачивает элементы массива в строки при выполнении SELECT.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.codec",
+      "canonical": "ClickHouse codec",
+      "aliases": [
+        "кликхаус кодек",
+        "кликхаус коудек",
+        "кодек сжатия"
+      ],
+      "description": "Метод кодирования или сжатия данных столбца, задаваемый через CODEC.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.lz4",
+      "canonical": "LZ4",
+      "aliases": [
+        "эл зэт четыре",
+        "эл зи фор",
+        "эл зэ четыре"
+      ],
+      "description": "Быстрый кодек сжатия, доступный для столбцов ClickHouse.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.zstd",
+      "canonical": "ZSTD",
+      "aliases": [
+        "зэт эс ти ди",
+        "зэстандарт",
+        "зистандарт"
+      ],
+      "description": "Кодек сжатия Zstandard с настраиваемым уровнем в CODEC.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.delta",
+      "canonical": "Delta codec",
+      "aliases": [
+        "дельта кодек",
+        "делта кодек",
+        "дельта-кодирование"
+      ],
+      "description": "Кодирует разности соседних значений перед последующим сжатием.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.double-delta",
+      "canonical": "DoubleDelta",
+      "aliases": [
+        "дабл дельта",
+        "даблделта",
+        "двойная дельта"
+      ],
+      "description": "Кодирует разности разностей; полезен для регулярно изменяющихся значений.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "clickhouse.low-cardinality",
+      "canonical": "LowCardinality",
+      "aliases": [
+        "лоу кардиналити",
+        "лоу кардэнэлити",
+        "низкая кардинальность"
+      ],
+      "description": "Обёртка типа с кодированием повторяющихся значений через словарь.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.nullable",
+      "canonical": "Nullable",
+      "aliases": [
+        "наллабл",
+        "нуллабл",
+        "тип с поддержкой null"
+      ],
+      "description": "Обёртка типа ClickHouse, позволяющая хранить NULL вместе с обычными значениями.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.aggregate-function",
+      "canonical": "AggregateFunction",
+      "aliases": [
+        "агрегейт фанкшн",
+        "агрегат фанкшен",
+        "состояние агрегатной функции"
+      ],
+      "description": "Тип хранения промежуточных состояний заданной агрегатной функции.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.simple-aggregate-function",
+      "canonical": "SimpleAggregateFunction",
+      "aliases": [
+        "симпл агрегейт фанкшн",
+        "симпл агрегат фанкшен",
+        "простая агрегатная функция"
+      ],
+      "description": "Тип для агрегатов, чьё промежуточное состояние можно хранить как итоговое значение.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "clickhouse.sum-state",
+      "canonical": "sumState()",
+      "aliases": [
+        "сам стейт",
+        "сум стейт",
+        "состояние суммы"
+      ],
+      "description": "Создаёт промежуточное состояние агрегатной функции sum.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.sum-merge",
+      "canonical": "sumMerge()",
+      "aliases": [
+        "сам мёрдж",
+        "сум мердж",
+        "слияние состояний суммы"
+      ],
+      "description": "Объединяет состояния sum и возвращает итоговую сумму.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.arg-max",
+      "canonical": "argMax()",
+      "aliases": [
+        "арг макс",
+        "аргмакс",
+        "аргумент максимума"
+      ],
+      "description": "Возвращает аргумент строки с максимальным значением второго выражения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.uniq-exact",
+      "canonical": "uniqExact()",
+      "aliases": [
+        "юник экзакт",
+        "уник экзакт",
+        "точный подсчёт уникальных значений"
+      ],
+      "description": "Вычисляет точное количество различных значений.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.dict-get",
+      "canonical": "dictGet()",
+      "aliases": [
+        "дикт гет",
+        "диктгет",
+        "получение значения из словаря"
+      ],
+      "description": "Получает значение атрибута словаря ClickHouse по ключу.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.dictionary",
+      "canonical": "ClickHouse dictionary",
+      "aliases": [
+        "кликхаус дикшенери",
+        "кликхаус словарь",
+        "словарь кликхауса"
+      ],
+      "description": "Структура поиска атрибутов по ключу с настраиваемыми источником и хранением.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "clickhouse.system-parts",
+      "canonical": "system.parts",
+      "aliases": [
+        "систем партс",
+        "систэм партс",
+        "системная таблица частей"
+      ],
+      "description": "Системная таблица с метаданными активных и неактивных частей MergeTree.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.system-merges",
+      "canonical": "system.merges",
+      "aliases": [
+        "систем мёрджес",
+        "систем мерджес",
+        "системная таблица слияний"
+      ],
+      "description": "Системная таблица с выполняющимися слияниями и мутациями частей.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "clickhouse.system-mutations",
+      "canonical": "system.mutations",
+      "aliases": [
+        "систем мьютейшнс",
+        "систем мутации",
+        "системная таблица мутаций"
+      ],
+      "description": "Системная таблица с состоянием мутаций и сведениями об ошибках.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "clickhouse.system-query-log",
+      "canonical": "system.query_log",
+      "aliases": [
+        "систем квери лог",
+        "систем кьюэри лог",
+        "журнал запросов"
+      ],
+      "description": "Системная таблица с журналом выполнения запросов и показателями затрат.",
+      "enabled": true,
+      "priority": 95
+    }
+  ],
+  "projectId": null
+}

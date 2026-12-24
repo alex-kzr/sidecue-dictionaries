@@ -1,0 +1,301 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-git",
+  "name": "IT: Git и рабочие процессы",
+  "description": "Система контроля версий и командная разработка. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "tech.git",
+      "canonical": "Git",
+      "aliases": [
+        "гит"
+      ],
+      "description": "Распределённая система управления версиями.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.github",
+      "canonical": "GitHub",
+      "aliases": [
+        "гитхаб",
+        "гит хаб"
+      ],
+      "description": "Платформа размещения Git-репозиториев.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.gitlab",
+      "canonical": "GitLab",
+      "aliases": [
+        "гитлаб"
+      ],
+      "description": "Платформа Git-репозиториев и CI/CD",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.repository",
+      "canonical": "Repository",
+      "aliases": [
+        "репозиторий",
+        "репа"
+      ],
+      "description": "Хранилище версий проекта",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.commit",
+      "canonical": "Commit",
+      "aliases": [
+        "коммит",
+        "комит",
+        "закоммитить"
+      ],
+      "description": "Фиксация изменений в истории Git",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.push",
+      "canonical": "Push",
+      "aliases": [
+        "пуш",
+        "запушить"
+      ],
+      "description": "Отправка коммитов в удалённый репозиторий",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.pull",
+      "canonical": "Pull",
+      "aliases": [
+        "пулл",
+        "пул",
+        "запуллить"
+      ],
+      "description": "Получение и интеграция изменений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.branch",
+      "canonical": "Branch",
+      "aliases": [
+        "бранч",
+        "ветка",
+        "отбранчеваться"
+      ],
+      "description": "Ветка разработки",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.merge",
+      "canonical": "Merge",
+      "aliases": [
+        "мерж",
+        "замержить"
+      ],
+      "description": "Слияние веток",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rebase",
+      "canonical": "Rebase",
+      "aliases": [
+        "ребейз",
+        "ребейзнуть"
+      ],
+      "description": "Перенос коммитов на новую базу",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.cherry-pick",
+      "canonical": "Cherry-pick",
+      "aliases": [
+        "черри пик",
+        "черрипик"
+      ],
+      "description": "Перенос отдельного коммита",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.pull-request",
+      "canonical": "Pull Request",
+      "aliases": [
+        "пул реквест",
+        "пиар"
+      ],
+      "description": "Запрос на интеграцию изменений",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.merge-request",
+      "canonical": "Merge Request",
+      "aliases": [
+        "мерж реквест"
+      ],
+      "description": "Запрос слияния в GitLab",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.git-worktree",
+      "canonical": "Git worktree",
+      "aliases": [
+        "гит ворктри",
+        "ворктри"
+      ],
+      "description": "Дополнительное рабочее дерево Git",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.code-review",
+      "canonical": "Code Review",
+      "aliases": [
+        "код ревью",
+        "ревью кода"
+      ],
+      "description": "Проверка кода коллегами или агентами",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.refactoring",
+      "canonical": "Refactoring",
+      "aliases": [
+        "рефакторинг"
+      ],
+      "description": "Изменение структуры кода без изменения поведения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.linting",
+      "canonical": "Linting",
+      "aliases": [
+        "линтинг"
+      ],
+      "description": "Статический анализ стиля и ошибок",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.staging-area",
+      "canonical": "Staging Area",
+      "aliases": [
+        "стейджинг",
+        "индекс гита"
+      ],
+      "description": "Область подготовленных изменений",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.conflict",
+      "canonical": "Conflict",
+      "aliases": [
+        "конфликт",
+        "мерж конфликт"
+      ],
+      "description": "Конфликт слияния изменений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.squash",
+      "canonical": "Squash",
+      "aliases": [
+        "сквош"
+      ],
+      "description": "Объединение нескольких коммитов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tag",
+      "canonical": "Tag",
+      "aliases": [
+        "тег"
+      ],
+      "description": "Метка версии в Git",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.fork",
+      "canonical": "Fork",
+      "aliases": [
+        "форк"
+      ],
+      "description": "Копия репозитория для независимой разработки",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.upstream",
+      "canonical": "Upstream",
+      "aliases": [
+        "апстрим"
+      ],
+      "description": "Исходный репозиторий или ветка",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.remote",
+      "canonical": "Remote",
+      "aliases": [
+        "ремоут"
+      ],
+      "description": "Удалённый репозиторий",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.git-stash",
+      "canonical": "Git stash",
+      "aliases": [
+        "гит стэш",
+        "стэш"
+      ],
+      "description": "Временное сохранение изменений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.git-bisect",
+      "canonical": "Git bisect",
+      "aliases": [
+        "гит бисект",
+        "бисект"
+      ],
+      "description": "Бинарный поиск проблемного коммита",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.github-cli",
+      "canonical": "GitHub CLI",
+      "aliases": [
+        "гитхаб си эл ай",
+        "джи эйч"
+      ],
+      "description": "CLI для GitHub",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

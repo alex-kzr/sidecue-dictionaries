@@ -1,0 +1,570 @@
+{
+  "schemaVersion": "1",
+  "id": "common.lang-javascript",
+  "name": "JavaScript: язык и асинхронность",
+  "description": "Практические термины языка, стандартных API и инструментов. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.javascript",
+      "canonical": "JavaScript",
+      "aliases": [
+        "джаваскрипт",
+        "джава скрипт",
+        "джей эс",
+        "жс",
+        "жаваскрипт",
+        "джаваскрипте"
+      ],
+      "description": "Язык программирования для веба и других сред.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.nodejs",
+      "canonical": "Node.js",
+      "aliases": [
+        "нод джей эс",
+        "нод джс",
+        "нода",
+        "ноуд",
+        "ноджс",
+        "ноде"
+      ],
+      "description": "Среда выполнения JavaScript.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.promise",
+      "canonical": "Promise",
+      "aliases": [
+        "промис",
+        "промиз",
+        "обещание",
+        "промисы",
+        "промиса"
+      ],
+      "description": "Объект будущего результата с состояниями ожидания, успешного завершения или отклонения.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "javascript.promise-all",
+      "canonical": "Promise.all",
+      "aliases": [
+        "промис ол",
+        "промис все",
+        "промис олл",
+        "все промисы"
+      ],
+      "description": "Получение массива результатов всех промисов с отклонением при первом отклонённом промисе.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "javascript.promise-all-settled",
+      "canonical": "Promise.allSettled",
+      "aliases": [
+        "промис ол сетлд",
+        "промис ол сэтлд",
+        "промис олл сетлд"
+      ],
+      "description": "Ожидание всех промисов с записью результата или причины отклонения каждого.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.promise-race",
+      "canonical": "Promise.race",
+      "aliases": [
+        "промис рейс",
+        "промис рэйс",
+        "гонка промисов"
+      ],
+      "description": "Промис с результатом первого завершившегося или отклонённого входного промиса.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.async-await",
+      "canonical": "async/await",
+      "aliases": [
+        "асинк авейт",
+        "асинк эвейт",
+        "асинк эвэйт"
+      ],
+      "description": "Синтаксис функций, возвращающих Promise, и ожидания промисов внутри них.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "javascript.thenable",
+      "canonical": "thenable",
+      "aliases": [
+        "зенабл",
+        "тенабл",
+        "промисоподобный объект"
+      ],
+      "description": "Объект с вызываемым then, который может быть усвоен разрешением промиса.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "tech.event-loop",
+      "canonical": "Event Loop",
+      "aliases": [
+        "ивент луп",
+        "цикл событий",
+        "событийный цикл",
+        "ивентлуп"
+      ],
+      "description": "Цикл событий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.microtask",
+      "canonical": "microtask",
+      "aliases": [
+        "майкротаск",
+        "микротаск",
+        "микрозадача",
+        "микротаска"
+      ],
+      "description": "Задача очереди микрозадач, используемой для продолжений промисов в среде исполнения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.es-modules",
+      "canonical": "ES modules",
+      "aliases": [
+        "и эс модули",
+        "эс модули",
+        "модули экмаскрипт"
+      ],
+      "description": "Стандартная система модулей JavaScript с декларациями import и export.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "javascript.commonjs",
+      "canonical": "CommonJS",
+      "aliases": [
+        "коммон джей эс",
+        "коммонжс",
+        "коммон джи эс"
+      ],
+      "description": "Модульная система Node.js с require и module.exports.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.dynamic-import",
+      "canonical": "dynamic import",
+      "aliases": [
+        "дайнамик импорт",
+        "динамический импорт",
+        "динамическая загрузка модуля"
+      ],
+      "description": "Выражение import(), асинхронно загружающее модуль и возвращающее Promise.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.closure",
+      "canonical": "closure",
+      "aliases": [
+        "кложер",
+        "клоужер",
+        "замыкание",
+        "замыкания"
+      ],
+      "description": "Функция, захватывающая значения из окружающего контекста.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.prototype",
+      "canonical": "prototype",
+      "aliases": [
+        "прототайп",
+        "прототип джаваскрипт",
+        "прототип объекта"
+      ],
+      "description": "Объект, используемый при поиске унаследованных свойств другого объекта.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.this",
+      "canonical": "this",
+      "aliases": [
+        "зис джаваскрипт",
+        "зыс джаваскрипт",
+        "значение зис"
+      ],
+      "description": "Значение контекста вызова, правила которого зависят от вида функции.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.arrow-function",
+      "canonical": "arrow function",
+      "aliases": [
+        "эрроу фанкшн",
+        "стрелочная функция",
+        "стрелка",
+        "стрелочная функция джаваскрипт"
+      ],
+      "description": "Функция с синтаксисом => и лексическим this.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.lexical-scope",
+      "canonical": "lexical scope",
+      "aliases": [
+        "лексикал скоуп",
+        "лексическая область",
+        "лексическая область видимости"
+      ],
+      "description": "Область доступности имён, определяемая расположением кода.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.temporal-dead-zone",
+      "canonical": "temporal dead zone",
+      "aliases": [
+        "темпорал дед зон",
+        "темпоральная мёртвая зона",
+        "временная мёртвая зона"
+      ],
+      "description": "Период до инициализации лексического связывания, когда обращение к нему ошибочно.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "javascript.hoisting",
+      "canonical": "hoisting",
+      "aliases": [
+        "хойстинг",
+        "хойстинг джаваскрипт",
+        "поднятие объявлений",
+        "всплытие объявлений"
+      ],
+      "description": "Подготовка связываний при входе в область с правилами конкретного объявления.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.let",
+      "canonical": "let",
+      "aliases": [
+        "лет джаваскрипт",
+        "джей эс лет",
+        "объявление через лет"
+      ],
+      "description": "Объявление изменяемого связывания с блочной областью видимости.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "javascript.const",
+      "canonical": "const",
+      "aliases": [
+        "конст джаваскрипт",
+        "джей эс конст",
+        "объявление константы"
+      ],
+      "description": "Объявление блочного связывания, которому нельзя присвоить другое значение.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.destructuring",
+      "canonical": "destructuring",
+      "aliases": [
+        "дестракчеринг",
+        "деструктуризация",
+        "деструктурирующее присваивание"
+      ],
+      "description": "Извлечение значений из массива или объекта по шаблону связывания.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.rest-parameter",
+      "canonical": "rest parameter",
+      "aliases": [
+        "рест параметр",
+        "остаточный параметр",
+        "остаточные параметры",
+        "рест параметры"
+      ],
+      "description": "Последний параметр функции, собирающий оставшиеся аргументы в массив.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.spread-syntax",
+      "canonical": "spread syntax",
+      "aliases": [
+        "спред синтаксис",
+        "спред оператор",
+        "оператор расширения",
+        "оператор распространения"
+      ],
+      "description": "Разворачивание элементов или свойств в вызовах и литералах с помощью многоточия.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.template-literal",
+      "canonical": "template literal",
+      "aliases": [
+        "темплейт литерал",
+        "шаблонный литерал",
+        "шаблонная строка"
+      ],
+      "description": "Строковый литерал в обратных кавычках с возможностью подстановки выражений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.tagged-template",
+      "canonical": "tagged template",
+      "aliases": [
+        "тэгд темплейт",
+        "тегированный шаблон",
+        "тегированные шаблоны"
+      ],
+      "description": "Вызов функции с частями шаблонного литерала и значениями подстановок.",
+      "enabled": true,
+      "priority": 65
+    },
+    {
+      "id": "javascript.optional-chaining",
+      "canonical": "optional chaining",
+      "aliases": [
+        "опшнл чейнинг",
+        "опциональная цепочка",
+        "оператор опциональной последовательности"
+      ],
+      "description": "Доступ через ?. с возвратом undefined при null или undefined в проверяемой позиции.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "javascript.nullish-coalescing",
+      "canonical": "nullish coalescing",
+      "aliases": [
+        "налиш коалесинг",
+        "нуллиш коалесинг",
+        "оператор нулевого слияния",
+        "оператор объединения с null"
+      ],
+      "description": "Оператор ??, выбирающий правую часть только при null или undefined слева.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.strict-equality",
+      "canonical": "strict equality",
+      "aliases": [
+        "стрикт икволити",
+        "строгое равенство",
+        "строгое сравнение"
+      ],
+      "description": "Сравнение === без преобразования типов операндов.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.map",
+      "canonical": "Map",
+      "aliases": [
+        "мэп джаваскрипт",
+        "джей эс мэп",
+        "коллекция ключ значение"
+      ],
+      "description": "Коллекция пар ключ-значение с ключами произвольных типов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.set",
+      "canonical": "Set",
+      "aliases": [
+        "сет джаваскрипт",
+        "джей эс сет",
+        "множество джаваскрипт"
+      ],
+      "description": "Коллекция уникальных значений с порядком вставки.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.weak-map",
+      "canonical": "WeakMap",
+      "aliases": [
+        "вик мэп",
+        "уик мэп",
+        "слабая карта"
+      ],
+      "description": "Коллекция со слабыми ссылками на допустимые ключи без их перечисления.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "javascript.weak-set",
+      "canonical": "WeakSet",
+      "aliases": [
+        "вик сет",
+        "уик сет",
+        "слабое множество"
+      ],
+      "description": "Коллекция допустимых значений со слабыми ссылками и без перечисления.",
+      "enabled": true,
+      "priority": 65
+    },
+    {
+      "id": "javascript.symbol",
+      "canonical": "Symbol",
+      "aliases": [
+        "симбол джаваскрипт",
+        "джей эс симбол",
+        "символ джаваскрипт"
+      ],
+      "description": "Примитивный тип уникальных идентификаторов, пригодных для ключей свойств.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.bigint",
+      "canonical": "BigInt",
+      "aliases": [
+        "биг инт",
+        "бигинт",
+        "большое целое число"
+      ],
+      "description": "Примитивный тип целых чисел произвольной точности.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.proxy",
+      "canonical": "Proxy",
+      "aliases": [
+        "прокси джаваскрипт",
+        "джей эс прокси",
+        "прокси-объект"
+      ],
+      "description": "Объект-посредник, позволяющий перехватывать внутренние операции над целевым объектом.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.reflect",
+      "canonical": "Reflect",
+      "aliases": [
+        "рефлект джаваскрипт",
+        "джей эс рефлект",
+        "объект рефлект"
+      ],
+      "description": "Объект стандартных функций выполнения внутренних операций над объектами.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "javascript.define-property",
+      "canonical": "Object.defineProperty",
+      "aliases": [
+        "обджект дефайн проперти",
+        "объект дефайн проперти",
+        "определение свойства объекта"
+      ],
+      "description": "Создание или изменение собственного свойства по его дескриптору.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.property-descriptor",
+      "canonical": "property descriptor",
+      "aliases": [
+        "проперти дескриптор",
+        "дескриптор свойства",
+        "дескрипторы свойств"
+      ],
+      "description": "Описание значения или аксессоров свойства и флагов его поведения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.object-freeze",
+      "canonical": "Object.freeze",
+      "aliases": [
+        "обджект фриз",
+        "объект фриз",
+        "заморозка объекта"
+      ],
+      "description": "Запрет расширения объекта и изменения его собственных свойств без глубокой заморозки.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.array-map",
+      "canonical": "Array.prototype.map",
+      "aliases": [
+        "эррей прототайп мэп",
+        "массив мэп",
+        "мап массива",
+        "мэп массива"
+      ],
+      "description": "Создание массива результатов преобразования существующих элементов исходного массива.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "javascript.array-reduce",
+      "canonical": "Array.prototype.reduce",
+      "aliases": [
+        "эррей прототайп редьюс",
+        "массив редьюс",
+        "свёртка массива",
+        "редьюс массива"
+      ],
+      "description": "Последовательное свёртывание элементов массива в аккумулятор.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "javascript.json-parse",
+      "canonical": "JSON.parse",
+      "aliases": [
+        "джейсон парс",
+        "джей сон парс",
+        "парсинг джейсона"
+      ],
+      "description": "Преобразование текста JSON в значение JavaScript.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "javascript.generator-function",
+      "canonical": "generator function",
+      "aliases": [
+        "дженерейтор фанкшн",
+        "генераторная функция джаваскрипт",
+        "функция-генератор"
+      ],
+      "description": "Функция function*, возвращающая генератор с приостановкой исполнения через yield.",
+      "enabled": true,
+      "priority": 80
+    }
+  ],
+  "projectId": null
+}

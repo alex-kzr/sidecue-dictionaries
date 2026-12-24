@@ -1,0 +1,365 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-security",
+  "name": "IT: безопасность и авторизация",
+  "description": "Протоколы идентификации, управление доступом и криптография. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.oauth",
+      "canonical": "OAuth",
+      "aliases": [
+        "оу авт",
+        "оавт",
+        "оаут",
+        "оу аус"
+      ],
+      "description": "Семейство протоколов делегирования авторизации.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.oauth2",
+      "canonical": "OAuth 2.0",
+      "aliases": [
+        "оу авт два",
+        "оавт два ноль",
+        "оаут два ноль",
+        "оаут второй версии"
+      ],
+      "description": "Версия протокола OAuth",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.jwt",
+      "canonical": "JWT",
+      "aliases": [
+        "джей дабл ю ти",
+        "джот",
+        "джей дабл ю ти токен"
+      ],
+      "description": "JSON Web Token: формат токена с набором утверждений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.rbac",
+      "canonical": "RBAC",
+      "aliases": [
+        "ар бак",
+        "ар би эй си",
+        "ролевое управление доступом",
+        "доступ на основе ролей"
+      ],
+      "description": "Ролевое управление доступом",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.abac",
+      "canonical": "ABAC",
+      "aliases": [
+        "эй бак",
+        "эй би эй си",
+        "управление доступом на основе атрибутов"
+      ],
+      "description": "Атрибутное управление доступом",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.oidc",
+      "canonical": "OIDC",
+      "aliases": [
+        "оу ай ди си",
+        "опен ай ди коннект"
+      ],
+      "description": "OpenID Connect",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.sso",
+      "canonical": "SSO",
+      "aliases": [
+        "эс эс оу",
+        "единый вход",
+        "единая точка входа"
+      ],
+      "description": "Единый вход",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mfa",
+      "canonical": "MFA",
+      "aliases": [
+        "эм эф эй",
+        "многофакторная аутентификация"
+      ],
+      "description": "Многофакторная аутентификация",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.2fa",
+      "canonical": "2FA",
+      "aliases": [
+        "ту эф эй",
+        "два эф а",
+        "двухфакторная аутентификация",
+        "двухфакторка"
+      ],
+      "description": "Двухфакторная аутентификация",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.access-token",
+      "canonical": "Access Token",
+      "aliases": [
+        "аксесс токен",
+        "токен доступа",
+        "акцесс токен",
+        "аксес токен"
+      ],
+      "description": "Токен обращения к защищённому API",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.refresh-token",
+      "canonical": "Refresh Token",
+      "aliases": [
+        "рефреш токен",
+        "токен обновления",
+        "рефреш-токен"
+      ],
+      "description": "Токен обновления доступа",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.api-key",
+      "canonical": "API Key",
+      "aliases": [
+        "апи ключ",
+        "эй пи ай кей",
+        "ключ апи",
+        "апи-ключ"
+      ],
+      "description": "Ключ программного доступа",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.hmac",
+      "canonical": "HMAC",
+      "aliases": [
+        "эйч мак",
+        "код аутентификации сообщения на основе хеша"
+      ],
+      "description": "Код аутентификации сообщения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.aes",
+      "canonical": "AES",
+      "aliases": [
+        "эй и эс",
+        "аэс"
+      ],
+      "description": "Алгоритм симметричного шифрования",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.rsa",
+      "canonical": "RSA",
+      "aliases": [
+        "ар эс эй",
+        "рса"
+      ],
+      "description": "Алгоритм асимметричной криптографии",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.kms",
+      "canonical": "KMS",
+      "aliases": [
+        "кей эм эс",
+        "система управления ключами"
+      ],
+      "description": "Система управления криптографическими ключами",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.hsm",
+      "canonical": "HSM",
+      "aliases": [
+        "эйч эс эм",
+        "аппаратный модуль безопасности"
+      ],
+      "description": "Аппаратный модуль защиты ключей",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.dek",
+      "canonical": "DEK",
+      "aliases": [
+        "ди и кей",
+        "ключ шифрования данных"
+      ],
+      "description": "Ключ шифрования данных",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.kek",
+      "canonical": "KEK",
+      "aliases": [
+        "кей и кей",
+        "ключ шифрования ключей"
+      ],
+      "description": "Ключ шифрования ключей",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mtls",
+      "canonical": "mTLS",
+      "aliases": [
+        "эм ти эл эс",
+        "взаимная аутентификация по тлс",
+        "эмтиэлэс"
+      ],
+      "description": "Взаимная TLS-аутентификация",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.cors",
+      "canonical": "CORS",
+      "aliases": [
+        "корс",
+        "совместное использование ресурсов между источниками"
+      ],
+      "description": "Политика междоменных запросов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.csp",
+      "canonical": "CSP",
+      "aliases": [
+        "си эс пи",
+        "политика безопасности контента"
+      ],
+      "description": "Content Security Policy",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.csrf",
+      "canonical": "CSRF",
+      "aliases": [
+        "си эс ар эф",
+        "межсайтовая подделка запроса"
+      ],
+      "description": "Подделка межсайтовых запросов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.xss",
+      "canonical": "XSS",
+      "aliases": [
+        "икс эс эс",
+        "межсайтовый скриптинг",
+        "межсайтовое выполнение сценариев"
+      ],
+      "description": "Межсайтовый скриптинг",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.sql-injection",
+      "canonical": "SQL Injection",
+      "aliases": [
+        "эс кью эл инъекция",
+        "инъекция эс ку эл",
+        "эскуэль инъекция"
+      ],
+      "description": "Внедрение SQL через ввод",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.rate-limiting",
+      "canonical": "Rate Limiting",
+      "aliases": [
+        "рейт лимитинг",
+        "рейт лимит",
+        "ограничение частоты запросов",
+        "рейтлимит"
+      ],
+      "description": "Ограничение частоты запросов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.waf",
+      "canonical": "WAF",
+      "aliases": [
+        "ваф",
+        "дабл ю эй эф",
+        "межсетевой экран веб-приложений"
+      ],
+      "description": "Web Application Firewall",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tls-handshake",
+      "canonical": "TLS Handshake",
+      "aliases": [
+        "ти эл эс хендшейк",
+        "рукопожатие тлс"
+      ],
+      "description": "Согласование защищённого соединения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.secrets-manager",
+      "canonical": "Secrets Manager",
+      "aliases": [
+        "сикретс менеджер",
+        "менеджер секретов",
+        "хранилище секретов"
+      ],
+      "description": "Хранилище секретов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.zero-trust",
+      "canonical": "Zero Trust",
+      "aliases": [
+        "зиро траст",
+        "нулевое доверие",
+        "модель нулевого доверия"
+      ],
+      "description": "Модель доверия с непрерывной проверкой",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

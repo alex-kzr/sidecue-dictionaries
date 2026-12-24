@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1",
+  "id": "common.programming-languages",
+  "name": "Языки программирования: названия",
+  "description": "Только названия языков из общих словарей IT. Подключите этот словарь отдельно, если нужны подсказки с названиями языков. Специализированные словари языков сохранены.",
+  "scope": "common",
+  "projectId": null,
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.rust",
+      "canonical": "Rust",
+      "aliases": [
+        "раст",
+        "раста",
+        "расте"
+      ],
+      "description": "Язык системного программирования.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.typescript",
+      "canonical": "TypeScript",
+      "aliases": [
+        "тайпскрипт",
+        "тайп скрипт",
+        "тайпскрипте",
+        "тс",
+        "ти эс"
+      ],
+      "description": "Язык с системой типов поверх JavaScript.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.javascript",
+      "canonical": "JavaScript",
+      "aliases": [
+        "джаваскрипт",
+        "джава скрипт",
+        "джей эс",
+        "жс",
+        "жаваскрипт",
+        "джаваскрипте"
+      ],
+      "description": "Язык программирования для веба и других сред.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.python",
+      "canonical": "Python",
+      "aliases": [
+        "питон",
+        "пайтон",
+        "питона",
+        "питоне",
+        "пайтоне"
+      ],
+      "description": "Язык программирования.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.go",
+      "canonical": "Go",
+      "aliases": [
+        "голанг",
+        "го",
+        "гошка",
+        "голанге"
+      ],
+      "description": "Язык программирования; не английский глагол go.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.java",
+      "canonical": "Java",
+      "aliases": [
+        "джава",
+        "ява",
+        "джаве",
+        "джавы"
+      ],
+      "description": "Язык программирования и платформа JVM.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.cpp",
+      "canonical": "C++",
+      "aliases": [
+        "си плюс плюс",
+        "плюсы",
+        "плюс плюсы",
+        "плюсах",
+        "си-плюс-плюс",
+        "сиплюсплюс"
+      ],
+      "description": "Язык программирования C++.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.csharp",
+      "canonical": "C#",
+      "aliases": [
+        "си шарп",
+        "сишарп",
+        "си решётка",
+        "шарпы",
+        "шарпах"
+      ],
+      "description": "Язык программирования C#.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.kotlin",
+      "canonical": "Kotlin",
+      "aliases": [
+        "котлин",
+        "котлина",
+        "котлине"
+      ],
+      "description": "Язык программирования",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.swift",
+      "canonical": "Swift",
+      "aliases": [
+        "свифт",
+        "свифте"
+      ],
+      "description": "Язык программирования",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.bash",
+      "canonical": "Bash",
+      "aliases": [
+        "баш",
+        "бэш",
+        "баше"
+      ],
+      "description": "Командная оболочка",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.powershell",
+      "canonical": "PowerShell",
+      "aliases": [
+        "пауэршелл",
+        "пауэр шелл",
+        "повершелл",
+        "пауэршел"
+      ],
+      "description": "Командная оболочка и язык сценариев",
+      "enabled": true,
+      "priority": 95
+    }
+  ]
+}

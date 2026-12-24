@@ -1,0 +1,319 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-llm",
+  "name": "AI: языковые модели и RAG",
+  "description": "Архитектура, обучение и генерация языковых моделей, поиск контекста и RAG. Аббревиатуры сохраняются в принятом написании; алиасы служат для поиска в словаре.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "llm.large-language-model",
+      "canonical": "LLM",
+      "aliases": [
+        "эл эл эм",
+        "большая языковая модель"
+      ],
+      "description": "Large Language Model: большая языковая модель.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.transformer",
+      "canonical": "Transformer",
+      "aliases": [
+        "трансформер"
+      ],
+      "description": "Архитектура нейронной сети на основе механизмов attention.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.attention",
+      "canonical": "attention",
+      "aliases": [
+        "аттеншн",
+        "механизм внимания"
+      ],
+      "description": "Взвешивание информации в зависимости от запроса.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.self-attention",
+      "canonical": "self-attention",
+      "aliases": [
+        "селф аттеншн",
+        "самовнимание"
+      ],
+      "description": "Attention между элементами одной последовательности.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.token",
+      "canonical": "token",
+      "aliases": [
+        "токен"
+      ],
+      "description": "Единица последовательности, обрабатываемая моделью.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.tokenization",
+      "canonical": "tokenization",
+      "aliases": [
+        "токенизация"
+      ],
+      "description": "Разбиение текста на токены.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.vocabulary",
+      "canonical": "vocabulary",
+      "aliases": [
+        "словарь токенов"
+      ],
+      "description": "Набор токенов, известных токенизатору.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "llm.context-window",
+      "canonical": "context window",
+      "aliases": [
+        "контекстное окно"
+      ],
+      "description": "Предел контекста, обрабатываемого моделью за один вызов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.prompt",
+      "canonical": "prompt",
+      "aliases": [
+        "промпт"
+      ],
+      "description": "Входная инструкция или текст для модели.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.system-prompt",
+      "canonical": "system prompt",
+      "aliases": [
+        "системный промпт"
+      ],
+      "description": "Инструкция, задающая общие правила ответа модели.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.few-shot",
+      "canonical": "few-shot",
+      "aliases": [
+        "фью шот"
+      ],
+      "description": "Постановка задачи с несколькими примерами.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.zero-shot",
+      "canonical": "zero-shot",
+      "aliases": [
+        "зиро шот"
+      ],
+      "description": "Постановка задачи без примеров её решения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.fine-tuning",
+      "canonical": "fine-tuning",
+      "aliases": [
+        "файнтюнинг",
+        "дообучение"
+      ],
+      "description": "Дополнительное обучение готовой модели на выбранных данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.pre-training",
+      "canonical": "pre-training",
+      "aliases": [
+        "претрейнинг",
+        "предобучение"
+      ],
+      "description": "Начальное обучение модели на большом корпусе данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.instruction-tuning",
+      "canonical": "instruction tuning",
+      "aliases": [
+        "инструкционное дообучение"
+      ],
+      "description": "Обучение выполнению пользовательских инструкций.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.alignment",
+      "canonical": "alignment",
+      "aliases": [
+        "элайнмент",
+        "согласование поведения модели"
+      ],
+      "description": "Настройка поведения модели под заданные цели и ограничения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.rlhf",
+      "canonical": "RLHF",
+      "aliases": [
+        "ар эл эйч эф"
+      ],
+      "description": "Reinforcement Learning from Human Feedback: обучение по человеческой обратной связи.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.dpo",
+      "canonical": "DPO",
+      "aliases": [
+        "ди пи о"
+      ],
+      "description": "Direct Preference Optimization: обучение на предпочтениях между ответами.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.sft",
+      "canonical": "SFT",
+      "aliases": [
+        "эс эф ти"
+      ],
+      "description": "Supervised Fine-Tuning: дообучение по размеченным примерам.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.rag",
+      "canonical": "RAG",
+      "aliases": [
+        "раг",
+        "рэг"
+      ],
+      "description": "Retrieval-Augmented Generation: генерация с найденным внешним контекстом.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.embedding",
+      "canonical": "embedding",
+      "aliases": [
+        "эмбеддинг",
+        "векторное представление"
+      ],
+      "description": "Числовое представление текста или другого объекта.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.vector-store",
+      "canonical": "vector store",
+      "aliases": [
+        "векторное хранилище"
+      ],
+      "description": "Хранилище векторов с поиском по близости.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.reranker",
+      "canonical": "reranker",
+      "aliases": [
+        "реранкер"
+      ],
+      "description": "Модель повторного ранжирования найденных результатов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.inference",
+      "canonical": "inference",
+      "aliases": [
+        "инференс",
+        "вывод модели"
+      ],
+      "description": "Получение предсказания или ответа обученной модели.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.decoding",
+      "canonical": "decoding",
+      "aliases": [
+        "декодирование"
+      ],
+      "description": "Выбор выходной последовательности токенов.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "llm.temperature",
+      "canonical": "temperature",
+      "aliases": [
+        "температура генерации"
+      ],
+      "description": "Параметр распределения вероятностей при выборе токенов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.top-k",
+      "canonical": "top-k",
+      "aliases": [
+        "топ кей"
+      ],
+      "description": "Выбор из k наиболее вероятных токенов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.top-p",
+      "canonical": "top-p",
+      "aliases": [
+        "топ пи"
+      ],
+      "description": "Выбор из набора токенов с заданной суммарной вероятностью.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.kv-cache",
+      "canonical": "KV cache",
+      "aliases": [
+        "кей ви кеш"
+      ],
+      "description": "Кеш ключей и значений attention при генерации.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.hallucination",
+      "canonical": "hallucination",
+      "aliases": [
+        "галлюцинация модели"
+      ],
+      "description": "Правдоподобный, но не подтверждённый ответ модели.",
+      "enabled": true,
+      "priority": 90
+    }
+  ]
+}

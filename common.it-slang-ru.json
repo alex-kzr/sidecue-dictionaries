@@ -1,0 +1,638 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-slang-ru",
+  "name": "IT: русскоязычный сленг",
+  "description": "Разговорные формы технических терминов; подключать избирательно. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.deploy",
+      "canonical": "Deploy",
+      "aliases": [
+        "деплой",
+        "задеплоить",
+        "деплоить",
+        "развёртывание",
+        "выкатка",
+        "выкатить",
+        "раскатить",
+        "задеплой",
+        "задеплоил",
+        "деплоим"
+      ],
+      "description": "Развёртывание приложения",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rollback",
+      "canonical": "Rollback",
+      "aliases": [
+        "роллбэк",
+        "откат",
+        "откатить",
+        "откатиться",
+        "роллбек",
+        "ролбек"
+      ],
+      "description": "Возврат к предыдущему состоянию",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.fix",
+      "canonical": "Fix",
+      "aliases": [
+        "фикс",
+        "пофиксить",
+        "зафиксить",
+        "исправление",
+        "фиксить",
+        "починить",
+        "пофиксил",
+        "фиксануть"
+      ],
+      "description": "Исправление ошибки",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.refactor",
+      "canonical": "Refactor",
+      "aliases": [
+        "рефактор",
+        "отрефакторить",
+        "рефакторить",
+        "порефакторить"
+      ],
+      "description": "Рефакторинг кода",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.review",
+      "canonical": "Review",
+      "aliases": [
+        "ревью",
+        "заревьюить",
+        "ревьюить",
+        "отревьюить",
+        "проревьюить"
+      ],
+      "description": "Проверка результата",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.approve",
+      "canonical": "Approve",
+      "aliases": [
+        "апрув",
+        "заапрувить",
+        "аппрув",
+        "апрувить",
+        "одобрить",
+        "зааппрувить"
+      ],
+      "description": "Утверждение изменений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.merge",
+      "canonical": "Merge",
+      "aliases": [
+        "мерж",
+        "замержить",
+        "слияние веток",
+        "слить ветку",
+        "смерджить",
+        "мердж",
+        "мёрдж",
+        "мержить",
+        "смёржить",
+        "смержить",
+        "мерджить",
+        "замерджить",
+        "замержил"
+      ],
+      "description": "Слияние веток",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.commit",
+      "canonical": "Commit",
+      "aliases": [
+        "коммит",
+        "комит",
+        "закоммитить",
+        "коммитить",
+        "комитить",
+        "закомитить",
+        "закоммитил",
+        "коммиты"
+      ],
+      "description": "Фиксация изменений в истории Git",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.push",
+      "canonical": "Push",
+      "aliases": [
+        "пуш",
+        "запушить",
+        "пушить",
+        "запушил",
+        "пушнуть",
+        "запушь"
+      ],
+      "description": "Отправка коммитов в удалённый репозиторий",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.pull",
+      "canonical": "Pull",
+      "aliases": [
+        "пулл",
+        "пул",
+        "запуллить",
+        "пуллить",
+        "запулить",
+        "подтянуть изменения"
+      ],
+      "description": "Получение и интеграция изменений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.rebase",
+      "canonical": "Rebase",
+      "aliases": [
+        "ребейз",
+        "ребейзнуть",
+        "перебазирование",
+        "ребейзить",
+        "заребейзить",
+        "ребэйз"
+      ],
+      "description": "Перенос коммитов на новую базу",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.build",
+      "canonical": "Build",
+      "aliases": [
+        "билд",
+        "сборка",
+        "сбилдить",
+        "билдить",
+        "собрать проект",
+        "билды"
+      ],
+      "description": "Результат или процесс сборки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.release",
+      "canonical": "Release",
+      "aliases": [
+        "релиз",
+        "зарелизить",
+        "выпуск версии",
+        "релизить",
+        "релизы"
+      ],
+      "description": "Выпуск версии программного продукта",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.branch",
+      "canonical": "Branch",
+      "aliases": [
+        "бранч",
+        "ветка",
+        "отбранчеваться",
+        "брэнч",
+        "ветку",
+        "ветки",
+        "бранчи"
+      ],
+      "description": "Ветка разработки",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.feature",
+      "canonical": "Feature",
+      "aliases": [
+        "фича",
+        "фичи",
+        "фичу",
+        "фичей",
+        "функциональность"
+      ],
+      "description": "Функциональная возможность",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.bug",
+      "canonical": "Bug",
+      "aliases": [
+        "баг",
+        "бага",
+        "ошибка в коде",
+        "баги",
+        "багов",
+        "багу"
+      ],
+      "description": "Дефект программного обеспечения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.task",
+      "canonical": "Task",
+      "aliases": [
+        "таска",
+        "таск",
+        "задача",
+        "таски",
+        "таску",
+        "тасочка"
+      ],
+      "description": "Задача",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.deadline",
+      "canonical": "Deadline",
+      "aliases": [
+        "дедлайн",
+        "крайний срок",
+        "дедлайн запроса"
+      ],
+      "description": "Крайний срок",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.estimate",
+      "canonical": "Estimate",
+      "aliases": [
+        "эстимейт",
+        "эстимировать",
+        "оценка трудозатрат",
+        "оценить",
+        "заэстимировать"
+      ],
+      "description": "Оценка трудозатрат",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.scope",
+      "canonical": "Scope",
+      "aliases": [
+        "скоуп",
+        "объём работ",
+        "границы работ"
+      ],
+      "description": "Объём или границы работ",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.backlog",
+      "canonical": "Backlog",
+      "aliases": [
+        "бэклог",
+        "беклог",
+        "бэклог продукта",
+        "бэклоге"
+      ],
+      "description": "Список запланированных работ",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.sprint",
+      "canonical": "Sprint",
+      "aliases": [
+        "спринт",
+        "спринты",
+        "спринте"
+      ],
+      "description": "Итерация работы команды",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.standup",
+      "canonical": "Standup",
+      "aliases": [
+        "стендап",
+        "стендап митинг",
+        "стэндап",
+        "дейлик",
+        "дейли"
+      ],
+      "description": "Короткая встреча команды",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.sync",
+      "canonical": "Sync",
+      "aliases": [
+        "синк",
+        "синкануться",
+        "сверка статусов",
+        "синхронизироваться"
+      ],
+      "description": "Синхронизация состояния или обсуждение",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.call",
+      "canonical": "Call",
+      "aliases": [
+        "колл",
+        "созвон",
+        "созвониться",
+        "созвоне"
+      ],
+      "description": "Разговор или онлайн-встреча",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.prod",
+      "canonical": "Prod",
+      "aliases": [
+        "прод",
+        "продакшен",
+        "продакшн",
+        "проде",
+        "боевое окружение",
+        "боевой контур"
+      ],
+      "description": "Производственная среда",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.staging",
+      "canonical": "Staging",
+      "aliases": [
+        "стейдж",
+        "стейджинг",
+        "стейдж среда",
+        "стейдже",
+        "стейджинговое окружение"
+      ],
+      "description": "Предпродуктивная среда",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dev-environment",
+      "canonical": "Dev Environment",
+      "aliases": [
+        "дев окружение",
+        "дев среда",
+        "среда разработки",
+        "дев стенд"
+      ],
+      "description": "Среда разработки",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.localhost",
+      "canonical": "Localhost",
+      "aliases": [
+        "локалхост",
+        "локальный хост",
+        "локал хост"
+      ],
+      "description": "Локальный хост",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.config",
+      "canonical": "Config",
+      "aliases": [
+        "конфиг",
+        "конфиги",
+        "конфиг файл",
+        "конфига"
+      ],
+      "description": "Настройки приложения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.payload",
+      "canonical": "Payload",
+      "aliases": [
+        "пейлоад",
+        "пейлоуд",
+        "полезная нагрузка",
+        "пэйлоад"
+      ],
+      "description": "Полезная нагрузка сообщения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.request",
+      "canonical": "Request",
+      "aliases": [
+        "реквест",
+        "запрос",
+        "реквесты"
+      ],
+      "description": "Запрос",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.response",
+      "canonical": "Response",
+      "aliases": [
+        "респонс",
+        "ответ сервера",
+        "респонз"
+      ],
+      "description": "Ответ",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.timeout",
+      "canonical": "Timeout",
+      "aliases": [
+        "таймаут",
+        "тайм-аут",
+        "время ожидания",
+        "таймауты"
+      ],
+      "description": "Истечение времени ожидания",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.retry",
+      "canonical": "Retry",
+      "aliases": [
+        "ретрай",
+        "ретраить",
+        "повторная попытка",
+        "ретраи",
+        "заретраить"
+      ],
+      "description": "Повторная попытка выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.fallback",
+      "canonical": "Fallback",
+      "aliases": [
+        "фолбэк",
+        "фолбек",
+        "запасной вариант",
+        "фоллбэк"
+      ],
+      "description": "Резервный сценарий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.workaround",
+      "canonical": "Workaround",
+      "aliases": [
+        "воркараунд",
+        "костыль",
+        "обходное решение",
+        "воркэраунд"
+      ],
+      "description": "Обходное решение",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tech-debt",
+      "canonical": "Tech Debt",
+      "aliases": [
+        "техдолг",
+        "технический долг",
+        "тех долг",
+        "техдолга"
+      ],
+      "description": "Накопленные компромиссы реализации",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.bottleneck",
+      "canonical": "Bottleneck",
+      "aliases": [
+        "боттлнек",
+        "узкое место",
+        "ботлнек",
+        "бутылочное горлышко"
+      ],
+      "description": "Ограничивающий производительность компонент",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.race-condition",
+      "canonical": "Race Condition",
+      "aliases": [
+        "рейс кондишн",
+        "гонка",
+        "состояние гонки"
+      ],
+      "description": "Состояние гонки в конкурентном исполнении",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.deadlock",
+      "canonical": "Deadlock",
+      "aliases": [
+        "дедлок",
+        "взаимная блокировка",
+        "дэдлок",
+        "дедлоки"
+      ],
+      "description": "Взаимная блокировка",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.hot-reload",
+      "canonical": "Hot Reload",
+      "aliases": [
+        "хот релоад",
+        "горячая перезагрузка",
+        "хотрелоад"
+      ],
+      "description": "Перезагрузка кода без полного перезапуска",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.mock",
+      "canonical": "Mock",
+      "aliases": [
+        "мок",
+        "замокать",
+        "моки",
+        "мокать",
+        "замокировать"
+      ],
+      "description": "Подмена поведения в тестах",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.stub",
+      "canonical": "Stub",
+      "aliases": [
+        "стаб",
+        "заглушка",
+        "стабы"
+      ],
+      "description": "Заглушка в тестах",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.fixture",
+      "canonical": "Fixture",
+      "aliases": [
+        "фикстура",
+        "тестовая фикстура",
+        "фикстуры"
+      ],
+      "description": "Тестовые исходные данные или настройка",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}

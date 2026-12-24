@@ -1,0 +1,504 @@
+{
+  "schemaVersion": "1",
+  "id": "common.lang-java",
+  "name": "Java: JVM и стандартные API",
+  "description": "Практические термины языка, стандартных API и инструментов. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "tech.java",
+      "canonical": "Java",
+      "aliases": [
+        "джава"
+      ],
+      "description": "Язык программирования и платформа JVM.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.jvm",
+      "canonical": "JVM",
+      "aliases": [
+        "джей ви эм"
+      ],
+      "description": "Виртуальная машина Java",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.jdk",
+      "canonical": "JDK",
+      "aliases": [
+        "джей ди кей",
+        "джава девелопмент кит"
+      ],
+      "description": "Комплект средств разработки Java с компилятором и средой выполнения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "java.jre",
+      "canonical": "JRE",
+      "aliases": [
+        "джей ар и",
+        "джава рантайм энвайронмент"
+      ],
+      "description": "Среда выполнения Java с виртуальной машиной и библиотеками.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.bytecode",
+      "canonical": "Java bytecode",
+      "aliases": [
+        "джава байткод",
+        "байт код джава"
+      ],
+      "description": "Набор инструкций JVM, хранимый в файлах классов после компиляции.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.hotspot",
+      "canonical": "HotSpot",
+      "aliases": [
+        "хотспот",
+        "хот спот"
+      ],
+      "description": "Реализация JVM с динамической компиляцией и управлением памятью.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.jit",
+      "canonical": "JIT",
+      "aliases": [
+        "джит",
+        "джей ай ти"
+      ],
+      "description": "Компиляция исполняемого кода в машинный код во время работы программы.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.garbage-collection",
+      "canonical": "garbage collection",
+      "aliases": [
+        "гарбидж коллекшн",
+        "гарбедж коллекшн"
+      ],
+      "description": "Автоматическое освобождение памяти объектов, более не достижимых программой.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.class-loader",
+      "canonical": "class loader",
+      "aliases": [
+        "класс лоадер",
+        "загрузчик классов"
+      ],
+      "description": "Механизм загрузки определений классов в JVM.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.classpath",
+      "canonical": "classpath",
+      "aliases": [
+        "класс пас",
+        "класспас"
+      ],
+      "description": "Пути поиска классов и библиотек при компиляции или запуске Java.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.module-path",
+      "canonical": "module path",
+      "aliases": [
+        "модуль пас",
+        "модул пас"
+      ],
+      "description": "Пути поиска именованных модулей Java.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.generics",
+      "canonical": "Java generics",
+      "aliases": [
+        "джава дженерикс",
+        "джава генерики"
+      ],
+      "description": "Параметризация классов, интерфейсов и методов типами с проверкой при компиляции.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.type-erasure",
+      "canonical": "type erasure",
+      "aliases": [
+        "тайп ирейжер",
+        "стирание типов"
+      ],
+      "description": "Замена параметров типов границами или Object при компиляции обобщённого кода Java.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.wildcard",
+      "canonical": "wildcard",
+      "aliases": [
+        "вайлдкард",
+        "вайлд кард"
+      ],
+      "description": "Аргумент типа ? с возможной верхней или нижней границей.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.autoboxing",
+      "canonical": "autoboxing",
+      "aliases": [
+        "автобоксинг",
+        "ото боксинг"
+      ],
+      "description": "Автоматическое преобразование примитивного значения в соответствующий объект-обёртку.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.unboxing",
+      "canonical": "unboxing",
+      "aliases": [
+        "анбоксинг",
+        "ан боксинг"
+      ],
+      "description": "Преобразование объекта-обёртки в соответствующее примитивное значение.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.reflection",
+      "canonical": "reflection",
+      "aliases": [
+        "рефлекшн",
+        "рефлексия"
+      ],
+      "description": "Исследование типов и доступ к членам классов во время исполнения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.annotation",
+      "canonical": "annotation",
+      "aliases": [
+        "аннотейшн",
+        "аннотация джава"
+      ],
+      "description": "Метаданные в исходном коде, используемые компилятором, инструментами или средой исполнения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.enum",
+      "canonical": "enum",
+      "aliases": [
+        "инум джава",
+        "енум джава"
+      ],
+      "description": "Класс с объявленным конечным набором именованных экземпляров.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.record",
+      "canonical": "record",
+      "aliases": [
+        "рекорд джава",
+        "джава запись"
+      ],
+      "description": "Класс носителя данных с компонентами и автоматически создаваемыми базовыми методами.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.sealed-class",
+      "canonical": "Java sealed class",
+      "aliases": [
+        "джава силд класс",
+        "запечатанный класс джава"
+      ],
+      "description": "Класс, ограничивающий набор разрешённых непосредственных наследников.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.checked-exception",
+      "canonical": "checked exception",
+      "aliases": [
+        "чект эксепшен",
+        "проверяемое исключение"
+      ],
+      "description": "Исключение, необходимость обработки или объявления которого проверяет компилятор.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.unchecked-exception",
+      "canonical": "unchecked exception",
+      "aliases": [
+        "анчект эксепшен",
+        "непроверяемое исключение"
+      ],
+      "description": "Исключение семейства RuntimeException или Error без обязательного объявления в throws.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.try-with-resources",
+      "canonical": "try-with-resources",
+      "aliases": [
+        "трай виз ресорсес",
+        "трай с ресурсами"
+      ],
+      "description": "Блок try с автоматическим закрытием ресурсов AutoCloseable.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.optional",
+      "canonical": "Optional",
+      "aliases": [
+        "опшинал",
+        "опционал джава"
+      ],
+      "description": "Контейнер возможного значения, предоставляющий операции обработки его отсутствия.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.stream",
+      "canonical": "Stream",
+      "aliases": [
+        "стрим джава",
+        "джава стрим"
+      ],
+      "description": "Конвейер операций обработки элементов с ленивыми промежуточными шагами.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.collectors",
+      "canonical": "Collectors",
+      "aliases": [
+        "коллекторс",
+        "коллекторы джава"
+      ],
+      "description": "Фабрики коллекторов для сведения элементов Stream в итоговый результат.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.lambda",
+      "canonical": "lambda expression",
+      "aliases": [
+        "лямбда экспрешн",
+        "лямбда выражение"
+      ],
+      "description": "Выражение реализации поведения целевого функционального интерфейса.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.functional-interface",
+      "canonical": "functional interface",
+      "aliases": [
+        "фанкшнл интерфейс",
+        "функциональный интерфейс"
+      ],
+      "description": "Интерфейс с единственным абстрактным методом, подходящий для лямбда-выражения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.completable-future",
+      "canonical": "CompletableFuture",
+      "aliases": [
+        "комплитабл фьючер",
+        "комплитэбл фьючер"
+      ],
+      "description": "Будущий результат с явным завершением и композициями асинхронных этапов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "java.executor-service",
+      "canonical": "ExecutorService",
+      "aliases": [
+        "экзекьютор сервис",
+        "эксекьютор сервис"
+      ],
+      "description": "Интерфейс запуска задач с управлением завершением исполнителя.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.fork-join-pool",
+      "canonical": "ForkJoinPool",
+      "aliases": [
+        "форк джойн пул",
+        "форкджойн пул"
+      ],
+      "description": "Исполнитель задач с распределением работы между рабочими потоками.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.virtual-thread",
+      "canonical": "virtual thread",
+      "aliases": [
+        "вирчуал тред",
+        "виртуальный поток"
+      ],
+      "description": "Лёгкий поток Java, планируемый средой выполнения поверх потоков платформы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "java.synchronized",
+      "canonical": "synchronized",
+      "aliases": [
+        "синхронайзд",
+        "синкронайзд"
+      ],
+      "description": "Модификатор или блок исключительного доступа через монитор объекта.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.volatile",
+      "canonical": "volatile",
+      "aliases": [
+        "волатайл",
+        "волатиль"
+      ],
+      "description": "Модификатор поля с гарантиями видимости и упорядочения межпоточных обращений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.concurrent-hash-map",
+      "canonical": "ConcurrentHashMap",
+      "aliases": [
+        "конкаррент хэш мэп",
+        "конкурент хешмап"
+      ],
+      "description": "Потокобезопасное отображение с конкурентным доступом к элементам.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.atomic-integer",
+      "canonical": "AtomicInteger",
+      "aliases": [
+        "атомик интеджер",
+        "атомик интыджер"
+      ],
+      "description": "Целочисленное значение с атомарными операциями чтения и обновления.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.thread-local",
+      "canonical": "ThreadLocal",
+      "aliases": [
+        "тред локал",
+        "тредлокал"
+      ],
+      "description": "Хранилище отдельного значения для каждого обращающегося потока.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.hash-map",
+      "canonical": "HashMap",
+      "aliases": [
+        "хэш мэп",
+        "хешмап"
+      ],
+      "description": "Хеш-таблица пар ключ-значение без гарантии порядка обхода.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.array-list",
+      "canonical": "ArrayList",
+      "aliases": [
+        "эррей лист",
+        "аррейлист"
+      ],
+      "description": "Изменяемый список на основе растущего массива.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "java.big-decimal",
+      "canonical": "BigDecimal",
+      "aliases": [
+        "биг десимал",
+        "бигдецимал"
+      ],
+      "description": "Десятичное число произвольной точности с управляемым округлением.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "java.nio",
+      "canonical": "NIO",
+      "aliases": [
+        "эн ай о",
+        "нио"
+      ],
+      "description": "API буферов, каналов и связанных средств ввода-вывода Java.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "java.maven",
+      "canonical": "Maven",
+      "aliases": [
+        "мэйвен",
+        "мавен"
+      ],
+      "description": "Инструмент сборки и управления зависимостями проекта по модели POM.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "java.gradle",
+      "canonical": "Gradle",
+      "aliases": [
+        "грейдл",
+        "градл"
+      ],
+      "description": "Инструмент автоматизации сборки с задачами и управлением зависимостями.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "java.javac",
+      "canonical": "javac",
+      "aliases": [
+        "джава си",
+        "джава компилятор"
+      ],
+      "description": "Компилятор исходного кода Java в файлы классов.",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

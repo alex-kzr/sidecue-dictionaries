@@ -1,0 +1,779 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-engineering",
+  "name": "AI: агенты, оценка и эксплуатация",
+  "description": "Интеграция моделей и инструментов, оценка ответов и эксплуатация. Фреймворки обозначены отдельно от понятий. Подключение всего набора не гарантирует качество распознавания. Дополнен общими терминами пакета it-terminology; происхождение описано в bundled-provenance.json.",
+  "scope": "common",
+  "revision": 3,
+  "terms": [
+    {
+      "id": "aie.mcp",
+      "canonical": "MCP",
+      "aliases": [
+        "эм си пи",
+        "эмсипи"
+      ],
+      "description": "Model Context Protocol: протокол взаимодействия AI-приложений с инструментами и данными.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.tool-calling",
+      "canonical": "tool calling",
+      "aliases": [
+        "тул коллинг",
+        "вызов инструментов",
+        "вызов инструмента",
+        "тулколлинг"
+      ],
+      "description": "Запрос моделью выполнения доступного инструмента.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.function-calling",
+      "canonical": "function calling",
+      "aliases": [
+        "фанкшн коллинг",
+        "вызов функций",
+        "вызов функции"
+      ],
+      "description": "Структурированное обращение модели к объявленной функции.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.ai-agent",
+      "canonical": "AI agent",
+      "aliases": [
+        "эй ай агент",
+        "ИИ-агент",
+        "аи агент",
+        "ии агент",
+        "агент ии",
+        "агент искусственного интеллекта"
+      ],
+      "description": "Программная система, использующая модель для последовательного выполнения задач.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.agentic-workflow",
+      "canonical": "agentic workflow",
+      "aliases": [
+        "агентный процесс",
+        "агентный рабочий процесс",
+        "агентный воркфлоу"
+      ],
+      "description": "Процесс работы с последовательностью действий AI-агентов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.tool-use",
+      "canonical": "tool use",
+      "aliases": [
+        "использование инструментов",
+        "тул юз",
+        "применение инструментов"
+      ],
+      "description": "Использование моделью внешних функций или источников данных.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.orchestration",
+      "canonical": "orchestration",
+      "aliases": [
+        "оркестрация",
+        "оркестровка"
+      ],
+      "description": "Координация шагов, моделей и инструментов в процессе.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.structured-output",
+      "canonical": "structured output",
+      "aliases": [
+        "структурированный ответ",
+        "структурированный вывод",
+        "ответ по схеме"
+      ],
+      "description": "Ответ модели в заданной машинно-проверяемой структуре.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.json-schema",
+      "canonical": "JSON Schema",
+      "aliases": [
+        "джейсон схема",
+        "схема джейсон"
+      ],
+      "description": "Стандарт описания и проверки структуры JSON-данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.guardrails",
+      "canonical": "guardrails",
+      "aliases": [
+        "гардрейлс",
+        "защитные ограничения",
+        "гардрейлы",
+        "защитные барьеры",
+        "ограничители"
+      ],
+      "description": "Проверки и ограничения входов, действий или ответов модели.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.prompt-injection",
+      "canonical": "prompt injection",
+      "aliases": [
+        "промпт-инъекция",
+        "промпт инжекшн",
+        "инъекция промпта",
+        "внедрение инструкций"
+      ],
+      "description": "Попытка изменить инструкции модели через недоверенные данные.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.jailbreak",
+      "canonical": "jailbreak",
+      "aliases": [
+        "джейлбрейк",
+        "обход ограничений модели"
+      ],
+      "description": "Попытка обойти заданные ограничения поведения модели.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.evaluation",
+      "canonical": "evaluation",
+      "aliases": [
+        "эвальюэйшн",
+        "оценка модели",
+        "оценка качества модели"
+      ],
+      "description": "Проверка качества и поведения модели на выбранных задачах.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.benchmark",
+      "canonical": "benchmark",
+      "aliases": [
+        "бенчмарк",
+        "бенч",
+        "сравнительный тест"
+      ],
+      "description": "Набор задач и методика сравнительной проверки.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.precision",
+      "canonical": "precision",
+      "aliases": [
+        "точность положительных предсказаний",
+        "пресижн"
+      ],
+      "description": "Доля верных положительных результатов среди всех положительных предсказаний.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.recall",
+      "canonical": "recall",
+      "aliases": [
+        "полнота",
+        "реколл",
+        "полнота поиска"
+      ],
+      "description": "Доля найденных объектов положительного класса среди всех объектов этого класса.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.f1-score",
+      "canonical": "F1 score",
+      "aliases": [
+        "эф один",
+        "эф один скор",
+        "эф один метрика"
+      ],
+      "description": "Гармоническое среднее precision и recall.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.latency",
+      "canonical": "latency",
+      "aliases": [
+        "латенси",
+        "задержка ответа",
+        "латентность",
+        "время отклика"
+      ],
+      "description": "Время от запроса до соответствующего результата.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.throughput",
+      "canonical": "throughput",
+      "aliases": [
+        "пропускная способность",
+        "пропускная способность системы"
+      ],
+      "description": "Количество обработанной работы за единицу времени.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.batching",
+      "canonical": "batching",
+      "aliases": [
+        "батчинг",
+        "пакетная обработка",
+        "объединение в батчи"
+      ],
+      "description": "Совместная обработка нескольких запросов или примеров.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.streaming",
+      "canonical": "streaming",
+      "aliases": [
+        "стриминг",
+        "потоковая выдача",
+        "потоковая передача",
+        "стриминг ответа"
+      ],
+      "description": "Постепенная передача результатов по мере их появления.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.quantization",
+      "canonical": "quantization",
+      "aliases": [
+        "квантизация",
+        "квантование"
+      ],
+      "description": "Представление значений модели с уменьшенной числовой точностью.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.lora",
+      "canonical": "LoRA",
+      "aliases": [
+        "лора",
+        "лоу ра",
+        "низкоранговая адаптация"
+      ],
+      "description": "Low-Rank Adaptation: метод адаптации модели с низкоранговыми матрицами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.qlora",
+      "canonical": "QLoRA",
+      "aliases": [
+        "кью лора",
+        "кьюлора"
+      ],
+      "description": "Метод дообучения с квантованной базовой моделью и адаптерами LoRA.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.distillation",
+      "canonical": "distillation",
+      "aliases": [
+        "дистилляция",
+        "дистилляция знаний",
+        "дистилляция модели"
+      ],
+      "description": "Передача поведения одной модели другой через обучающие сигналы.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.onnx",
+      "canonical": "ONNX",
+      "aliases": [
+        "онникс",
+        "оникс"
+      ],
+      "description": "Open Neural Network Exchange: формат представления моделей.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "aie.pytorch",
+      "canonical": "PyTorch",
+      "aliases": [
+        "пайторч",
+        "пай торч"
+      ],
+      "description": "Фреймворк машинного обучения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.tensorflow",
+      "canonical": "TensorFlow",
+      "aliases": [
+        "тензорфлоу",
+        "тенсорфлоу"
+      ],
+      "description": "Фреймворк машинного обучения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.vllm",
+      "canonical": "vLLM",
+      "aliases": [
+        "ви эл эл эм",
+        "ви элэлэм"
+      ],
+      "description": "Библиотека исполнения и обслуживания языковых моделей.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.hugging-face",
+      "canonical": "Hugging Face",
+      "aliases": [
+        "хаггинг фейс",
+        "хаггингфейс",
+        "хагин фейс"
+      ],
+      "description": "Платформа и экосистема инструментов для работы с моделями.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.multi-agent",
+      "canonical": "Multi-agent",
+      "aliases": [
+        "мультиагент",
+        "мульти эйджент",
+        "мультиагентная система",
+        "многоагентная система"
+      ],
+      "description": "Система нескольких агентов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.agent-orchestration",
+      "canonical": "Agent Orchestration",
+      "aliases": [
+        "оркестрация агентов",
+        "координация агентов"
+      ],
+      "description": "Координация исполнения агентов",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.agent-runtime",
+      "canonical": "Agent Runtime",
+      "aliases": [
+        "агент рантайм",
+        "среда выполнения агента"
+      ],
+      "description": "Среда выполнения агента",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.agent-harness",
+      "canonical": "Agent Harness",
+      "aliases": [
+        "агент харнесс",
+        "харнесс",
+        "обвязка агента",
+        "харнес"
+      ],
+      "description": "Обвязка управления агентом",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.mcp-server",
+      "canonical": "MCP Server",
+      "aliases": [
+        "эм си пи сервер",
+        "сервер эм си пи",
+        "эмсипи сервер"
+      ],
+      "description": "Сервер инструментов MCP",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.acp",
+      "canonical": "ACP",
+      "aliases": [
+        "эй си пи",
+        "протокол взаимодействия с агентами"
+      ],
+      "description": "Протокол взаимодействия с агентами; требуется контекстная конкретизация",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.skill",
+      "canonical": "Skill",
+      "aliases": [
+        "скилл",
+        "скил",
+        "навык агента",
+        "скиллы"
+      ],
+      "description": "Переиспользуемая инструкция или навык агента",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.subagent",
+      "canonical": "Subagent",
+      "aliases": [
+        "сабагент",
+        "субагент",
+        "подагент",
+        "субагенты",
+        "сабагенты"
+      ],
+      "description": "Вспомогательный агент",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.orchestrator",
+      "canonical": "Orchestrator",
+      "aliases": [
+        "оркестратор",
+        "координатор агентов"
+      ],
+      "description": "Координатор задач агентов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.planner",
+      "canonical": "Planner",
+      "aliases": [
+        "планнер",
+        "планировщик",
+        "планировщик задач"
+      ],
+      "description": "Компонент планирования",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.executor",
+      "canonical": "Executor",
+      "aliases": [
+        "экзекьютор",
+        "исполнитель",
+        "исполнитель задач"
+      ],
+      "description": "Компонент выполнения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dispatcher",
+      "canonical": "Dispatcher",
+      "aliases": [
+        "диспетчер",
+        "диспатчер",
+        "диспетчер задач"
+      ],
+      "description": "Распределитель задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.checkpoint",
+      "canonical": "Checkpoint",
+      "aliases": [
+        "чекпоинт",
+        "контрольная точка",
+        "чекпойнт"
+      ],
+      "description": "Сохранённое состояние выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.human-in-the-loop",
+      "canonical": "Human-in-the-loop",
+      "aliases": [
+        "хьюман ин зе луп",
+        "человек в контуре"
+      ],
+      "description": "Участие человека в цикле принятия решений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.approval",
+      "canonical": "Approval",
+      "aliases": [
+        "апрув",
+        "подтверждение",
+        "одобрение",
+        "согласование"
+      ],
+      "description": "Подтверждение действия",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.escalation",
+      "canonical": "Escalation",
+      "aliases": [
+        "эскалация",
+        "передача на следующий уровень"
+      ],
+      "description": "Передача вопроса на следующий уровень",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.memory",
+      "canonical": "Memory",
+      "aliases": [
+        "мемори",
+        "память агента",
+        "агентная память"
+      ],
+      "description": "Хранение контекста агента",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.state",
+      "canonical": "State",
+      "aliases": [
+        "стейт",
+        "состояние",
+        "состояние агента"
+      ],
+      "description": "Текущее состояние процесса",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.workflow",
+      "canonical": "Workflow",
+      "aliases": [
+        "воркфлоу",
+        "рабочий процесс",
+        "воркфлоу агента"
+      ],
+      "description": "Последовательность этапов работы",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.task-queue",
+      "canonical": "Task Queue",
+      "aliases": [
+        "таск кью",
+        "очередь задач",
+        "очередь заданий"
+      ],
+      "description": "Очередь задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.codex-cli",
+      "canonical": "Codex CLI",
+      "aliases": [
+        "кодекс си эл ай",
+        "кодекс",
+        "кодекс цли"
+      ],
+      "description": "Командный интерфейс Codex",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.claude-code",
+      "canonical": "Claude Code",
+      "aliases": [
+        "клод код",
+        "клауд код",
+        "клодкод"
+      ],
+      "description": "Агентный CLI для разработки",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.openai-agents-sdk",
+      "canonical": "OpenAI Agents SDK",
+      "aliases": [
+        "опен эй ай эйджентс эс ди кей",
+        "набор средств разработки агентов опен эй ай"
+      ],
+      "description": "SDK для агентных приложений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langchain",
+      "canonical": "LangChain",
+      "aliases": [
+        "лангчейн",
+        "лэнгчейн"
+      ],
+      "description": "Фреймворк для LLM-приложений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langgraph",
+      "canonical": "LangGraph",
+      "aliases": [
+        "лангграф",
+        "лэнгграф"
+      ],
+      "description": "Библиотека графовых agent workflow",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langsmith",
+      "canonical": "LangSmith",
+      "aliases": [
+        "лангсмит",
+        "лэнгсмит"
+      ],
+      "description": "Платформа трассировки и оценки LLM",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.autogen",
+      "canonical": "AutoGen",
+      "aliases": [
+        "автоджен",
+        "автоген"
+      ],
+      "description": "Фреймворк мультиагентных систем",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.crewai",
+      "canonical": "CrewAI",
+      "aliases": [
+        "кру эй ай",
+        "крю эй ай"
+      ],
+      "description": "Фреймворк агентных команд",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.paperclip",
+      "canonical": "Paperclip",
+      "aliases": [
+        "пейперклип",
+        "пейпер клип"
+      ],
+      "description": "Платформа управления агентной работой",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.gas-city",
+      "canonical": "Gas City",
+      "aliases": [
+        "газ сити",
+        "гэс сити"
+      ],
+      "description": "Система оркестрации агентной разработки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.asr",
+      "canonical": "ASR",
+      "aliases": [
+        "эй эс ар",
+        "автоматическое распознавание речи",
+        "распознавание речи"
+      ],
+      "description": "Автоматическое распознавание речи",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.stt",
+      "canonical": "STT",
+      "aliases": [
+        "эс ти ти",
+        "спич ту текст",
+        "речь в текст",
+        "преобразование речи в текст"
+      ],
+      "description": "Преобразование речи в текст",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.tts",
+      "canonical": "TTS",
+      "aliases": [
+        "ти ти эс",
+        "текст ту спич",
+        "синтез речи",
+        "текст в речь"
+      ],
+      "description": "Преобразование текста в речь",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.deepgram",
+      "canonical": "Deepgram",
+      "aliases": [
+        "дипграм",
+        "дип грам"
+      ],
+      "description": "Платформа обработки речи",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.whisper",
+      "canonical": "Whisper",
+      "aliases": [
+        "виспер",
+        "уиспер"
+      ],
+      "description": "Модель распознавания речи",
+      "enabled": true,
+      "priority": 95
+    }
+  ]
+}

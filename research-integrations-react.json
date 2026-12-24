@@ -1,0 +1,510 @@
+{
+  "reviewedDate": "2026-10-12",
+  "authorship": "New concise definitions curated for SD; primary sources verify names and meaning. No documentation prose copied.",
+  "dictionaries": [
+    {
+      "dictionaryId": "common.it-integrations",
+      "terms": 49,
+      "origins": [
+        {
+          "termId": "tech.api",
+          "canonical": "API",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.rest",
+          "canonical": "REST",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.rest-api",
+          "canonical": "REST API",
+          "definition": "curated-v4"
+        },
+        {
+          "termId": "tech.grpc",
+          "canonical": "gRPC",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.http",
+          "canonical": "HTTP",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.https",
+          "canonical": "HTTPS",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.websocket",
+          "canonical": "WebSocket",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.openapi",
+          "canonical": "OpenAPI",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "aie.json-schema",
+          "canonical": "JSON Schema",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.protobuf",
+          "canonical": "Protocol Buffers",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.asyncapi",
+          "canonical": "AsyncAPI",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.synchronous",
+          "canonical": "Synchronous Call",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.asynchronous",
+          "canonical": "Asynchronous Message",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.request-reply",
+          "canonical": "Request-Reply",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.pubsub",
+          "canonical": "Publish-Subscribe",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.event-driven",
+          "canonical": "Event-driven Architecture",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.message-broker",
+          "canonical": "Message Broker",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.kafka",
+          "canonical": "Kafka",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.rabbitmq",
+          "canonical": "RabbitMQ",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.amqp",
+          "canonical": "AMQP",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.consumer-group",
+          "canonical": "Consumer Group",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.acknowledgement",
+          "canonical": "Acknowledgement",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.publisher-confirms",
+          "canonical": "Publisher Confirms",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.dead-letter-queue",
+          "canonical": "Dead Letter Queue",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.at-least-once",
+          "canonical": "At-least-once",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.at-most-once",
+          "canonical": "At-most-once",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.idempotency",
+          "canonical": "Idempotency",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.idempotency-key",
+          "canonical": "Idempotency Key",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.deduplication",
+          "canonical": "Deduplication",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.retry",
+          "canonical": "Retry",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.backoff",
+          "canonical": "Exponential Backoff",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.jitter",
+          "canonical": "Jitter",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.timeout",
+          "canonical": "Timeout",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.deadline",
+          "canonical": "Deadline",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.circuit-breaker",
+          "canonical": "Circuit Breaker",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.backpressure",
+          "canonical": "Backpressure",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.outbox",
+          "canonical": "Transactional Outbox",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.webhook",
+          "canonical": "Webhook",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.oauth",
+          "canonical": "OAuth",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.client-credentials",
+          "canonical": "Client Credentials",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.jwt",
+          "canonical": "JWT",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.mtls",
+          "canonical": "mTLS",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "tech.hmac",
+          "canonical": "HMAC",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "integration.correlation-id",
+          "canonical": "Correlation ID",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.schema-evolution",
+          "canonical": "Schema Evolution",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.backward-compatibility",
+          "canonical": "Backward Compatibility",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.contract-test",
+          "canonical": "Contract Test",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "integration.pagination",
+          "canonical": "Pagination",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "tech.rate-limiting",
+          "canonical": "Rate Limiting",
+          "definition": "reused-v2"
+        }
+      ],
+      "primarySources": [
+        "https://spec.openapis.org/oas/v3.2.0.html",
+        "https://www.asyncapi.com/docs/reference/specification/v3.0.0",
+        "https://grpc.io/docs/what-is-grpc/core-concepts/",
+        "https://www.rabbitmq.com/docs/confirms",
+        "https://www.rabbitmq.com/docs/dlx",
+        "https://kafka.apache.org/43/design/design/",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/retry",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker",
+        "https://www.rfc-editor.org/rfc/rfc6749",
+        "https://www.rfc-editor.org/rfc/rfc7519",
+        "https://www.rfc-editor.org/rfc/rfc8446",
+        "https://learn.microsoft.com/en-us/azure/architecture/databases/guide/transactional-outbox-cosmos",
+        "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+        "https://developers.deepgram.com/docs/keyterm"
+      ],
+      "revision": 3,
+      "status": "enriched"
+    },
+    {
+      "dictionaryId": "common.frontend-react",
+      "terms": 44,
+      "origins": [
+        {
+          "termId": "tech.react",
+          "canonical": "React",
+          "definition": "reused-v2"
+        },
+        {
+          "termId": "react.jsx",
+          "canonical": "JSX",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.component",
+          "canonical": "React Component",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.props",
+          "canonical": "Props",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.state",
+          "canonical": "React State",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.hook",
+          "canonical": "React Hook",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-state",
+          "canonical": "useState",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-effect",
+          "canonical": "useEffect",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-ref",
+          "canonical": "useRef",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-context",
+          "canonical": "useContext",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-reducer",
+          "canonical": "useReducer",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-memo",
+          "canonical": "useMemo",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-callback",
+          "canonical": "useCallback",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-id",
+          "canonical": "useId",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-layout-effect",
+          "canonical": "useLayoutEffect",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-transition",
+          "canonical": "useTransition",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-deferred-value",
+          "canonical": "useDeferredValue",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-sync-external-store",
+          "canonical": "useSyncExternalStore",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-imperative-handle",
+          "canonical": "useImperativeHandle",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-action-state",
+          "canonical": "useActionState",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-optimistic",
+          "canonical": "useOptimistic",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.use-form-status",
+          "canonical": "useFormStatus",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.context",
+          "canonical": "React Context",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.create-context",
+          "canonical": "createContext",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.memo",
+          "canonical": "React.memo",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.lazy",
+          "canonical": "React.lazy",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.suspense",
+          "canonical": "Suspense",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.strict-mode",
+          "canonical": "StrictMode",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.fragment",
+          "canonical": "Fragment",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.profiler",
+          "canonical": "Profiler",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.create-root",
+          "canonical": "createRoot",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.hydrate-root",
+          "canonical": "hydrateRoot",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.create-portal",
+          "canonical": "createPortal",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.flush-sync",
+          "canonical": "flushSync",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.controlled",
+          "canonical": "Controlled Component",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.uncontrolled",
+          "canonical": "Uncontrolled Component",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.lifting-state",
+          "canonical": "Lifting State Up",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.effect-cleanup",
+          "canonical": "Effect Cleanup",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.dependency-array",
+          "canonical": "Dependency Array",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.key",
+          "canonical": "React Key",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.hydration",
+          "canonical": "Hydration",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.server-component",
+          "canonical": "Server Component",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.client-component",
+          "canonical": "Client Component",
+          "definition": "curated-v3"
+        },
+        {
+          "termId": "react.error-boundary",
+          "canonical": "Error Boundary",
+          "definition": "curated-v3"
+        }
+      ],
+      "primarySources": [
+        "https://react.dev/reference/react",
+        "https://react.dev/reference/react-dom",
+        "https://react.dev/reference/react-dom/client",
+        "https://react.dev/learn/sharing-state-between-components",
+        "https://react.dev/learn/synchronizing-with-effects",
+        "https://react.dev/reference/react/Component",
+        "https://react.dev/reference/rsc/server-components"
+      ]
+    }
+  ]
+}

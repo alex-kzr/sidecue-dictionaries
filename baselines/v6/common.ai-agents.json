@@ -1,0 +1,392 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-agents",
+  "name": "AI: агенты и оркестрация",
+  "description": "Автономные агенты, инструменты, протоколы и циклы работы. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "aie.ai-agent",
+      "canonical": "AI agent",
+      "aliases": [
+        "эй ай агент",
+        "ИИ-агент",
+        "аи агент"
+      ],
+      "description": "Программная система, использующая модель для последовательного выполнения задач.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.multi-agent",
+      "canonical": "Multi-agent",
+      "aliases": [
+        "мультиагент",
+        "мульти эйджент"
+      ],
+      "description": "Система нескольких агентов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.agent-orchestration",
+      "canonical": "Agent Orchestration",
+      "aliases": [
+        "оркестрация агентов"
+      ],
+      "description": "Координация исполнения агентов",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.agent-runtime",
+      "canonical": "Agent Runtime",
+      "aliases": [
+        "агент рантайм"
+      ],
+      "description": "Среда выполнения агента",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.agent-harness",
+      "canonical": "Agent Harness",
+      "aliases": [
+        "агент харнесс",
+        "харнесс"
+      ],
+      "description": "Обвязка управления агентом",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.mcp",
+      "canonical": "MCP",
+      "aliases": [
+        "эм си пи"
+      ],
+      "description": "Model Context Protocol: протокол взаимодействия AI-приложений с инструментами и данными.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.mcp-server",
+      "canonical": "MCP Server",
+      "aliases": [
+        "эм си пи сервер"
+      ],
+      "description": "Сервер инструментов MCP",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.acp",
+      "canonical": "ACP",
+      "aliases": [
+        "эй си пи"
+      ],
+      "description": "Протокол взаимодействия с агентами; требуется контекстная конкретизация",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.tool-use",
+      "canonical": "tool use",
+      "aliases": [
+        "использование инструментов",
+        "тул юз"
+      ],
+      "description": "Использование моделью внешних функций или источников данных.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.tool-calling",
+      "canonical": "tool calling",
+      "aliases": [
+        "тул коллинг",
+        "вызов инструментов"
+      ],
+      "description": "Запрос моделью выполнения доступного инструмента.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.skill",
+      "canonical": "Skill",
+      "aliases": [
+        "скилл",
+        "скил"
+      ],
+      "description": "Переиспользуемая инструкция или навык агента",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.subagent",
+      "canonical": "Subagent",
+      "aliases": [
+        "сабагент",
+        "субагент"
+      ],
+      "description": "Вспомогательный агент",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.orchestrator",
+      "canonical": "Orchestrator",
+      "aliases": [
+        "оркестратор"
+      ],
+      "description": "Координатор задач агентов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.planner",
+      "canonical": "Planner",
+      "aliases": [
+        "планнер",
+        "планировщик"
+      ],
+      "description": "Компонент планирования",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.executor",
+      "canonical": "Executor",
+      "aliases": [
+        "экзекьютор",
+        "исполнитель"
+      ],
+      "description": "Компонент выполнения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dispatcher",
+      "canonical": "Dispatcher",
+      "aliases": [
+        "диспетчер",
+        "диспатчер"
+      ],
+      "description": "Распределитель задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.checkpoint",
+      "canonical": "Checkpoint",
+      "aliases": [
+        "чекпоинт"
+      ],
+      "description": "Сохранённое состояние выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.human-in-the-loop",
+      "canonical": "Human-in-the-loop",
+      "aliases": [
+        "хьюман ин зе луп"
+      ],
+      "description": "Участие человека в цикле принятия решений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.approval",
+      "canonical": "Approval",
+      "aliases": [
+        "апрув",
+        "подтверждение"
+      ],
+      "description": "Подтверждение действия",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.escalation",
+      "canonical": "Escalation",
+      "aliases": [
+        "эскалация"
+      ],
+      "description": "Передача вопроса на следующий уровень",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.guardrails",
+      "canonical": "guardrails",
+      "aliases": [
+        "гардрейлс",
+        "защитные ограничения",
+        "гардрейлы"
+      ],
+      "description": "Проверки и ограничения входов, действий или ответов модели.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.memory",
+      "canonical": "Memory",
+      "aliases": [
+        "мемори",
+        "память агента"
+      ],
+      "description": "Хранение контекста агента",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.state",
+      "canonical": "State",
+      "aliases": [
+        "стейт",
+        "состояние"
+      ],
+      "description": "Текущее состояние процесса",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.workflow",
+      "canonical": "Workflow",
+      "aliases": [
+        "воркфлоу"
+      ],
+      "description": "Последовательность этапов работы",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.task-queue",
+      "canonical": "Task Queue",
+      "aliases": [
+        "таск кью",
+        "очередь задач"
+      ],
+      "description": "Очередь задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.codex-cli",
+      "canonical": "Codex CLI",
+      "aliases": [
+        "кодекс си эл ай",
+        "кодекс"
+      ],
+      "description": "Командный интерфейс Codex",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.claude-code",
+      "canonical": "Claude Code",
+      "aliases": [
+        "клод код",
+        "клауд код"
+      ],
+      "description": "Агентный CLI для разработки",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.openai-agents-sdk",
+      "canonical": "OpenAI Agents SDK",
+      "aliases": [
+        "опен эй ай эйджентс эс ди кей"
+      ],
+      "description": "SDK для агентных приложений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langchain",
+      "canonical": "LangChain",
+      "aliases": [
+        "лангчейн"
+      ],
+      "description": "Фреймворк для LLM-приложений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langgraph",
+      "canonical": "LangGraph",
+      "aliases": [
+        "лангграф"
+      ],
+      "description": "Библиотека графовых agent workflow",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.langsmith",
+      "canonical": "LangSmith",
+      "aliases": [
+        "лангсмит"
+      ],
+      "description": "Платформа трассировки и оценки LLM",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.autogen",
+      "canonical": "AutoGen",
+      "aliases": [
+        "автоджен"
+      ],
+      "description": "Фреймворк мультиагентных систем",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.crewai",
+      "canonical": "CrewAI",
+      "aliases": [
+        "кру эй ай"
+      ],
+      "description": "Фреймворк агентных команд",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.paperclip",
+      "canonical": "Paperclip",
+      "aliases": [
+        "пейперклип"
+      ],
+      "description": "Платформа управления агентной работой",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.gas-city",
+      "canonical": "Gas City",
+      "aliases": [
+        "газ сити",
+        "гэс сити"
+      ],
+      "description": "Система оркестрации агентной разработки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.prompt-injection",
+      "canonical": "prompt injection",
+      "aliases": [
+        "промпт-инъекция",
+        "промпт инжекшн"
+      ],
+      "description": "Попытка изменить инструкции модели через недоверенные данные.",
+      "enabled": true,
+      "priority": 95
+    }
+  ],
+  "projectId": null
+}

@@ -1,0 +1,814 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-general",
+  "name": "IT: общие понятия",
+  "description": "Универсальная терминология для технических обсуждений. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 5,
+  "terms": [
+    {
+      "id": "tech.react",
+      "canonical": "React",
+      "aliases": [
+        "реакт",
+        "реакт джей эс",
+        "реакта",
+        "реакте"
+      ],
+      "description": "Библиотека построения пользовательских интерфейсов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.nodejs",
+      "canonical": "Node.js",
+      "aliases": [
+        "нод джей эс",
+        "нод джс",
+        "нода",
+        "ноуд",
+        "ноджс",
+        "ноде"
+      ],
+      "description": "Среда выполнения JavaScript.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tauri",
+      "canonical": "Tauri",
+      "aliases": [
+        "таури",
+        "таври"
+      ],
+      "description": "Фреймворк настольных приложений с веб-интерфейсом.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.vite",
+      "canonical": "Vite",
+      "aliases": [
+        "вит",
+        "вайт",
+        "вит джей эс"
+      ],
+      "description": "Инструмент разработки и сборки веб-приложений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.git",
+      "canonical": "Git",
+      "aliases": [
+        "гит",
+        "гита",
+        "гите"
+      ],
+      "description": "Распределённая система управления версиями.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.github",
+      "canonical": "GitHub",
+      "aliases": [
+        "гитхаб",
+        "гит хаб",
+        "гитхаба",
+        "гитхабе"
+      ],
+      "description": "Платформа размещения Git-репозиториев.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.docker",
+      "canonical": "Docker",
+      "aliases": [
+        "докер",
+        "докера",
+        "докере"
+      ],
+      "description": "Платформа контейнеризации.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.kubernetes",
+      "canonical": "Kubernetes",
+      "aliases": [
+        "кубернетес",
+        "кубер",
+        "k8s",
+        "кей эйтс",
+        "кубернетис",
+        "кубернетс",
+        "кубера",
+        "кубере",
+        "куберу",
+        "кубы"
+      ],
+      "description": "Система оркестрации контейнеров.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.linux",
+      "canonical": "Linux",
+      "aliases": [
+        "линукс",
+        "линух",
+        "линуксом",
+        "линуксе"
+      ],
+      "description": "Семейство операционных систем на ядре Linux.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.windows",
+      "canonical": "Windows",
+      "aliases": [
+        "виндоус",
+        "винда",
+        "винды",
+        "винде",
+        "винду",
+        "виндовс"
+      ],
+      "description": "Семейство операционных систем Microsoft.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.macos",
+      "canonical": "macOS",
+      "aliases": [
+        "мак ос",
+        "макось",
+        "макос",
+        "мак о эс"
+      ],
+      "description": "Операционная система для компьютеров Apple Mac.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.postgresql",
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "постгрес",
+        "постгрескьюэл",
+        "постгрэс",
+        "постгреса",
+        "постгресе",
+        "постгре",
+        "постгрес ку эл"
+      ],
+      "description": "Реляционная система управления базами данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.redis",
+      "canonical": "Redis",
+      "aliases": [
+        "редис",
+        "редиса",
+        "редисе"
+      ],
+      "description": "Хранилище данных типа ключ–значение.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mongodb",
+      "canonical": "MongoDB",
+      "aliases": [
+        "монго",
+        "монгодиби",
+        "монга",
+        "монги",
+        "монгу",
+        "монге",
+        "монго дб"
+      ],
+      "description": "Документная система управления базами данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.sqlite",
+      "canonical": "SQLite",
+      "aliases": [
+        "эс кью лайт",
+        "скьюлайт",
+        "эс ку лайт",
+        "сиквел лайт"
+      ],
+      "description": "Встраиваемая реляционная база данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.sql",
+      "canonical": "SQL",
+      "aliases": [
+        "эс кью эл",
+        "эскуэль",
+        "сиквел",
+        "скуль",
+        "скьюэл",
+        "эс ку эл"
+      ],
+      "description": "Язык запросов к реляционным данным.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.api",
+      "canonical": "API",
+      "aliases": [
+        "эй пи ай",
+        "апи",
+        "апишка",
+        "апишку",
+        "апишки",
+        "программный интерфейс",
+        "интерфейс программирования приложений"
+      ],
+      "description": "Программный интерфейс приложения.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rest",
+      "canonical": "REST",
+      "aliases": [
+        "рест",
+        "рэст",
+        "рест архитектура"
+      ],
+      "description": "Архитектурный стиль взаимодействия по сети.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.graphql",
+      "canonical": "GraphQL",
+      "aliases": [
+        "графкьюэл",
+        "граф ку эл",
+        "граф кью эл"
+      ],
+      "description": "Язык запросов и подход к API.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.websocket",
+      "canonical": "WebSocket",
+      "aliases": [
+        "вебсокет",
+        "веб сокет",
+        "вебсокеты"
+      ],
+      "description": "Протокол двусторонней связи поверх TCP.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.http",
+      "canonical": "HTTP",
+      "aliases": [
+        "эйч ти ти пи",
+        "аш ти ти пи",
+        "протокол передачи гипертекста"
+      ],
+      "description": "Протокол передачи гипертекста.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.https",
+      "canonical": "HTTPS",
+      "aliases": [
+        "эйч ти ти пи эс",
+        "аш ти ти пи эс",
+        "защищённый протокол передачи гипертекста"
+      ],
+      "description": "HTTP с защитой соединения через TLS.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.json",
+      "canonical": "JSON",
+      "aliases": [
+        "джейсон",
+        "джей сон",
+        "джсон",
+        "джейсон файл"
+      ],
+      "description": "Текстовый формат обмена структурированными данными.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.yaml",
+      "canonical": "YAML",
+      "aliases": [
+        "ямл",
+        "ямэл",
+        "ямл файл",
+        "ямл формат"
+      ],
+      "description": "Текстовый формат сериализации данных и конфигурации.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.tcp",
+      "canonical": "TCP",
+      "aliases": [
+        "ти си пи",
+        "тэ цэ пэ"
+      ],
+      "description": "Транспортный протокол с надёжной доставкой.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.udp",
+      "canonical": "UDP",
+      "aliases": [
+        "ю ди пи",
+        "ю ди пи протокол"
+      ],
+      "description": "Транспортный протокол датаграмм.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.cicd",
+      "canonical": "CI/CD",
+      "aliases": [
+        "си ай си ди",
+        "си ай слэш си ди",
+        "непрерывная интеграция и доставка",
+        "сиай сиди"
+      ],
+      "description": "Непрерывная интеграция и доставка изменений.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.oauth",
+      "canonical": "OAuth",
+      "aliases": [
+        "оу авт",
+        "оавт",
+        "оаут",
+        "оу аус"
+      ],
+      "description": "Семейство протоколов делегирования авторизации.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.jwt",
+      "canonical": "JWT",
+      "aliases": [
+        "джей дабл ю ти",
+        "джот",
+        "джей дабл ю ти токен"
+      ],
+      "description": "JSON Web Token: формат токена с набором утверждений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.grpc",
+      "canonical": "gRPC",
+      "aliases": [
+        "джи ар пи си",
+        "джиарписи"
+      ],
+      "description": "Фреймворк удалённых вызовов процедур.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.sdk",
+      "canonical": "SDK",
+      "aliases": [
+        "эс ди кей",
+        "набор средств разработки",
+        "сдк"
+      ],
+      "description": "Набор инструментов разработки для платформы или API.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.cli",
+      "canonical": "CLI",
+      "aliases": [
+        "си эл ай",
+        "интерфейс командной строки",
+        "цли"
+      ],
+      "description": "Интерфейс командной строки.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.xml",
+      "canonical": "XML",
+      "aliases": [
+        "икс эм эл",
+        "иксэмэль",
+        "икс эм эль"
+      ],
+      "description": "Язык разметки данных",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.csv",
+      "canonical": "CSV",
+      "aliases": [
+        "си эс ви",
+        "цсв",
+        "цэ эс вэ"
+      ],
+      "description": "Табличный формат обмена данными",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.uuid",
+      "canonical": "UUID",
+      "aliases": [
+        "ю ю ай ди",
+        "универсальный уникальный идентификатор",
+        "ююайди"
+      ],
+      "description": "Универсальный уникальный идентификатор",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ulid",
+      "canonical": "ULID",
+      "aliases": [
+        "юлид",
+        "ю эл ай ди",
+        "улид"
+      ],
+      "description": "Лексикографически сортируемый идентификатор",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mvp",
+      "canonical": "MVP",
+      "aliases": [
+        "эм ви пи",
+        "минимально жизнеспособный продукт",
+        "мвп"
+      ],
+      "description": "Минимально жизнеспособный продукт",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.poc",
+      "canonical": "PoC",
+      "aliases": [
+        "пи оу си",
+        "пруф оф концепт",
+        "проверка концепции",
+        "подтверждение концепции",
+        "пруф концепции"
+      ],
+      "description": "Проверка осуществимости идеи",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.rfc",
+      "canonical": "RFC",
+      "aliases": [
+        "ар эф си",
+        "запрос комментариев"
+      ],
+      "description": "Документ предложения или технический стандарт",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.sla",
+      "canonical": "SLA",
+      "aliases": [
+        "эс эл эй",
+        "соглашение об уровне обслуживания",
+        "слэ"
+      ],
+      "description": "Соглашение об уровне обслуживания",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.slo",
+      "canonical": "SLO",
+      "aliases": [
+        "эс эл оу",
+        "цель уровня обслуживания"
+      ],
+      "description": "Целевой показатель уровня обслуживания",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.sli",
+      "canonical": "SLI",
+      "aliases": [
+        "эс эл ай",
+        "показатель уровня обслуживания"
+      ],
+      "description": "Индикатор уровня обслуживания",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.ui",
+      "canonical": "UI",
+      "aliases": [
+        "ю ай",
+        "пользовательский интерфейс",
+        "юай"
+      ],
+      "description": "Пользовательский интерфейс",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ux",
+      "canonical": "UX",
+      "aliases": [
+        "ю икс",
+        "пользовательский опыт",
+        "юикс"
+      ],
+      "description": "Пользовательский опыт",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ide",
+      "canonical": "IDE",
+      "aliases": [
+        "ай ди и",
+        "интегрированная среда разработки",
+        "идешка"
+      ],
+      "description": "Интегрированная среда разработки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.readme",
+      "canonical": "README",
+      "aliases": [
+        "ридми",
+        "рид ми"
+      ],
+      "description": "Файл с описанием проекта",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.markdown",
+      "canonical": "Markdown",
+      "aliases": [
+        "маркдаун",
+        "марк даун"
+      ],
+      "description": "Язык облегчённой разметки",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.regex",
+      "canonical": "Regex",
+      "aliases": [
+        "регекс",
+        "регулярка",
+        "регулярное выражение",
+        "регулярки",
+        "регэксп",
+        "регексп"
+      ],
+      "description": "Регулярное выражение",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.environment",
+      "canonical": "Environment",
+      "aliases": [
+        "энвайронмент",
+        "окружение",
+        "окружения",
+        "энв"
+      ],
+      "description": "Среда исполнения",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.configuration",
+      "canonical": "Configuration",
+      "aliases": [
+        "конфигурация",
+        "конфиг",
+        "конфигурация приложения"
+      ],
+      "description": "Набор настроек",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.dependency",
+      "canonical": "Dependency",
+      "aliases": [
+        "депенденси",
+        "зависимость",
+        "зависимости",
+        "депа"
+      ],
+      "description": "Зависимость компонента",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.runtime",
+      "canonical": "Runtime",
+      "aliases": [
+        "рантайм",
+        "среда выполнения",
+        "среда исполнения"
+      ],
+      "description": "Среда выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.build",
+      "canonical": "Build",
+      "aliases": [
+        "билд",
+        "сборка",
+        "сбилдить",
+        "билдить",
+        "собрать проект",
+        "билды"
+      ],
+      "description": "Результат или процесс сборки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.release",
+      "canonical": "Release",
+      "aliases": [
+        "релиз",
+        "зарелизить",
+        "выпуск версии",
+        "релизить",
+        "релизы"
+      ],
+      "description": "Выпуск версии программного продукта",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.hotfix",
+      "canonical": "Hotfix",
+      "aliases": [
+        "хотфикс",
+        "срочное исправление",
+        "хот фикс",
+        "хотфиксить"
+      ],
+      "description": "Срочное исправление",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.feature",
+      "canonical": "Feature",
+      "aliases": [
+        "фича",
+        "фичи",
+        "фичу",
+        "фичей",
+        "функциональность"
+      ],
+      "description": "Функциональная возможность",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.bug",
+      "canonical": "Bug",
+      "aliases": [
+        "баг",
+        "бага",
+        "ошибка в коде",
+        "баги",
+        "багов",
+        "багу"
+      ],
+      "description": "Дефект программного обеспечения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.issue",
+      "canonical": "Issue",
+      "aliases": [
+        "ишью",
+        "ишьюс",
+        "ишьюшка"
+      ],
+      "description": "Задача или проблема в трекере",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.ticket",
+      "canonical": "Ticket",
+      "aliases": [
+        "тикет",
+        "тикеты",
+        "тикетик"
+      ],
+      "description": "Запись обращения или задачи",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.log",
+      "canonical": "Log",
+      "aliases": [
+        "лог",
+        "журнал событий",
+        "логи",
+        "логах"
+      ],
+      "description": "Журнал событий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.debug",
+      "canonical": "Debug",
+      "aliases": [
+        "дебаг",
+        "отладка",
+        "дебажить",
+        "отлаживать",
+        "задебажить"
+      ],
+      "description": "Отладка",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.trace",
+      "canonical": "Trace",
+      "aliases": [
+        "трейс",
+        "трассировка",
+        "трейсы"
+      ],
+      "description": "Трассировка исполнения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.metric",
+      "canonical": "Metric",
+      "aliases": [
+        "метрика",
+        "метрики"
+      ],
+      "description": "Числовой показатель состояния системы",
+      "enabled": true,
+      "priority": 85
+    }
+  ]
+}

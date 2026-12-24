@@ -1,0 +1,627 @@
+{
+  "schemaVersion": "1",
+  "id": "common.lang-rust",
+  "name": "Rust: владение и инструменты",
+  "description": "Практические термины языка, стандартных API и инструментов. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.rust",
+      "canonical": "Rust",
+      "aliases": [
+        "раст",
+        "раста",
+        "расте"
+      ],
+      "description": "Язык системного программирования.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "rust.ownership",
+      "canonical": "ownership",
+      "aliases": [
+        "оунершип",
+        "владение раст",
+        "владение",
+        "система владения"
+      ],
+      "description": "Правила владения значениями, определяющие доступ к данным и освобождение ресурсов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "rust.borrow-checker",
+      "canonical": "borrow checker",
+      "aliases": [
+        "борроу чекер",
+        "бороу чекер",
+        "проверка заимствований",
+        "борроу-чекер",
+        "борров чекер"
+      ],
+      "description": "Проверка компилятором допустимости заимствований и времени жизни ссылок.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "rust.borrowing",
+      "canonical": "borrowing",
+      "aliases": [
+        "борроуинг",
+        "бороуинг",
+        "заимствование",
+        "заимствования"
+      ],
+      "description": "Доступ к значению через ссылку без передачи владения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.mutable-borrow",
+      "canonical": "mutable borrow",
+      "aliases": [
+        "мьютабл борроу",
+        "изменяемое заимствование",
+        "мутабельное заимствование"
+      ],
+      "description": "Исключительное заимствование, позволяющее менять значение через изменяемую ссылку.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.lifetime",
+      "canonical": "lifetime",
+      "aliases": [
+        "лайфтайм",
+        "лайф тайм",
+        "время жизни",
+        "лайфтаймы"
+      ],
+      "description": "Время действительности ссылки, учитываемое при проверке заимствований.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.move-semantics",
+      "canonical": "move semantics",
+      "aliases": [
+        "мув семантикс",
+        "семантика перемещения",
+        "перемещение значения"
+      ],
+      "description": "Передача владения значением, после которой прежнее связывание недоступно.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.copy",
+      "canonical": "Copy",
+      "aliases": [
+        "копи трейт",
+        "раст копи",
+        "трейт копирования"
+      ],
+      "description": "Трейт для неявного копирования значений вместо передачи владения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.clone",
+      "canonical": "Clone",
+      "aliases": [
+        "клон трейт",
+        "раст клон",
+        "трейт клонирования"
+      ],
+      "description": "Трейт явного создания копии значения методом clone.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.drop",
+      "canonical": "Drop",
+      "aliases": [
+        "дроп трейт",
+        "раст дроп",
+        "трейт деструктора"
+      ],
+      "description": "Трейт с логикой освобождения ресурсов при уничтожении значения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.trait",
+      "canonical": "trait",
+      "aliases": [
+        "трейт",
+        "трэйт",
+        "типаж",
+        "трейты"
+      ],
+      "description": "Объявление общего поведения, которое могут реализовать разные типы.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.trait-bound",
+      "canonical": "trait bound",
+      "aliases": [
+        "трейт баунд",
+        "трэйт баунд",
+        "ограничение типажа",
+        "ограничение трейта"
+      ],
+      "description": "Ограничение, требующее от типа реализации заданного трейта.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.trait-object",
+      "canonical": "trait object",
+      "aliases": [
+        "трейт обджект",
+        "объект трейта",
+        "трейт-объект",
+        "объект типажа"
+      ],
+      "description": "Значение за указателем с динамической диспетчеризацией методов трейта.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.impl-trait",
+      "canonical": "impl Trait",
+      "aliases": [
+        "импл трейт",
+        "импл трэйт",
+        "импл типаж"
+      ],
+      "description": "Обозначение типа через реализуемый трейт без раскрытия конкретного типа.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.monomorphization",
+      "canonical": "monomorphization",
+      "aliases": [
+        "мономорфизация",
+        "мономорфизация обобщённого кода"
+      ],
+      "description": "Создание компилятором конкретных реализаций обобщённого кода для используемых типов.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "rust.pattern-matching",
+      "canonical": "pattern matching",
+      "aliases": [
+        "паттерн мэтчинг",
+        "сопоставление с образцом",
+        "сравнение с образцом",
+        "паттерн матчинг"
+      ],
+      "description": "Разбор значения по шаблонам с извлечением его частей.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.option",
+      "canonical": "Option",
+      "aliases": [
+        "опшн",
+        "раст опшен",
+        "опшен",
+        "опция в расте"
+      ],
+      "description": "Перечисление со значением Some или отсутствием значения None.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.result",
+      "canonical": "Result",
+      "aliases": [
+        "резалт",
+        "раст результат",
+        "тип результата в расте"
+      ],
+      "description": "Перечисление успешного результата Ok или ошибки Err.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.panic",
+      "canonical": "panic!",
+      "aliases": [
+        "паник макрос",
+        "раст паника",
+        "паника",
+        "макрос паники"
+      ],
+      "description": "Макрос аварийного завершения текущего вычисления с сообщением об ошибке.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.unwrap",
+      "canonical": "unwrap",
+      "aliases": [
+        "анврап",
+        "анрэп",
+        "анврапнуть",
+        "анрап"
+      ],
+      "description": "Извлечение содержимого Option или Result с паникой при отсутствии результата.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.vec",
+      "canonical": "Vec",
+      "aliases": [
+        "век",
+        "раст вектор",
+        "вектор в расте",
+        "век раст"
+      ],
+      "description": "Растущий массив элементов одного типа, размещённых непрерывно в памяти.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.string",
+      "canonical": "String",
+      "aliases": [
+        "стринг раст",
+        "раст стринг",
+        "строка в расте"
+      ],
+      "description": "Владеющая изменяемая строка с кодировкой UTF-8.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.str",
+      "canonical": "str",
+      "aliases": [
+        "эс ти эр",
+        "раст строковый срез",
+        "строковый срез"
+      ],
+      "description": "Строковый срез UTF-8, обычно используемый через ссылку.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "rust.slice",
+      "canonical": "slice",
+      "aliases": [
+        "слайс",
+        "срез раст",
+        "срез",
+        "срез массива"
+      ],
+      "description": "Представление непрерывной последовательности элементов без владения её памятью.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.box",
+      "canonical": "Box",
+      "aliases": [
+        "бокс раст",
+        "раст бокс",
+        "умный указатель бокс"
+      ],
+      "description": "Умный указатель с единственным владельцем значения в куче.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.rc",
+      "canonical": "Rc",
+      "aliases": [
+        "ар си раст",
+        "раст эр си",
+        "счётчик ссылок в расте"
+      ],
+      "description": "Указатель со счётчиком ссылок для совместного владения в одном потоке.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.arc",
+      "canonical": "Arc",
+      "aliases": [
+        "арк раст",
+        "раст арк",
+        "атомарный счётчик ссылок"
+      ],
+      "description": "Указатель с атомарным счётчиком ссылок для совместного владения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.cell",
+      "canonical": "Cell",
+      "aliases": [
+        "селл раст",
+        "раст селл",
+        "ячейка раст"
+      ],
+      "description": "Контейнер внутренней изменяемости без выдачи ссылок на хранимое значение.",
+      "enabled": true,
+      "priority": 70
+    },
+    {
+      "id": "rust.ref-cell",
+      "canonical": "RefCell",
+      "aliases": [
+        "реф селл",
+        "рефселл",
+        "рефсел"
+      ],
+      "description": "Контейнер внутренней изменяемости с проверкой заимствований во время исполнения.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.mutex",
+      "canonical": "Mutex",
+      "aliases": [
+        "мьютекс раст",
+        "раст мьютекс",
+        "мьютекс",
+        "взаимное исключение"
+      ],
+      "description": "Блокировка для исключительного доступа к защищённому значению.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.rw-lock",
+      "canonical": "RwLock",
+      "aliases": [
+        "ар дабл ю лок",
+        "рид райт лок",
+        "блокировка чтения и записи"
+      ],
+      "description": "Блокировка с несколькими читателями или одним писателем.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.send",
+      "canonical": "Send",
+      "aliases": [
+        "сенд трейт",
+        "раст сенд",
+        "трейт сенд"
+      ],
+      "description": "Маркерный трейт безопасной передачи значения между потоками.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.sync",
+      "canonical": "Rust Sync",
+      "aliases": [
+        "синк трейт",
+        "раст синк",
+        "трейт синк"
+      ],
+      "description": "Маркерный трейт безопасного разделения ссылок на значение между потоками.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.pin",
+      "canonical": "Pin",
+      "aliases": [
+        "пин раст",
+        "раст пин",
+        "закрепление в памяти"
+      ],
+      "description": "Обёртка указателя с гарантиями неподвижности адресуемого значения при закреплении.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.unpin",
+      "canonical": "Unpin",
+      "aliases": [
+        "анпин",
+        "ан пин",
+        "анпин трейт"
+      ],
+      "description": "Маркерный трейт типов, для которых закрепление не запрещает перемещение.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "rust.future",
+      "canonical": "Future",
+      "aliases": [
+        "фьючер раст",
+        "раст фьючер",
+        "фьюча в расте"
+      ],
+      "description": "Трейт вычисления, продвигаемого вызовами poll до получения результата.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.async-await",
+      "canonical": "Rust async/await",
+      "aliases": [
+        "раст асинк авейт",
+        "раст асинк эвейт",
+        "асинхронность в расте"
+      ],
+      "description": "Синтаксис построения Future и ожидания его завершения внутри асинхронного кода.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.closure",
+      "canonical": "closure",
+      "aliases": [
+        "кложер",
+        "клоужер",
+        "замыкание",
+        "замыкания"
+      ],
+      "description": "Функция, захватывающая значения из окружающего контекста.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.iterator",
+      "canonical": "Iterator",
+      "aliases": [
+        "итератор трейт",
+        "раст итератор",
+        "трейт итератора"
+      ],
+      "description": "Трейт последовательного получения элементов методом next.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.cargo",
+      "canonical": "Cargo",
+      "aliases": [
+        "карго",
+        "пакетный менеджер раста"
+      ],
+      "description": "Менеджер пакетов и инструмент сборки, проверки и тестирования Rust.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "rust.cargo-toml",
+      "canonical": "Cargo.toml",
+      "aliases": [
+        "карго томл",
+        "карго том эл",
+        "манифест карго"
+      ],
+      "description": "Манифест пакета Rust с метаданными, зависимостями и настройками сборки.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.cargo-lock",
+      "canonical": "Cargo.lock",
+      "aliases": [
+        "карго лок",
+        "лок-файл карго"
+      ],
+      "description": "Файл зафиксированных версий зависимостей для воспроизводимого разрешения пакетов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.crate",
+      "canonical": "crate",
+      "aliases": [
+        "крейт",
+        "крэйт",
+        "крейты",
+        "крейт раста"
+      ],
+      "description": "Единица компиляции Rust, выпускающая библиотеку или исполняемый файл.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.rustc",
+      "canonical": "rustc",
+      "aliases": [
+        "раст си",
+        "раст компилятор",
+        "компилятор раста"
+      ],
+      "description": "Компилятор языка Rust, используемый напрямую или через Cargo.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.clippy",
+      "canonical": "Clippy",
+      "aliases": [
+        "клиппи",
+        "клипи",
+        "линтер клиппи"
+      ],
+      "description": "Линтер Rust с проверками типичных ошибок и улучшений кода.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "rust.rustfmt",
+      "canonical": "rustfmt",
+      "aliases": [
+        "раст формат",
+        "раст эф эм ти",
+        "форматтер раста",
+        "растфмт"
+      ],
+      "description": "Инструмент автоматического форматирования исходного кода Rust.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "rust.rustdoc",
+      "canonical": "rustdoc",
+      "aliases": [
+        "раст док",
+        "растдок",
+        "генератор документации раста"
+      ],
+      "description": "Инструмент создания документации Rust из исходного кода и комментариев.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.derive",
+      "canonical": "derive",
+      "aliases": [
+        "дирайв",
+        "дерайв",
+        "автоматическая реализация трейтов"
+      ],
+      "description": "Атрибут для автоматического создания реализаций поддерживаемых трейтов.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "rust.unsafe",
+      "canonical": "unsafe",
+      "aliases": [
+        "ансейф",
+        "ан сейф",
+        "небезопасный код",
+        "ансейф блок"
+      ],
+      "description": "Область кода с дополнительными операциями и обязанностями по обеспечению безопасности.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "rust.macro-rules",
+      "canonical": "macro_rules!",
+      "aliases": [
+        "макро рулз",
+        "макро рулс",
+        "декларативные макросы"
+      ],
+      "description": "Механизм декларативных макросов Rust с правилами сопоставления токенов.",
+      "enabled": true,
+      "priority": 75
+    }
+  ],
+  "projectId": null
+}

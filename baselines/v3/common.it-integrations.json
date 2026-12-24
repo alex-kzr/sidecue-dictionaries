@@ -1,0 +1,499 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-integrations",
+  "name": "IT: интеграции",
+  "description": "API, протоколы, контракты, события, доставка, устойчивость и аутентификация интеграций.",
+  "scope": "common",
+  "projectId": null,
+  "revision": 1,
+  "terms": [
+    {
+      "id": "tech.api",
+      "canonical": "API",
+      "aliases": [
+        "эй пи ай"
+      ],
+      "description": "Программный интерфейс приложения.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rest",
+      "canonical": "REST",
+      "aliases": [
+        "рест"
+      ],
+      "description": "Архитектурный стиль взаимодействия по сети.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.grpc",
+      "canonical": "gRPC",
+      "aliases": [
+        "джи ар пи си"
+      ],
+      "description": "Фреймворк удалённых вызовов процедур.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.http",
+      "canonical": "HTTP",
+      "aliases": [
+        "эйч ти ти пи"
+      ],
+      "description": "Протокол передачи гипертекста.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.https",
+      "canonical": "HTTPS",
+      "aliases": [
+        "эйч ти ти пи эс"
+      ],
+      "description": "HTTP с защитой соединения через TLS.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.websocket",
+      "canonical": "WebSocket",
+      "aliases": [
+        "вебсокет",
+        "веб сокет"
+      ],
+      "description": "Протокол двусторонней связи поверх TCP.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.openapi",
+      "canonical": "OpenAPI",
+      "aliases": [
+        "опен апи"
+      ],
+      "description": "Спецификация описания HTTP API",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.json-schema",
+      "canonical": "JSON Schema",
+      "aliases": [
+        "джейсон схема"
+      ],
+      "description": "Стандарт описания и проверки структуры JSON-данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "integration.protobuf",
+      "canonical": "Protocol Buffers",
+      "aliases": [
+        "протокол баферс"
+      ],
+      "description": "Схемы и бинарная сериализация сообщений.",
+      "enabled": true,
+      "priority": 92
+    },
+    {
+      "id": "integration.asyncapi",
+      "canonical": "AsyncAPI",
+      "aliases": [
+        "асинк эй пи ай"
+      ],
+      "description": "Описание API обмена сообщениями и событий.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "integration.synchronous",
+      "canonical": "Synchronous Call",
+      "aliases": [
+        "синхронный вызов"
+      ],
+      "description": "Вызов с ожиданием результата операции.",
+      "enabled": true,
+      "priority": 77
+    },
+    {
+      "id": "integration.asynchronous",
+      "canonical": "Asynchronous Message",
+      "aliases": [
+        "асинхронное сообщение"
+      ],
+      "description": "Передача сообщения без ожидания обработки получателем.",
+      "enabled": true,
+      "priority": 77
+    },
+    {
+      "id": "integration.request-reply",
+      "canonical": "Request-Reply",
+      "aliases": [
+        "реквест реплай"
+      ],
+      "description": "Обмен запросом и коррелированным ответом.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "integration.pubsub",
+      "canonical": "Publish-Subscribe",
+      "aliases": [
+        "паблиш сабскрайб"
+      ],
+      "description": "Доставка публикаций подписчикам по темам.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "integration.event-driven",
+      "canonical": "Event-driven Architecture",
+      "aliases": [
+        "ивент дривен архитектура"
+      ],
+      "description": "Взаимодействие компонентов через события.",
+      "enabled": true,
+      "priority": 87
+    },
+    {
+      "id": "integration.message-broker",
+      "canonical": "Message Broker",
+      "aliases": [
+        "месседж брокер"
+      ],
+      "description": "Посредник маршрутизации и хранения сообщений.",
+      "enabled": true,
+      "priority": 87
+    },
+    {
+      "id": "tech.kafka",
+      "canonical": "Kafka",
+      "aliases": [
+        "кафка"
+      ],
+      "description": "Платформа потоковой обработки событий",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rabbitmq",
+      "canonical": "RabbitMQ",
+      "aliases": [
+        "рэббит эм кью",
+        "рэббит"
+      ],
+      "description": "Брокер сообщений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "integration.amqp",
+      "canonical": "AMQP",
+      "aliases": [
+        "эй эм кью пи"
+      ],
+      "description": "Протокол взаимодействия с брокером сообщений.",
+      "enabled": true,
+      "priority": 89
+    },
+    {
+      "id": "integration.consumer-group",
+      "canonical": "Consumer Group",
+      "aliases": [
+        "консьюмер груп"
+      ],
+      "description": "Группа потребителей с распределением партиций Kafka.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "integration.acknowledgement",
+      "canonical": "Acknowledgement",
+      "aliases": [
+        "экноледжмент"
+      ],
+      "description": "Подтверждение получения или обработки доставки.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "integration.publisher-confirms",
+      "canonical": "Publisher Confirms",
+      "aliases": [
+        "паблишер конфёрмс"
+      ],
+      "description": "Подтверждение брокером публикации RabbitMQ.",
+      "enabled": true,
+      "priority": 83
+    },
+    {
+      "id": "tech.dead-letter-queue",
+      "canonical": "Dead Letter Queue",
+      "aliases": [
+        "дед леттер кью",
+        "ди эл кью"
+      ],
+      "description": "Очередь необработанных сообщений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "integration.at-least-once",
+      "canonical": "At-least-once",
+      "aliases": [
+        "эт лист уанс"
+      ],
+      "description": "Семантика доставки с возможными повторами.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "integration.at-most-once",
+      "canonical": "At-most-once",
+      "aliases": [
+        "эт моуст уанс"
+      ],
+      "description": "Семантика доставки с возможными потерями.",
+      "enabled": true,
+      "priority": 78
+    },
+    {
+      "id": "tech.idempotency",
+      "canonical": "Idempotency",
+      "aliases": [
+        "идемпотентность"
+      ],
+      "description": "Повтор выполнения без изменения результата после первого применения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "integration.idempotency-key",
+      "canonical": "Idempotency Key",
+      "aliases": [
+        "идемпотенси ки"
+      ],
+      "description": "Ключ распознавания повторного логического запроса.",
+      "enabled": true,
+      "priority": 96
+    },
+    {
+      "id": "integration.deduplication",
+      "canonical": "Deduplication",
+      "aliases": [
+        "дедупликация"
+      ],
+      "description": "Обнаружение повторных сообщений или операций.",
+      "enabled": true,
+      "priority": 84
+    },
+    {
+      "id": "tech.retry",
+      "canonical": "Retry",
+      "aliases": [
+        "ретрай",
+        "ретраить"
+      ],
+      "description": "Повторная попытка выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "integration.backoff",
+      "canonical": "Exponential Backoff",
+      "aliases": [
+        "экспоненшал бэкоф"
+      ],
+      "description": "Увеличение задержки между повторными попытками.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "integration.jitter",
+      "canonical": "Jitter",
+      "aliases": [
+        "джиттер"
+      ],
+      "description": "Случайная добавка к задержке повторов.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.timeout",
+      "canonical": "Timeout",
+      "aliases": [
+        "таймаут"
+      ],
+      "description": "Истечение времени ожидания",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.deadline",
+      "canonical": "Deadline",
+      "aliases": [
+        "дедлайн"
+      ],
+      "description": "Крайний срок",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.circuit-breaker",
+      "canonical": "Circuit Breaker",
+      "aliases": [
+        "сёркит брейкер",
+        "циркуит брейкер"
+      ],
+      "description": "Паттерн ограничения неуспешных вызовов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "integration.backpressure",
+      "canonical": "Backpressure",
+      "aliases": [
+        "бэкпрешер"
+      ],
+      "description": "Ограничение входящего потока скоростью потребителя.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "integration.outbox",
+      "canonical": "Transactional Outbox",
+      "aliases": [
+        "транзакционный аутбокс"
+      ],
+      "description": "Запись изменения и исходящего сообщения одной транзакцией.",
+      "enabled": true,
+      "priority": 93
+    },
+    {
+      "id": "tech.webhook",
+      "canonical": "Webhook",
+      "aliases": [
+        "вебхук"
+      ],
+      "description": "HTTP-уведомление о событии",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.oauth",
+      "canonical": "OAuth",
+      "aliases": [
+        "оу авт",
+        "оавт"
+      ],
+      "description": "Семейство протоколов делегирования авторизации.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "integration.client-credentials",
+      "canonical": "Client Credentials",
+      "aliases": [
+        "клиент креденшелс"
+      ],
+      "description": "OAuth поток для доступа от имени клиента.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.jwt",
+      "canonical": "JWT",
+      "aliases": [
+        "джей дабл ю ти",
+        "джот"
+      ],
+      "description": "JSON Web Token: формат токена с набором утверждений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.mtls",
+      "canonical": "mTLS",
+      "aliases": [
+        "эм ти эл эс"
+      ],
+      "description": "Взаимная TLS-аутентификация",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.hmac",
+      "canonical": "HMAC",
+      "aliases": [
+        "эйч мак"
+      ],
+      "description": "Код аутентификации сообщения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "integration.correlation-id",
+      "canonical": "Correlation ID",
+      "aliases": [
+        "коррелейшн ай ди"
+      ],
+      "description": "Идентификатор связи запросов и сообщений.",
+      "enabled": true,
+      "priority": 84
+    },
+    {
+      "id": "integration.schema-evolution",
+      "canonical": "Schema Evolution",
+      "aliases": [
+        "схема эволюшн"
+      ],
+      "description": "Изменение схемы с учётом читателей и писателей.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "integration.backward-compatibility",
+      "canonical": "Backward Compatibility",
+      "aliases": [
+        "бэквард компатибилити"
+      ],
+      "description": "Сохранение работы прежних клиентов или схем.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "integration.contract-test",
+      "canonical": "Contract Test",
+      "aliases": [
+        "контракт тест"
+      ],
+      "description": "Проверка соглашения между участниками интеграции.",
+      "enabled": true,
+      "priority": 83
+    },
+    {
+      "id": "integration.pagination",
+      "canonical": "Pagination",
+      "aliases": [
+        "пэджинация"
+      ],
+      "description": "Получение больших результатов отдельными страницами.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.rate-limiting",
+      "canonical": "Rate Limiting",
+      "aliases": [
+        "рейт лимитинг",
+        "рейт лимит"
+      ],
+      "description": "Ограничение частоты запросов",
+      "enabled": true,
+      "priority": 95
+    }
+  ]
+}

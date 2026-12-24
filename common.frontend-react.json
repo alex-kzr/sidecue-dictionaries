@@ -1,0 +1,513 @@
+{
+  "schemaVersion": "1",
+  "id": "common.frontend-react",
+  "name": "Frontend: React",
+  "description": "React как библиотека интерфейсов: компоненты, хуки, эффекты, DOM и серверный рендеринг.",
+  "scope": "common",
+  "projectId": null,
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.react",
+      "canonical": "React",
+      "aliases": [
+        "реакт",
+        "реакт джей эс",
+        "реакта",
+        "реакте"
+      ],
+      "description": "Библиотека построения пользовательских интерфейсов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "react.jsx",
+      "canonical": "JSX",
+      "aliases": [
+        "джей эс икс",
+        "джейэсикс"
+      ],
+      "description": "Синтаксис записи разметки внутри JavaScript.",
+      "enabled": true,
+      "priority": 98
+    },
+    {
+      "id": "react.component",
+      "canonical": "React Component",
+      "aliases": [
+        "реакт компонент",
+        "компонент реакта",
+        "компонента реакта"
+      ],
+      "description": "Компонент, возвращающий представление интерфейса.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.props",
+      "canonical": "Props",
+      "aliases": [
+        "пропс",
+        "пропсы",
+        "пропса",
+        "пропсов",
+        "свойства компонента"
+      ],
+      "description": "Данные, передаваемые компоненту родителем.",
+      "enabled": true,
+      "priority": 96
+    },
+    {
+      "id": "react.state",
+      "canonical": "React State",
+      "aliases": [
+        "реакт стейт",
+        "состояние компонента",
+        "стейт компонента"
+      ],
+      "description": "Память компонента между рендерами.",
+      "enabled": true,
+      "priority": 89
+    },
+    {
+      "id": "react.hook",
+      "canonical": "React Hook",
+      "aliases": [
+        "реакт хук",
+        "хук",
+        "хуки",
+        "хуки реакта"
+      ],
+      "description": "API подключения возможностей React к компоненту.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "react.use-state",
+      "canonical": "useState",
+      "aliases": [
+        "юз стейт",
+        "юзстейт",
+        "хук состояния"
+      ],
+      "description": "Хук состояния компонента.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "react.use-effect",
+      "canonical": "useEffect",
+      "aliases": [
+        "юз эффект",
+        "юзэффект",
+        "юз эффект хук"
+      ],
+      "description": "Синхронизация компонента с внешней системой.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "react.use-ref",
+      "canonical": "useRef",
+      "aliases": [
+        "юз реф",
+        "юзреф"
+      ],
+      "description": "Хранилище изменяемой ссылки между рендерами.",
+      "enabled": true,
+      "priority": 97
+    },
+    {
+      "id": "react.use-context",
+      "canonical": "useContext",
+      "aliases": [
+        "юз контекст",
+        "юзконтекст"
+      ],
+      "description": "Чтение контекста ближайшего провайдера.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "react.use-reducer",
+      "canonical": "useReducer",
+      "aliases": [
+        "юз редьюсер",
+        "юзредьюсер"
+      ],
+      "description": "Управление состоянием через функцию редьюсера.",
+      "enabled": true,
+      "priority": 93
+    },
+    {
+      "id": "react.use-memo",
+      "canonical": "useMemo",
+      "aliases": [
+        "юз мемо",
+        "юзмемо"
+      ],
+      "description": "Кэширование результата вычисления между рендерами.",
+      "enabled": true,
+      "priority": 96
+    },
+    {
+      "id": "react.use-callback",
+      "canonical": "useCallback",
+      "aliases": [
+        "юз колбэк",
+        "юзколбэк",
+        "юз колбек"
+      ],
+      "description": "Кэширование определения функции между рендерами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "react.use-id",
+      "canonical": "useId",
+      "aliases": [
+        "юз ай ди",
+        "юз айди"
+      ],
+      "description": "Создание уникальных идентификаторов доступности.",
+      "enabled": true,
+      "priority": 84
+    },
+    {
+      "id": "react.use-layout-effect",
+      "canonical": "useLayoutEffect",
+      "aliases": [
+        "юз лейаут эффект",
+        "юз лэйаут эффект"
+      ],
+      "description": "Эффект, выполняемый до перерисовки браузером.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "react.use-transition",
+      "canonical": "useTransition",
+      "aliases": [
+        "юз транзишн",
+        "юзтранзишн"
+      ],
+      "description": "Пометка обновления состояния как перехода.",
+      "enabled": true,
+      "priority": 91
+    },
+    {
+      "id": "react.use-deferred-value",
+      "canonical": "useDeferredValue",
+      "aliases": [
+        "юз диферд вэлью",
+        "юз дефёрд вэлью"
+      ],
+      "description": "Отложенное обновление части интерфейса.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "react.use-sync-external-store",
+      "canonical": "useSyncExternalStore",
+      "aliases": [
+        "юз синк экстернал стор",
+        "юз синк экстернал стор хук"
+      ],
+      "description": "Подписка на снимок внешнего хранилища.",
+      "enabled": true,
+      "priority": 89
+    },
+    {
+      "id": "react.use-imperative-handle",
+      "canonical": "useImperativeHandle",
+      "aliases": [
+        "юз императив хэндл",
+        "юз императив хендл"
+      ],
+      "description": "Настройка интерфейса, доступного через ref.",
+      "enabled": true,
+      "priority": 83
+    },
+    {
+      "id": "react.use-action-state",
+      "canonical": "useActionState",
+      "aliases": [
+        "юз экшен стейт",
+        "юз экшн стейт"
+      ],
+      "description": "Состояние, связанное с результатом действия.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.use-optimistic",
+      "canonical": "useOptimistic",
+      "aliases": [
+        "юз оптимистик",
+        "юзоптимистик"
+      ],
+      "description": "Оптимистическое представление во время действия.",
+      "enabled": true,
+      "priority": 86
+    },
+    {
+      "id": "react.use-form-status",
+      "canonical": "useFormStatus",
+      "aliases": [
+        "юз форм статус",
+        "юзформстатус"
+      ],
+      "description": "Чтение статуса отправки родительской формы.",
+      "enabled": true,
+      "priority": 83
+    },
+    {
+      "id": "react.context",
+      "canonical": "React Context",
+      "aliases": [
+        "реакт контекст",
+        "контекст реакта"
+      ],
+      "description": "Передача данных через дерево компонентов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "react.create-context",
+      "canonical": "createContext",
+      "aliases": [
+        "криэйт контекст",
+        "создание контекста"
+      ],
+      "description": "Создание объекта контекста.",
+      "enabled": true,
+      "priority": 89
+    },
+    {
+      "id": "react.memo",
+      "canonical": "React.memo",
+      "aliases": [
+        "реакт мемо",
+        "мемоизация компонента"
+      ],
+      "description": "Пропуск рендера при неизменившихся props.",
+      "enabled": true,
+      "priority": 92
+    },
+    {
+      "id": "react.lazy",
+      "canonical": "React.lazy",
+      "aliases": [
+        "реакт лейзи",
+        "ленивая загрузка компонента"
+      ],
+      "description": "Отложенная загрузка определения компонента.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.suspense",
+      "canonical": "Suspense",
+      "aliases": [
+        "саспенс",
+        "саспэнс"
+      ],
+      "description": "Резервный интерфейс на время ожидания потомков.",
+      "enabled": true,
+      "priority": 94
+    },
+    {
+      "id": "react.strict-mode",
+      "canonical": "StrictMode",
+      "aliases": [
+        "стрикт мод",
+        "строгий режим реакта"
+      ],
+      "description": "Дополнительные проверки компонентов в разработке.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.fragment",
+      "canonical": "Fragment",
+      "aliases": [
+        "фрагмент",
+        "фрагмент реакта"
+      ],
+      "description": "Группировка элементов без дополнительного DOM узла.",
+      "enabled": true,
+      "priority": 84
+    },
+    {
+      "id": "react.profiler",
+      "canonical": "Profiler",
+      "aliases": [
+        "профайлер",
+        "профилировщик реакта"
+      ],
+      "description": "Измерение времени рендера дерева компонентов.",
+      "enabled": true,
+      "priority": 82
+    },
+    {
+      "id": "react.create-root",
+      "canonical": "createRoot",
+      "aliases": [
+        "криэйт рут",
+        "создание корня реакта"
+      ],
+      "description": "Создание клиентского корня React в DOM.",
+      "enabled": true,
+      "priority": 93
+    },
+    {
+      "id": "react.hydrate-root",
+      "canonical": "hydrateRoot",
+      "aliases": [
+        "хайдрейт рут",
+        "гидратация корня"
+      ],
+      "description": "Подключение React к серверной HTML разметке.",
+      "enabled": true,
+      "priority": 91
+    },
+    {
+      "id": "react.create-portal",
+      "canonical": "createPortal",
+      "aliases": [
+        "криэйт портал",
+        "создание портала"
+      ],
+      "description": "Рендер потомков в другую часть DOM.",
+      "enabled": true,
+      "priority": 87
+    },
+    {
+      "id": "react.flush-sync",
+      "canonical": "flushSync",
+      "aliases": [
+        "флаш синк",
+        "флашсинк"
+      ],
+      "description": "Принудительное синхронное завершение обновлений.",
+      "enabled": true,
+      "priority": 76
+    },
+    {
+      "id": "react.controlled",
+      "canonical": "Controlled Component",
+      "aliases": [
+        "контролд компонент",
+        "управляемый компонент",
+        "контролируемый компонент"
+      ],
+      "description": "Компонент ввода со значением из состояния React.",
+      "enabled": true,
+      "priority": 87
+    },
+    {
+      "id": "react.uncontrolled",
+      "canonical": "Uncontrolled Component",
+      "aliases": [
+        "анконтролд компонент",
+        "неуправляемый компонент",
+        "неконтролируемый компонент"
+      ],
+      "description": "Компонент ввода со значением, хранимым в DOM.",
+      "enabled": true,
+      "priority": 82
+    },
+    {
+      "id": "react.lifting-state",
+      "canonical": "Lifting State Up",
+      "aliases": [
+        "лифтинг стейт ап",
+        "подъём состояния",
+        "поднятие состояния"
+      ],
+      "description": "Перенос общего состояния в общего родителя.",
+      "enabled": true,
+      "priority": 82
+    },
+    {
+      "id": "react.effect-cleanup",
+      "canonical": "Effect Cleanup",
+      "aliases": [
+        "эффект клинап",
+        "очистка эффекта",
+        "клинап эффекта"
+      ],
+      "description": "Освобождение ресурсов предыдущего эффекта.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "react.dependency-array",
+      "canonical": "Dependency Array",
+      "aliases": [
+        "дипенденси эррей",
+        "массив зависимостей",
+        "список зависимостей"
+      ],
+      "description": "Список зависимостей для повторного выполнения хука.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.key",
+      "canonical": "React Key",
+      "aliases": [
+        "реакт ки",
+        "ключ элемента реакта"
+      ],
+      "description": "Стабильная идентичность элемента среди соседей.",
+      "enabled": true,
+      "priority": 87
+    },
+    {
+      "id": "react.hydration",
+      "canonical": "Hydration",
+      "aliases": [
+        "хайдрация",
+        "гидратация"
+      ],
+      "description": "Присоединение поведения к серверной разметке.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "react.server-component",
+      "canonical": "Server Component",
+      "aliases": [
+        "сервер компонент",
+        "серверный компонент"
+      ],
+      "description": "Компонент, исполняемый в серверной среде.",
+      "enabled": true,
+      "priority": 88
+    },
+    {
+      "id": "react.client-component",
+      "canonical": "Client Component",
+      "aliases": [
+        "клиент компонент",
+        "клиентский компонент"
+      ],
+      "description": "Компонент в клиентской части приложения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "react.error-boundary",
+      "canonical": "Error Boundary",
+      "aliases": [
+        "эррор баундари",
+        "граница ошибок",
+        "граница обработки ошибок"
+      ],
+      "description": "Граница обработки ошибок рендера потомков.",
+      "enabled": true,
+      "priority": 89
+    }
+  ]
+}

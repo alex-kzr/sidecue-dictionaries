@@ -1,0 +1,388 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-databases",
+  "name": "IT: базы данных и очереди",
+  "description": "Базы данных, кеши, брокеры и обработка данных. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.postgresql",
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "постгрес",
+        "постгрескьюэл",
+        "постгрэс",
+        "постгреса",
+        "постгресе",
+        "постгре",
+        "постгрес ку эл"
+      ],
+      "description": "Реляционная система управления базами данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.redis",
+      "canonical": "Redis",
+      "aliases": [
+        "редис",
+        "редиса",
+        "редисе"
+      ],
+      "description": "Хранилище данных типа ключ–значение.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mongodb",
+      "canonical": "MongoDB",
+      "aliases": [
+        "монго",
+        "монгодиби",
+        "монга",
+        "монги",
+        "монгу",
+        "монге",
+        "монго дб"
+      ],
+      "description": "Документная система управления базами данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.sqlite",
+      "canonical": "SQLite",
+      "aliases": [
+        "эс кью лайт",
+        "скьюлайт",
+        "эс ку лайт",
+        "сиквел лайт"
+      ],
+      "description": "Встраиваемая реляционная база данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mysql",
+      "canonical": "MySQL",
+      "aliases": [
+        "май эс кью эл",
+        "мускул",
+        "мускуль",
+        "май сиквел"
+      ],
+      "description": "Реляционная СУБД",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.mariadb",
+      "canonical": "MariaDB",
+      "aliases": [
+        "мария ди би",
+        "мариадб"
+      ],
+      "description": "Реляционная СУБД",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.clickhouse",
+      "canonical": "ClickHouse",
+      "aliases": [
+        "кликхаус",
+        "клик хаус",
+        "кликхауса",
+        "кликхаусе"
+      ],
+      "description": "Колоночная аналитическая СУБД",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.elasticsearch",
+      "canonical": "Elasticsearch",
+      "aliases": [
+        "эластиксерч",
+        "эластик",
+        "эластиксёрч",
+        "эластика",
+        "эластике"
+      ],
+      "description": "Поисковый движок",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.kafka",
+      "canonical": "Kafka",
+      "aliases": [
+        "кафка",
+        "кафки",
+        "кафку",
+        "кафке"
+      ],
+      "description": "Платформа потоковой обработки событий",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.rabbitmq",
+      "canonical": "RabbitMQ",
+      "aliases": [
+        "рэббит эм кью",
+        "рэббит",
+        "раббит",
+        "кролик",
+        "реббит",
+        "раббит эм кью"
+      ],
+      "description": "Брокер сообщений",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.nats",
+      "canonical": "NATS",
+      "aliases": [
+        "натс",
+        "эн эй ти эс",
+        "натс сервер"
+      ],
+      "description": "Система передачи сообщений",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.s3",
+      "canonical": "S3",
+      "aliases": [
+        "эс три",
+        "эс тройка"
+      ],
+      "description": "Объектное хранилище и API",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.minio",
+      "canonical": "MinIO",
+      "aliases": [
+        "минио",
+        "миньо"
+      ],
+      "description": "Объектное хранилище с S3 API",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.transaction",
+      "canonical": "Transaction",
+      "aliases": [
+        "транзакция",
+        "транза",
+        "транзакции"
+      ],
+      "description": "Атомарный набор операций",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.migration",
+      "canonical": "Migration",
+      "aliases": [
+        "миграция",
+        "миграции",
+        "миграция базы"
+      ],
+      "description": "Изменение схемы или данных",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.index",
+      "canonical": "Index",
+      "aliases": [
+        "индекс",
+        "индексы",
+        "индекс базы данных"
+      ],
+      "description": "Структура ускорения поиска",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.queue",
+      "canonical": "Queue",
+      "aliases": [
+        "кью",
+        "очередь",
+        "очередь сообщений"
+      ],
+      "description": "Очередь сообщений или задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.event-bus",
+      "canonical": "Event Bus",
+      "aliases": [
+        "ивент бас",
+        "шина событий"
+      ],
+      "description": "Шина событий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dead-letter-queue",
+      "canonical": "Dead Letter Queue",
+      "aliases": [
+        "дед леттер кью",
+        "ди эл кью",
+        "очередь недоставленных сообщений",
+        "очередь мёртвых писем",
+        "длк"
+      ],
+      "description": "Очередь необработанных сообщений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.cache",
+      "canonical": "Cache",
+      "aliases": [
+        "кеш",
+        "кэш",
+        "кеширование",
+        "кэширование"
+      ],
+      "description": "Слой временного хранения данных",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ttl",
+      "canonical": "TTL",
+      "aliases": [
+        "ти ти эл",
+        "время жизни записи",
+        "время жизни ключа",
+        "срок жизни"
+      ],
+      "description": "Время жизни объекта",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.acid",
+      "canonical": "ACID",
+      "aliases": [
+        "асид",
+        "эйсид",
+        "асид свойства"
+      ],
+      "description": "Свойства надёжных транзакций",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.replication",
+      "canonical": "Replication",
+      "aliases": [
+        "репликация",
+        "реплицирование",
+        "репликация данных"
+      ],
+      "description": "Копирование данных между экземплярами",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.sharding",
+      "canonical": "Sharding",
+      "aliases": [
+        "шардинг",
+        "шардирование",
+        "горизонтальное разделение данных"
+      ],
+      "description": "Горизонтальное разделение данных",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.etl",
+      "canonical": "ETL",
+      "aliases": [
+        "и ти эл",
+        "извлечение преобразование загрузка"
+      ],
+      "description": "Извлечение преобразование и загрузка данных",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.cdc",
+      "canonical": "CDC",
+      "aliases": [
+        "си ди си",
+        "захват изменений данных"
+      ],
+      "description": "Отслеживание изменений данных",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.oltp",
+      "canonical": "OLTP",
+      "aliases": [
+        "оу эл ти пи",
+        "оперативная обработка транзакций"
+      ],
+      "description": "Операционная транзакционная нагрузка",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.olap",
+      "canonical": "OLAP",
+      "aliases": [
+        "оу лап",
+        "оу эл эй пи",
+        "оперативная аналитическая обработка",
+        "олап"
+      ],
+      "description": "Аналитическая обработка данных",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.vector-database",
+      "canonical": "Vector Database",
+      "aliases": [
+        "векторная база",
+        "векторное хранилище",
+        "векторная база данных",
+        "векторная бд"
+      ],
+      "description": "Хранилище векторных представлений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.connection-pool",
+      "canonical": "Connection Pool",
+      "aliases": [
+        "коннекшн пул",
+        "пул соединений",
+        "пул подключений",
+        "пул коннектов"
+      ],
+      "description": "Пул подключений к хранилищу",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}

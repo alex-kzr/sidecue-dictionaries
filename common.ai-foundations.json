@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-foundations",
+  "name": "AI: основы машинного обучения",
+  "description": "Базовые понятия обучения и проверки моделей. Это подсказки написания терминов, а не перевод русской речи и не автоматическое исправление транскрипта. Дополнен общими терминами пакета it-terminology; происхождение описано в bundled-provenance.json.",
+  "scope": "common",
+  "revision": 3,
+  "terms": [
+    {
+      "id": "ml.machine-learning",
+      "canonical": "machine learning",
+      "aliases": [
+        "машинное обучение",
+        "машин лёрнинг"
+      ],
+      "description": "Методы обучения моделей на данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "ml.deep-learning",
+      "canonical": "deep learning",
+      "aliases": [
+        "глубокое обучение",
+        "дип лёрнинг",
+        "дип лернинг"
+      ],
+      "description": "Обучение многослойных нейронных сетей.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.neural-network",
+      "canonical": "neural network",
+      "aliases": [
+        "нейронная сеть",
+        "нейросеть",
+        "нейронка",
+        "нейронная сетка"
+      ],
+      "description": "Модель из связанных вычислительных узлов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "ml.dataset",
+      "canonical": "dataset",
+      "aliases": [
+        "датасет",
+        "набор данных",
+        "дата сет",
+        "датасеты"
+      ],
+      "description": "Набор данных для обучения или проверки модели.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.training",
+      "canonical": "training",
+      "aliases": [
+        "трейнинг",
+        "обучение модели",
+        "тренировка модели"
+      ],
+      "description": "Процесс подбора параметров модели.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.validation",
+      "canonical": "validation",
+      "aliases": [
+        "валидация",
+        "проверка модели"
+      ],
+      "description": "Проверка модели на данных для выбора настроек.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.test-set",
+      "canonical": "test set",
+      "aliases": [
+        "тестовая выборка",
+        "тестовый набор данных",
+        "тестовый датасет"
+      ],
+      "description": "Отложенные данные для итоговой оценки модели.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "ml.supervised-learning",
+      "canonical": "supervised learning",
+      "aliases": [
+        "обучение с учителем",
+        "контролируемое обучение"
+      ],
+      "description": "Обучение по примерам с целевыми ответами.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "ml.unsupervised-learning",
+      "canonical": "unsupervised learning",
+      "aliases": [
+        "обучение без учителя",
+        "неконтролируемое обучение"
+      ],
+      "description": "Поиск структуры в данных без целевых ответов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.reinforcement-learning",
+      "canonical": "reinforcement learning",
+      "aliases": [
+        "обучение с подкреплением",
+        "обучение с наградой",
+        "эр эл"
+      ],
+      "description": "Обучение стратегии по сигналу вознаграждения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.classification",
+      "canonical": "classification",
+      "aliases": [
+        "классификация",
+        "классификация данных"
+      ],
+      "description": "Предсказание категории объекта.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.regression",
+      "canonical": "regression",
+      "aliases": [
+        "регрессия",
+        "регрессионная модель"
+      ],
+      "description": "Предсказание числового значения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.clustering",
+      "canonical": "clustering",
+      "aliases": [
+        "кластеризация",
+        "кластерный анализ"
+      ],
+      "description": "Группировка похожих объектов без готовых меток.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.artificial-intelligence",
+      "canonical": "AI",
+      "aliases": [
+        "эй ай",
+        "искусственный интеллект",
+        "ии",
+        "искин",
+        "иишка"
+      ],
+      "description": "Artificial Intelligence: методы и системы решения задач, связанных с интеллектом.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "ml.gradient-descent",
+      "canonical": "gradient descent",
+      "aliases": [
+        "градиентный спуск",
+        "метод градиентного спуска"
+      ],
+      "description": "Оптимизация параметров в направлении уменьшения функции потерь.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.backpropagation",
+      "canonical": "backpropagation",
+      "aliases": [
+        "бэкпроп",
+        "обратное распространение ошибки",
+        "бэкпропагейшн"
+      ],
+      "description": "Вычисление градиентов по слоям нейронной сети.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.overfitting",
+      "canonical": "overfitting",
+      "aliases": [
+        "оверфиттинг",
+        "переобучение",
+        "переподгонка",
+        "оверфит"
+      ],
+      "description": "Чрезмерная подгонка модели к обучающим данным.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "ml.abbreviation",
+      "canonical": "ML",
+      "aliases": [
+        "эм эл",
+        "эмэл"
+      ],
+      "description": "Machine Learning: принятое сокращение термина машинное обучение.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "ml.regularization",
+      "canonical": "regularization",
+      "aliases": [
+        "регуляризация",
+        "регуляризация модели"
+      ],
+      "description": "Ограничения обучения для улучшения обобщения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.dropout",
+      "canonical": "dropout",
+      "aliases": [
+        "дропаут",
+        "случайное отключение нейронов"
+      ],
+      "description": "Регуляризация с отключением части активаций при обучении.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.cross-validation",
+      "canonical": "cross-validation",
+      "aliases": [
+        "кросс-валидация",
+        "перекрёстная проверка",
+        "кросс валидация",
+        "перекрестная проверка"
+      ],
+      "description": "Оценка модели на нескольких разбиениях данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.loss-function",
+      "canonical": "loss function",
+      "aliases": [
+        "лосс",
+        "функция потерь",
+        "лосс функция",
+        "функция потерь модели"
+      ],
+      "description": "Мера ошибки, оптимизируемая при обучении.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "ml.hyperparameter",
+      "canonical": "hyperparameter",
+      "aliases": [
+        "гиперпараметр",
+        "гиперпараметры"
+      ],
+      "description": "Настройка алгоритма, задаваемая вне обучения параметров.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "ml.batch-size",
+      "canonical": "batch size",
+      "aliases": [
+        "размер батча",
+        "размер пакета",
+        "батч сайз"
+      ],
+      "description": "Количество примеров в одном пакете обучения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "ml.learning-rate",
+      "canonical": "learning rate",
+      "aliases": [
+        "лернинг рейт",
+        "скорость обучения",
+        "шаг обучения",
+        "лёрнинг рейт"
+      ],
+      "description": "Величина шага обновления параметров.",
+      "enabled": true,
+      "priority": 95
+    }
+  ]
+}

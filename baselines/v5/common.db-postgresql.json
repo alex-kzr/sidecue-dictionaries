@@ -1,0 +1,504 @@
+{
+  "schemaVersion": "1",
+  "id": "common.db-postgresql",
+  "name": "Базы данных: PostgreSQL",
+  "description": "PostgreSQL: инструменты, планы запросов, версии строк, индексы, WAL и репликация.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "tech.postgresql",
+      "canonical": "PostgreSQL",
+      "aliases": [
+        "постгрес",
+        "постгрескьюэл",
+        "постгрэс"
+      ],
+      "description": "Реляционная система управления базами данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.sql",
+      "canonical": "SQL",
+      "aliases": [
+        "эс кью эл"
+      ],
+      "description": "Язык запросов к реляционным данным.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.psql",
+      "canonical": "psql",
+      "aliases": [
+        "пи эс кью эл",
+        "пэ эс кью эл"
+      ],
+      "description": "Терминальный клиент PostgreSQL для запросов и служебных команд.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.pg-dump",
+      "canonical": "pg_dump",
+      "aliases": [
+        "пи джи дамп",
+        "пэ гэ дамп"
+      ],
+      "description": "Утилита логического резервного копирования одной базы PostgreSQL.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.pg-restore",
+      "canonical": "pg_restore",
+      "aliases": [
+        "пи джи рестор",
+        "пэ гэ рестор"
+      ],
+      "description": "Восстанавливает базу из архивного формата, созданного pg_dump.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.pg-basebackup",
+      "canonical": "pg_basebackup",
+      "aliases": [
+        "пи джи бейс бэкап",
+        "пэ гэ бейсбэкап"
+      ],
+      "description": "Создаёт физическую базовую копию кластера для восстановления или реплики.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.pg-stat-activity",
+      "canonical": "pg_stat_activity",
+      "aliases": [
+        "пи джи стат активити",
+        "пэ гэ стат активити"
+      ],
+      "description": "Системное представление с текущими сеансами, запросами и ожиданиями.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.pg-stat-statements",
+      "canonical": "pg_stat_statements",
+      "aliases": [
+        "пи джи стат стейтментс",
+        "пэ гэ стат стейтментс"
+      ],
+      "description": "Расширение со сводной статистикой планирования и выполнения SQL-запросов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.mvcc",
+      "canonical": "MVCC",
+      "aliases": [
+        "эм ви си си",
+        "эм вэ цэ цэ"
+      ],
+      "description": "Управление конкурентным доступом через версии строк и снимки данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.vacuum",
+      "canonical": "VACUUM",
+      "aliases": [
+        "вакуум",
+        "вэкьюм"
+      ],
+      "description": "Удаляет недоступные старые версии строк, позволяя повторно использовать их место.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.vacuum-full",
+      "canonical": "VACUUM FULL",
+      "aliases": [
+        "вакуум фул",
+        "вэкьюм фул"
+      ],
+      "description": "Переписывает таблицу для освобождения дискового места; требует исключительной блокировки.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.autovacuum",
+      "canonical": "autovacuum",
+      "aliases": [
+        "автовакуум",
+        "ауто вакуум"
+      ],
+      "description": "Фоновый механизм PostgreSQL, запускающий VACUUM и ANALYZE по условиям активности.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.analyze",
+      "canonical": "ANALYZE",
+      "aliases": [
+        "аналайз",
+        "энайлайз"
+      ],
+      "description": "Собирает статистику распределения данных для планировщика запросов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.explain",
+      "canonical": "EXPLAIN",
+      "aliases": [
+        "эксплейн",
+        "иксплейн"
+      ],
+      "description": "Показывает выбранный план запроса и расчётные затраты без его выполнения.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.explain-analyze",
+      "canonical": "EXPLAIN ANALYZE",
+      "aliases": [
+        "эксплейн аналайз",
+        "иксплейн энайлайз"
+      ],
+      "description": "Выполняет запрос и показывает план с фактическими строками и временем.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.wal",
+      "canonical": "WAL",
+      "aliases": [
+        "вал",
+        "дабл ю эй эл"
+      ],
+      "description": "Журнал предзаписи, используемый для восстановления и физической репликации.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.lsn",
+      "canonical": "LSN",
+      "aliases": [
+        "эл эс эн",
+        "эль эс эн"
+      ],
+      "description": "Позиция записи в WAL; помогает отслеживать продвижение восстановления и реплик.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.pitr",
+      "canonical": "PITR",
+      "aliases": [
+        "пи ай ти ар",
+        "питр"
+      ],
+      "description": "Восстановление на выбранный момент из физической копии и архивированных WAL.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.streaming-replication",
+      "canonical": "PostgreSQL streaming replication",
+      "aliases": [
+        "постгрес стриминг репликейшн",
+        "стриминг репликация"
+      ],
+      "description": "Передача записей WAL на физический резервный сервер по мере их появления.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.logical-replication",
+      "canonical": "PostgreSQL logical replication",
+      "aliases": [
+        "постгрес лоджикал репликейшн",
+        "логическая репликация постгрес"
+      ],
+      "description": "Передача изменений таблиц через публикации и подписки на уровне строк.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.replication-slot",
+      "canonical": "PostgreSQL replication slot",
+      "aliases": [
+        "постгрес репликейшн слот",
+        "репликационный слот постгрес"
+      ],
+      "description": "Сохраняет необходимую потребителю позицию репликации и удерживает требуемый WAL.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.publication",
+      "canonical": "PostgreSQL publication",
+      "aliases": [
+        "постгрес пабликейшн",
+        "публикация постгрес"
+      ],
+      "description": "Определяет таблицы и виды изменений, публикуемых для логической репликации.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.subscription",
+      "canonical": "PostgreSQL subscription",
+      "aliases": [
+        "постгрес сабскрипшн",
+        "подписка постгрес"
+      ],
+      "description": "Настраивает получение изменений из публикаций другого сервера PostgreSQL.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.gin",
+      "canonical": "GIN",
+      "aliases": [
+        "джин",
+        "джи ай эн"
+      ],
+      "description": "Инвертированный индекс для составных значений, включая массивы, JSONB и полнотекстовый поиск.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.gist",
+      "canonical": "GiST",
+      "aliases": [
+        "джист",
+        "джи ай эс ти"
+      ],
+      "description": "Расширяемая структура индекса для разных классов операторов, включая геометрические.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.sp-gist",
+      "canonical": "SP-GiST",
+      "aliases": [
+        "эс пи джист",
+        "эс пи джи ай эс ти"
+      ],
+      "description": "Инфраструктура индексов с разбиением пространства, например для префиксных деревьев.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "pg.brin",
+      "canonical": "BRIN",
+      "aliases": [
+        "брин",
+        "би ар ай эн"
+      ],
+      "description": "Компактный индекс сводных значений по диапазонам блоков таблицы.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.btree",
+      "canonical": "B-tree",
+      "aliases": [
+        "би три",
+        "би дерево"
+      ],
+      "description": "Индекс для равенства, диапазонов и упорядоченного доступа к значениям.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.jsonb",
+      "canonical": "JSONB",
+      "aliases": [
+        "джейсон би",
+        "джей сон би"
+      ],
+      "description": "Разобранный формат хранения JSON в PostgreSQL с операторами и поддержкой индексов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "pg.jsonb-path-ops",
+      "canonical": "jsonb_path_ops",
+      "aliases": [
+        "джейсон би пас опс",
+        "джейсон би пат опс"
+      ],
+      "description": "Класс операторов GIN для поиска включения JSONB и запросов JSONPath через @? и @@.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "pg.toast",
+      "canonical": "TOAST",
+      "aliases": [
+        "тоуст",
+        "тост"
+      ],
+      "description": "Механизм сжатия и вынесенного хранения больших значений полей PostgreSQL.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.cte",
+      "canonical": "CTE",
+      "aliases": [
+        "си ти и",
+        "цэ тэ е"
+      ],
+      "description": "Именованный вспомогательный запрос в предложении WITH.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.lateral",
+      "canonical": "LATERAL",
+      "aliases": [
+        "латерал",
+        "лэтерал"
+      ],
+      "description": "Позволяет элементу FROM ссылаться на столбцы предшествующих элементов FROM.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.on-conflict",
+      "canonical": "ON CONFLICT",
+      "aliases": [
+        "он конфликт"
+      ],
+      "description": "Ветвь INSERT для пропуска или обновления строки при конфликте уникальности.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.returning",
+      "canonical": "RETURNING",
+      "aliases": [
+        "ретёрнинг",
+        "ритёрнинг"
+      ],
+      "description": "Возвращает значения строк, обработанных командой изменения данных.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.for-update",
+      "canonical": "FOR UPDATE",
+      "aliases": [
+        "фор апдейт",
+        "фо апдейт"
+      ],
+      "description": "Блокирует выбранные строки от конкурирующих изменений до завершения транзакции.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "pg.skip-locked",
+      "canonical": "SKIP LOCKED",
+      "aliases": [
+        "скип локт",
+        "скип локед"
+      ],
+      "description": "Пропускает строки с конфликтующей блокировкой при блокирующем чтении.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.advisory-lock",
+      "canonical": "pg_advisory_lock()",
+      "aliases": [
+        "пи джи эдвайзори лок",
+        "пэ гэ адвайзори лок"
+      ],
+      "description": "Функция получения сеансовой рекомендательной блокировки по ключу приложения.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.dead-tuple",
+      "canonical": "PostgreSQL dead tuple",
+      "aliases": [
+        "постгрес дэд тьюпл",
+        "мёртвый кортеж постгрес"
+      ],
+      "description": "Версия строки, больше не доступная транзакциям и подлежащая удалению VACUUM.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.visibility-map",
+      "canonical": "PostgreSQL visibility map",
+      "aliases": [
+        "постгрес визибилити мэп",
+        "карта видимости постгрес"
+      ],
+      "description": "Отмечает страницы с видимыми всем или замороженными версиями строк.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "pg.hot-update",
+      "canonical": "HOT update",
+      "aliases": [
+        "хот апдейт",
+        "эйч оу ти апдейт"
+      ],
+      "description": "Обновление без новых записей обычных индексов при соблюдении условий HOT.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "pg.partial-index",
+      "canonical": "partial index",
+      "aliases": [
+        "паршал индекс",
+        "партиал индекс"
+      ],
+      "description": "Индекс только для строк, удовлетворяющих заданному предикату.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.expression-index",
+      "canonical": "expression index",
+      "aliases": [
+        "экспрешн индекс",
+        "экспрешен индекс"
+      ],
+      "description": "Индекс результата выражения, например нормализованного значения столбца.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "pg.index-only-scan",
+      "canonical": "index-only scan",
+      "aliases": [
+        "индекс онли скан",
+        "индекс оунли скэн"
+      ],
+      "description": "Чтение данных из индекса; карта видимости помогает избежать обращений к таблице.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "pg.partition-pruning",
+      "canonical": "partition pruning",
+      "aliases": [
+        "партишн прунинг"
+      ],
+      "description": "Исключение ненужных секций таблицы по границам секций и условиям запроса.",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

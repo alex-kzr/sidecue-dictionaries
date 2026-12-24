@@ -1,0 +1,437 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-devops",
+  "name": "IT: DevOps и инфраструктура",
+  "description": "Контейнеры, сети, наблюдаемость и эксплуатация. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "tech.docker",
+      "canonical": "Docker",
+      "aliases": [
+        "докер"
+      ],
+      "description": "Платформа контейнеризации.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.docker-compose",
+      "canonical": "Docker Compose",
+      "aliases": [
+        "докер компоуз",
+        "докер композ"
+      ],
+      "description": "Оркестрация локального набора контейнеров",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.dockerfile",
+      "canonical": "Dockerfile",
+      "aliases": [
+        "докерфайл"
+      ],
+      "description": "Описание образа Docker",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.kubernetes",
+      "canonical": "Kubernetes",
+      "aliases": [
+        "кубернетес",
+        "кубер",
+        "k8s",
+        "кей эйтс"
+      ],
+      "description": "Система оркестрации контейнеров.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.container",
+      "canonical": "Container",
+      "aliases": [
+        "контейнер"
+      ],
+      "description": "Изолированная среда исполнения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.pod",
+      "canonical": "Pod",
+      "aliases": [
+        "под"
+      ],
+      "description": "Группа контейнеров в Kubernetes",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.helm",
+      "canonical": "Helm",
+      "aliases": [
+        "хелм"
+      ],
+      "description": "Пакетный менеджер Kubernetes",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.terraform",
+      "canonical": "Terraform",
+      "aliases": [
+        "терраформ"
+      ],
+      "description": "Infrastructure as Code",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ansible",
+      "canonical": "Ansible",
+      "aliases": [
+        "ансибл"
+      ],
+      "description": "Автоматизация конфигурации инфраструктуры",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.nginx",
+      "canonical": "Nginx",
+      "aliases": [
+        "энжинкс",
+        "нджинкс"
+      ],
+      "description": "Веб-сервер и reverse proxy",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.traefik",
+      "canonical": "Traefik",
+      "aliases": [
+        "трефик",
+        "трафик"
+      ],
+      "description": "Reverse proxy и ingress controller",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.prometheus",
+      "canonical": "Prometheus",
+      "aliases": [
+        "прометеус"
+      ],
+      "description": "Система сбора метрик",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.grafana",
+      "canonical": "Grafana",
+      "aliases": [
+        "графана"
+      ],
+      "description": "Система визуализации мониторинга",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.opentelemetry",
+      "canonical": "OpenTelemetry",
+      "aliases": [
+        "опен телеметри"
+      ],
+      "description": "Стандарт и инструменты телеметрии",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.linux",
+      "canonical": "Linux",
+      "aliases": [
+        "линукс"
+      ],
+      "description": "Семейство операционных систем на ядре Linux.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.windows",
+      "canonical": "Windows",
+      "aliases": [
+        "виндоус"
+      ],
+      "description": "Семейство операционных систем Microsoft.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.macos",
+      "canonical": "macOS",
+      "aliases": [
+        "мак ос"
+      ],
+      "description": "Операционная система для компьютеров Apple Mac.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.wsl",
+      "canonical": "WSL",
+      "aliases": [
+        "дабл ю эс эл",
+        "вэ эс эль"
+      ],
+      "description": "Windows Subsystem for Linux",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.ssh",
+      "canonical": "SSH",
+      "aliases": [
+        "эс эс аш",
+        "эс эс эйч"
+      ],
+      "description": "Протокол удалённого доступа",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.vpn",
+      "canonical": "VPN",
+      "aliases": [
+        "ви пи эн",
+        "впн"
+      ],
+      "description": "Виртуальная частная сеть",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dns",
+      "canonical": "DNS",
+      "aliases": [
+        "ди эн эс",
+        "днс"
+      ],
+      "description": "Система доменных имён",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.tls",
+      "canonical": "TLS",
+      "aliases": [
+        "ти эл эс"
+      ],
+      "description": "Протокол защиты транспорта",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.load-balancer",
+      "canonical": "Load Balancer",
+      "aliases": [
+        "лоад балансер",
+        "балансировщик"
+      ],
+      "description": "Распределитель нагрузки",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.cicd",
+      "canonical": "CI/CD",
+      "aliases": [
+        "си ай си ди",
+        "си ай слэш си ди"
+      ],
+      "description": "Непрерывная интеграция и доставка изменений.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.github-actions",
+      "canonical": "GitHub Actions",
+      "aliases": [
+        "гитхаб экшенс"
+      ],
+      "description": "Автоматизация CI/CD в GitHub",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.jenkins",
+      "canonical": "Jenkins",
+      "aliases": [
+        "дженкинс"
+      ],
+      "description": "Сервер автоматизации",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.reverse-proxy",
+      "canonical": "Reverse Proxy",
+      "aliases": [
+        "реверс прокси",
+        "обратный прокси"
+      ],
+      "description": "Проксирование запросов к backend",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ingress",
+      "canonical": "Ingress",
+      "aliases": [
+        "ингресс"
+      ],
+      "description": "Входной сетевой трафик и маршрутизация Kubernetes",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.firewall",
+      "canonical": "Firewall",
+      "aliases": [
+        "фаервол",
+        "файрвол"
+      ],
+      "description": "Межсетевой экран",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.cdn",
+      "canonical": "CDN",
+      "aliases": [
+        "си ди эн"
+      ],
+      "description": "Сеть доставки контента",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.http2",
+      "canonical": "HTTP/2",
+      "aliases": [
+        "эйч ти ти пи два"
+      ],
+      "description": "Вторая основная версия HTTP",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.http3",
+      "canonical": "HTTP/3",
+      "aliases": [
+        "эйч ти ти пи три"
+      ],
+      "description": "Третья основная версия HTTP",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.ipv4",
+      "canonical": "IPv4",
+      "aliases": [
+        "ай пи ви четыре"
+      ],
+      "description": "Интернет-протокол версии 4",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.ipv6",
+      "canonical": "IPv6",
+      "aliases": [
+        "ай пи ви шесть"
+      ],
+      "description": "Интернет-протокол версии 6",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.docker-desktop",
+      "canonical": "Docker Desktop",
+      "aliases": [
+        "докер десктоп"
+      ],
+      "description": "Настольный менеджер Docker",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.health-check",
+      "canonical": "Health Check",
+      "aliases": [
+        "хелсчек",
+        "хелс чек"
+      ],
+      "description": "Проверка работоспособности сервиса",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.readiness-probe",
+      "canonical": "Readiness Probe",
+      "aliases": [
+        "рединесс проба"
+      ],
+      "description": "Проверка готовности экземпляра сервиса",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.liveness-probe",
+      "canonical": "Liveness Probe",
+      "aliases": [
+        "лайвнесс проба"
+      ],
+      "description": "Проверка живости экземпляра сервиса",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.autoscaling",
+      "canonical": "Autoscaling",
+      "aliases": [
+        "автоскейлинг"
+      ],
+      "description": "Автоматическое масштабирование",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.observability",
+      "canonical": "Observability",
+      "aliases": [
+        "обсервабилити"
+      ],
+      "description": "Наблюдаемость сервисов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.distributed-tracing",
+      "canonical": "Distributed Tracing",
+      "aliases": [
+        "дистрибьютед трейсинг",
+        "распределённая трассировка"
+      ],
+      "description": "Сквозное отслеживание запросов",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}

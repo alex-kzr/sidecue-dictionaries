@@ -1,0 +1,621 @@
+{
+  "schemaVersion": "1",
+  "id": "common.db-mongodb",
+  "name": "Базы данных: MongoDB",
+  "description": "MongoDB: документы BSON, методы mongosh, агрегации, индексы, репликация и change streams.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.mongodb",
+      "canonical": "MongoDB",
+      "aliases": [
+        "монго",
+        "монгодиби",
+        "монга",
+        "монги",
+        "монгу",
+        "монге",
+        "монго дб"
+      ],
+      "description": "Документная система управления базами данных.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.bson",
+      "canonical": "BSON",
+      "aliases": [
+        "бисон",
+        "би сон",
+        "бинарный джейсон"
+      ],
+      "description": "Бинарный формат документов MongoDB с типами данных шире набора JSON.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.object-id",
+      "canonical": "ObjectId",
+      "aliases": [
+        "обджект ай ди",
+        "объект айди",
+        "идентификатор объекта"
+      ],
+      "description": "Тип BSON для 12-байтового идентификатора, часто используемого в поле _id.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.document",
+      "canonical": "MongoDB document",
+      "aliases": [
+        "монго документ",
+        "монгодиби документ",
+        "документ монги"
+      ],
+      "description": "Основная единица данных MongoDB с полями и значениями, включая вложенные структуры.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.collection",
+      "canonical": "MongoDB collection",
+      "aliases": [
+        "монго коллекшн",
+        "монгодиби коллекция",
+        "коллекция монги",
+        "коллекция документов"
+      ],
+      "description": "Именованная группа документов внутри базы MongoDB.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.embedded-document",
+      "canonical": "embedded document",
+      "aliases": [
+        "эмбеддед документ",
+        "эмбедед документ",
+        "вложенный документ",
+        "встроенный документ"
+      ],
+      "description": "Документ, хранящийся как значение поля другого документа.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.dot-notation",
+      "canonical": "dot notation",
+      "aliases": [
+        "дот нотейшн",
+        "дот нотация",
+        "точечная нотация",
+        "запись через точку"
+      ],
+      "description": "Обращение к вложенным полям и элементам массивов через путь с точками.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "mongo.mongosh",
+      "canonical": "mongosh",
+      "aliases": [
+        "монгош",
+        "монго шелл",
+        "оболочка монго"
+      ],
+      "description": "Интерактивная оболочка для запросов и администрирования MongoDB.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.mongod",
+      "canonical": "mongod",
+      "aliases": [
+        "монгод",
+        "монго ди",
+        "сервер монгодб"
+      ],
+      "description": "Серверный процесс MongoDB, хранящий данные и выполняющий запросы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.mongos",
+      "canonical": "mongos",
+      "aliases": [
+        "монгос",
+        "монго эс",
+        "маршрутизатор монго"
+      ],
+      "description": "Маршрутизатор запросов к шардам в шардированном кластере MongoDB.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.find",
+      "canonical": "db.collection.find()",
+      "aliases": [
+        "ди би коллекшн файнд",
+        "монго файнд",
+        "поиск документов"
+      ],
+      "description": "Метод mongosh, возвращающий курсор документов по фильтру и проекции.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.find-one",
+      "canonical": "db.collection.findOne()",
+      "aliases": [
+        "ди би коллекшн файнд ван",
+        "монго файнд ван",
+        "поиск одного документа"
+      ],
+      "description": "Метод поиска одного документа по заданному фильтру.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.insert-one",
+      "canonical": "db.collection.insertOne()",
+      "aliases": [
+        "ди би коллекшн инсерт ван",
+        "монго инсерт ван",
+        "вставка одного документа"
+      ],
+      "description": "Метод добавления одного документа в коллекцию.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.update-one",
+      "canonical": "db.collection.updateOne()",
+      "aliases": [
+        "ди би коллекшн апдейт ван",
+        "монго апдейт ван",
+        "обновление одного документа"
+      ],
+      "description": "Метод изменения одного документа, соответствующего фильтру.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.delete-one",
+      "canonical": "db.collection.deleteOne()",
+      "aliases": [
+        "ди би коллекшн дилит ван",
+        "монго дилит ван",
+        "удаление одного документа"
+      ],
+      "description": "Метод удаления одного документа, соответствующего фильтру.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.bulk-write",
+      "canonical": "db.collection.bulkWrite()",
+      "aliases": [
+        "ди би коллекшн балк райт",
+        "монго балк райт",
+        "пакетная запись"
+      ],
+      "description": "Выполняет набор операций записи над одной коллекцией.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.aggregate",
+      "canonical": "db.collection.aggregate()",
+      "aliases": [
+        "ди би коллекшн агрегейт",
+        "монго агрегейт",
+        "агрегация документов"
+      ],
+      "description": "Метод выполнения конвейера агрегации над коллекцией.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.create-index",
+      "canonical": "db.collection.createIndex()",
+      "aliases": [
+        "ди би коллекшн криэйт индекс",
+        "монго криэйт индекс",
+        "создание индекса"
+      ],
+      "description": "Метод создания индекса с заданными ключами и параметрами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.cursor-explain",
+      "canonical": "cursor.explain()",
+      "aliases": [
+        "кёрсор эксплейн",
+        "курсор эксплейн",
+        "план выполнения запроса в монге"
+      ],
+      "description": "Показывает план запроса курсора и выбранную детализацию статистики выполнения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.aggregation-pipeline",
+      "canonical": "MongoDB aggregation pipeline",
+      "aliases": [
+        "монго агрегация пайплайн",
+        "монго агрегейшн пайплайн",
+        "конвейер агрегации",
+        "пайплайн агрегации"
+      ],
+      "description": "Последовательность стадий фильтрации, преобразования и группировки документов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.match",
+      "canonical": "$match",
+      "aliases": [
+        "доллар мэтч",
+        "доллар матч",
+        "этап фильтрации документов"
+      ],
+      "description": "Стадия агрегации, пропускающая документы по условию отбора.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.project",
+      "canonical": "$project",
+      "aliases": [
+        "доллар проджект",
+        "доллар проект",
+        "этап проекции"
+      ],
+      "description": "Стадия выбора, исключения и вычисления полей выходных документов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.group",
+      "canonical": "$group",
+      "aliases": [
+        "доллар груп",
+        "доллар группа",
+        "группировка документов"
+      ],
+      "description": "Стадия группировки документов по ключу с вычислением агрегатов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.lookup",
+      "canonical": "$lookup",
+      "aliases": [
+        "доллар лукап",
+        "доллар лук ап",
+        "соединение коллекций"
+      ],
+      "description": "Стадия левого внешнего соединения с другой коллекцией или представлением.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.unwind",
+      "canonical": "$unwind",
+      "aliases": [
+        "доллар анвайнд",
+        "доллар ануайнд",
+        "разворачивание массива в монге"
+      ],
+      "description": "Стадия разворачивания элементов массива в отдельные выходные документы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.sort",
+      "canonical": "$sort",
+      "aliases": [
+        "доллар сорт",
+        "сортировка документов"
+      ],
+      "description": "Стадия упорядочивания документов по указанным полям.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.limit",
+      "canonical": "$limit",
+      "aliases": [
+        "доллар лимит",
+        "ограничение числа документов"
+      ],
+      "description": "Стадия ограничения количества документов, передаваемых дальше по конвейеру.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.facet",
+      "canonical": "$facet",
+      "aliases": [
+        "доллар фасет",
+        "доллар фэсет",
+        "фасетная агрегация"
+      ],
+      "description": "Запускает несколько независимых конвейеров над одним входным набором документов.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "mongo.merge",
+      "canonical": "$merge",
+      "aliases": [
+        "доллар мёрдж",
+        "доллар мердж",
+        "слияние результатов агрегации"
+      ],
+      "description": "Стадия записи результата агрегации в коллекцию с правилами обработки совпадений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.set",
+      "canonical": "$set",
+      "aliases": [
+        "доллар сет",
+        "доллар сэт",
+        "установка значения поля"
+      ],
+      "description": "Оператор задания полей при обновлении; также стадия добавления полей в агрегации.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.inc",
+      "canonical": "$inc",
+      "aliases": [
+        "доллар инк",
+        "доллар инкремент",
+        "увеличение значения поля"
+      ],
+      "description": "Оператор обновления, увеличивающий числовое поле на заданное значение.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.push",
+      "canonical": "$push",
+      "aliases": [
+        "доллар пуш",
+        "доллар пэш",
+        "добавление элемента в массив"
+      ],
+      "description": "Оператор добавления в массив; в агрегации собирает значения группы в массив.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.elem-match",
+      "canonical": "$elemMatch",
+      "aliases": [
+        "доллар элем мэтч",
+        "доллар элем матч",
+        "совпадение элемента массива"
+      ],
+      "description": "Условие, требующее совпадения одного элемента массива со всеми заданными критериями.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.upsert",
+      "canonical": "MongoDB upsert",
+      "aliases": [
+        "монго апсерт",
+        "монгодиби апсерт",
+        "апсерт",
+        "обновление или вставка"
+      ],
+      "description": "Режим обновления с добавлением документа, если фильтр не нашёл совпадение.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.replica-set",
+      "canonical": "MongoDB replica set",
+      "aliases": [
+        "монго реплика сет",
+        "монгодиби реплика сет",
+        "набор реплик",
+        "репликасет",
+        "реплика сет"
+      ],
+      "description": "Группа серверов с копиями данных и выбором первичного узла.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.primary",
+      "canonical": "MongoDB primary",
+      "aliases": [
+        "монго праймари",
+        "монгодиби праймари",
+        "основной узел монги"
+      ],
+      "description": "Первичный узел набора реплик, принимающий записи.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.secondary",
+      "canonical": "MongoDB secondary",
+      "aliases": [
+        "монго секондари",
+        "монгодиби секондари",
+        "вторичный узел монги"
+      ],
+      "description": "Узел набора реплик, применяющий изменения из журнала репликации.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.oplog",
+      "canonical": "oplog",
+      "aliases": [
+        "оплог",
+        "оп лог",
+        "журнал операций"
+      ],
+      "description": "Журнал операций набора реплик, по которому вторичные узлы повторяют изменения.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.write-concern",
+      "canonical": "writeConcern",
+      "aliases": [
+        "райт консёрн",
+        "райт консерн",
+        "уровень подтверждения записи"
+      ],
+      "description": "Параметры требуемого подтверждения записи и её долговечности.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.read-concern",
+      "canonical": "readConcern",
+      "aliases": [
+        "рид консёрн",
+        "рид консерн",
+        "уровень согласованности чтения"
+      ],
+      "description": "Параметры уровня согласованности и изоляции данных при чтении.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.read-preference",
+      "canonical": "readPreference",
+      "aliases": [
+        "рид преференс",
+        "рид прэференс",
+        "предпочтение чтения"
+      ],
+      "description": "Правило выбора узлов набора реплик для операций чтения.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.change-stream",
+      "canonical": "MongoDB change stream",
+      "aliases": [
+        "монго чейндж стрим",
+        "монгодиби чейндж стрим",
+        "поток изменений"
+      ],
+      "description": "Поток событий изменения данных в наборе реплик или шардированном кластере.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "mongo.resume-token",
+      "canonical": "MongoDB resume token",
+      "aliases": [
+        "монго резюм токен",
+        "монго ризьюм токен",
+        "токен возобновления"
+      ],
+      "description": "Маркер позиции change stream для возобновления чтения при доступной истории.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.ttl-index",
+      "canonical": "TTL index",
+      "aliases": [
+        "ти ти эл индекс",
+        "тэ тэ эл индекс",
+        "индекс времени жизни"
+      ],
+      "description": "Индекс MongoDB для фонового удаления документов после заданного срока.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.compound-index",
+      "canonical": "compound index",
+      "aliases": [
+        "компаунд индекс",
+        "составной индекс"
+      ],
+      "description": "Индекс по нескольким полям; порядок ключей определяет поддерживаемые префиксы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "mongo.multikey-index",
+      "canonical": "multikey index",
+      "aliases": [
+        "мультики индекс",
+        "малти ки индекс",
+        "мультиключевой индекс"
+      ],
+      "description": "Индекс MongoDB, создающий ключи для значений элементов массива.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.shard-key",
+      "canonical": "MongoDB shard key",
+      "aliases": [
+        "монго шард ки",
+        "монгодиби шард кей",
+        "ключ шардирования",
+        "шард ключ"
+      ],
+      "description": "Набор полей, по которому документы распределяются между шардами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "mongo.gridfs",
+      "canonical": "GridFS",
+      "aliases": [
+        "грид эф эс",
+        "гридэфэс",
+        "грид фс"
+      ],
+      "description": "Механизм хранения файлов в MongoDB через метаданные и отдельные блоки.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "mongo.schema-validation",
+      "canonical": "MongoDB schema validation",
+      "aliases": [
+        "монго схема валидейшн",
+        "монгодиби схем валидация",
+        "валидация схемы",
+        "проверка схемы документов"
+      ],
+      "description": "Проверка документов коллекции по правилам, включая выражения JSON Schema.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "mongo.watch",
+      "canonical": "db.collection.watch()",
+      "aliases": [
+        "ди би коллекшн вотч",
+        "монго вотч",
+        "наблюдение за коллекцией"
+      ],
+      "description": "Метод открытия change stream для изменений коллекции.",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}

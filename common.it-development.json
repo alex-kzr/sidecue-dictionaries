@@ -1,0 +1,456 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-development",
+  "name": "IT: языки и разработка",
+  "description": "Языки программирования, библиотеки, фреймворки и инструменты. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 3,
+  "terms": [
+    {
+      "id": "tech.react",
+      "canonical": "React",
+      "aliases": [
+        "реакт",
+        "реакт джей эс",
+        "реакта",
+        "реакте"
+      ],
+      "description": "Библиотека построения пользовательских интерфейсов.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.nodejs",
+      "canonical": "Node.js",
+      "aliases": [
+        "нод джей эс",
+        "нод джс",
+        "нода",
+        "ноуд",
+        "ноджс",
+        "ноде"
+      ],
+      "description": "Среда выполнения JavaScript.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tauri",
+      "canonical": "Tauri",
+      "aliases": [
+        "таури",
+        "таври"
+      ],
+      "description": "Фреймворк настольных приложений с веб-интерфейсом.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.vite",
+      "canonical": "Vite",
+      "aliases": [
+        "вит",
+        "вайт",
+        "вит джей эс"
+      ],
+      "description": "Инструмент разработки и сборки веб-приложений.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.fastapi",
+      "canonical": "FastAPI",
+      "aliases": [
+        "фастапи",
+        "фаст апи",
+        "фаст эй пи ай"
+      ],
+      "description": "Python-фреймворк для API",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.pydantic",
+      "canonical": "Pydantic",
+      "aliases": [
+        "пайдантик",
+        "пидантик",
+        "пайдэнтик"
+      ],
+      "description": "Валидация данных в Python",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.sqlalchemy",
+      "canonical": "SQLAlchemy",
+      "aliases": [
+        "эс кью эл алхими",
+        "скьюэл алхими",
+        "алхимия",
+        "скл алхимия"
+      ],
+      "description": "Python SQL toolkit и ORM",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.alembic",
+      "canonical": "Alembic",
+      "aliases": [
+        "алембик",
+        "алембика"
+      ],
+      "description": "Миграции схемы баз данных",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.django",
+      "canonical": "Django",
+      "aliases": [
+        "джанго",
+        "джанга",
+        "джанге"
+      ],
+      "description": "Python веб-фреймворк",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.flask",
+      "canonical": "Flask",
+      "aliases": [
+        "фласк",
+        "фласка"
+      ],
+      "description": "Python веб-фреймворк",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.express",
+      "canonical": "Express",
+      "aliases": [
+        "экспресс",
+        "экспресс джей эс"
+      ],
+      "description": "Веб-фреймворк Node.js",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.nestjs",
+      "canonical": "NestJS",
+      "aliases": [
+        "нест джей эс",
+        "нест",
+        "нестжс"
+      ],
+      "description": "Backend-фреймворк Node.js",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.prisma",
+      "canonical": "Prisma",
+      "aliases": [
+        "призма",
+        "призме"
+      ],
+      "description": "ORM для TypeScript и JavaScript",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.celery",
+      "canonical": "Celery",
+      "aliases": [
+        "селери"
+      ],
+      "description": "Очередь распределённых задач",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.temporal",
+      "canonical": "Temporal",
+      "aliases": [
+        "темпорал",
+        "темпорале"
+      ],
+      "description": "Платформа оркестрации долговременных процессов",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.openapi",
+      "canonical": "OpenAPI",
+      "aliases": [
+        "опен апи",
+        "опен эй пи ай"
+      ],
+      "description": "Спецификация описания HTTP API",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.swagger",
+      "canonical": "Swagger",
+      "aliases": [
+        "сваггер",
+        "свагер"
+      ],
+      "description": "Инструменты для описания API",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.postman",
+      "canonical": "Postman",
+      "aliases": [
+        "постман",
+        "постмэн"
+      ],
+      "description": "Клиент для тестирования API",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.nextjs",
+      "canonical": "Next.js",
+      "aliases": [
+        "некст джей эс",
+        "некст",
+        "некстжс"
+      ],
+      "description": "React-фреймворк",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.vue",
+      "canonical": "Vue",
+      "aliases": [
+        "вью",
+        "вью джей эс"
+      ],
+      "description": "JavaScript-фреймворк",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.angular",
+      "canonical": "Angular",
+      "aliases": [
+        "ангуляр",
+        "ангуляре"
+      ],
+      "description": "Frontend-фреймворк",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.svelte",
+      "canonical": "Svelte",
+      "aliases": [
+        "свелт",
+        "свелте"
+      ],
+      "description": "Frontend-фреймворк",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.tailwind-css",
+      "canonical": "Tailwind CSS",
+      "aliases": [
+        "тейлвинд",
+        "тейлвинд си эс эс",
+        "тейлвинд цсс"
+      ],
+      "description": "CSS-фреймворк",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.react-flow",
+      "canonical": "React Flow",
+      "aliases": [
+        "реакт флоу",
+        "реактфлоу"
+      ],
+      "description": "Библиотека визуального редактора узлов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.zustand",
+      "canonical": "Zustand",
+      "aliases": [
+        "зустанд",
+        "цуштанд"
+      ],
+      "description": "Управление состоянием React",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.redux",
+      "canonical": "Redux",
+      "aliases": [
+        "редакс",
+        "редукс"
+      ],
+      "description": "Управление состоянием приложения",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.tanstack-query",
+      "canonical": "TanStack Query",
+      "aliases": [
+        "танстек квери",
+        "танстак квери"
+      ],
+      "description": "Библиотека серверного состояния",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.electron",
+      "canonical": "Electron",
+      "aliases": [
+        "электрон",
+        "электроне"
+      ],
+      "description": "Фреймворк настольных приложений",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.webpack",
+      "canonical": "Webpack",
+      "aliases": [
+        "вебпак",
+        "веб пак"
+      ],
+      "description": "Сборщик модулей",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.eslint",
+      "canonical": "ESLint",
+      "aliases": [
+        "эс линт",
+        "эслинт"
+      ],
+      "description": "Линтер JavaScript и TypeScript",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.prettier",
+      "canonical": "Prettier",
+      "aliases": [
+        "преттиер",
+        "притиер"
+      ],
+      "description": "Форматтер кода",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.jest",
+      "canonical": "Jest",
+      "aliases": [
+        "джест"
+      ],
+      "description": "Тестовый фреймворк",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.pytest",
+      "canonical": "Pytest",
+      "aliases": [
+        "пайтест",
+        "питест",
+        "пай тест"
+      ],
+      "description": "Тестовый фреймворк Python",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.playwright",
+      "canonical": "Playwright",
+      "aliases": [
+        "плейрайт",
+        "плейврайт"
+      ],
+      "description": "Браузерное тестирование",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.selenium",
+      "canonical": "Selenium",
+      "aliases": [
+        "селениум",
+        "селениуме",
+        "селениум вебдрайвер"
+      ],
+      "description": "Автоматизация браузера",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.uv",
+      "canonical": "uv",
+      "aliases": [
+        "юви",
+        "ю ви"
+      ],
+      "description": "Менеджер Python-проектов и пакетов",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.npm",
+      "canonical": "npm",
+      "aliases": [
+        "эн пи эм",
+        "нпм"
+      ],
+      "description": "Менеджер пакетов JavaScript",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.pnpm",
+      "canonical": "pnpm",
+      "aliases": [
+        "пи эн пи эм",
+        "пнпм"
+      ],
+      "description": "Менеджер пакетов JavaScript",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.jvm",
+      "canonical": "JVM",
+      "aliases": [
+        "джей ви эм",
+        "виртуальная машина джава",
+        "джейвиэм"
+      ],
+      "description": "Виртуальная машина Java",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

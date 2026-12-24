@@ -1,0 +1,603 @@
+{
+  "schemaVersion": "1",
+  "id": "common.db-elasticsearch",
+  "name": "Базы данных: Elasticsearch",
+  "description": "Elasticsearch: анализ текста, mappings, Query DSL, шарды, агрегации и поисковые API.",
+  "scope": "common",
+  "revision": 2,
+  "terms": [
+    {
+      "id": "tech.elasticsearch",
+      "canonical": "Elasticsearch",
+      "aliases": [
+        "эластиксерч",
+        "эластик",
+        "эластиксёрч",
+        "эластика",
+        "эластике"
+      ],
+      "description": "Поисковый движок",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.lucene",
+      "canonical": "Lucene",
+      "aliases": [
+        "люсин",
+        "лусин",
+        "люцен"
+      ],
+      "description": "Поисковая библиотека Apache, на которой построены индексы Elasticsearch.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.inverted-index",
+      "canonical": "inverted index",
+      "aliases": [
+        "инвертед индекс",
+        "инвёртед индекс",
+        "инвертированный индекс",
+        "обратный индекс",
+        "инверсный индекс"
+      ],
+      "description": "Индекс, связывающий термы с документами, в которых они встречаются.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.index",
+      "canonical": "Elasticsearch index",
+      "aliases": [
+        "эластик индекс",
+        "эластиксёрч индекс",
+        "индекс эластика"
+      ],
+      "description": "Логический набор документов с настройками, отображением полей и шардами.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.document",
+      "canonical": "Elasticsearch document",
+      "aliases": [
+        "эластик документ",
+        "эластиксёрч документ",
+        "документ эластика"
+      ],
+      "description": "Индексируемая единица данных с полями и идентификатором внутри индекса.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.shard",
+      "canonical": "Elasticsearch shard",
+      "aliases": [
+        "эластик шард",
+        "эластиксёрч шард",
+        "шард индекса"
+      ],
+      "description": "Часть индекса, представляющая отдельный индекс Lucene.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.primary-shard",
+      "canonical": "primary shard",
+      "aliases": [
+        "праймари шард",
+        "праймэри шард",
+        "основной шард",
+        "первичный шард"
+      ],
+      "description": "Основная копия шарда, через которую проходят операции записи.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.replica-shard",
+      "canonical": "replica shard",
+      "aliases": [
+        "реплика шард",
+        "реплика шард эластик",
+        "реплика шарда"
+      ],
+      "description": "Копия основного шарда для отказоустойчивости и распределения поисковой нагрузки.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.mapping",
+      "canonical": "Elasticsearch mapping",
+      "aliases": [
+        "эластик мэппинг",
+        "эластиксёрч маппинг",
+        "маппинг",
+        "мэппинг",
+        "маппинг индекса"
+      ],
+      "description": "Описание типов полей и правил их индексирования.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.dynamic-mapping",
+      "canonical": "dynamic mapping",
+      "aliases": [
+        "дайнамик мэппинг",
+        "динамик маппинг",
+        "динамический маппинг"
+      ],
+      "description": "Автоматическое добавление описаний новых полей по поступающим документам.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.text-field",
+      "canonical": "text field",
+      "aliases": [
+        "текст филд",
+        "тэкст филд",
+        "текстовое поле"
+      ],
+      "description": "Поле Elasticsearch с анализом текста для полнотекстового поиска.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.keyword-field",
+      "canonical": "keyword field",
+      "aliases": [
+        "киворд филд",
+        "киуорд филд",
+        "поле ключевого слова"
+      ],
+      "description": "Поле Elasticsearch для точных значений, фильтрации, сортировки и агрегаций.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.analyzer",
+      "canonical": "Elasticsearch analyzer",
+      "aliases": [
+        "эластик аналайзер",
+        "эластиксёрч анализатор",
+        "анализатор текста"
+      ],
+      "description": "Конвейер анализа текста с токенизатором и необязательными фильтрами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.tokenizer",
+      "canonical": "Elasticsearch tokenizer",
+      "aliases": [
+        "эластик токенайзер",
+        "эластиксёрч токенизатор",
+        "токенизатор эластика"
+      ],
+      "description": "Компонент анализа, разделяющий входной текст на токены.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.char-filter",
+      "canonical": "character filter",
+      "aliases": [
+        "кэрактер фильтр",
+        "чар фильтр",
+        "символьный фильтр"
+      ],
+      "description": "Преобразует символы текста перед передачей токенизатору.",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "elastic.token-filter",
+      "canonical": "token filter",
+      "aliases": [
+        "токен фильтр",
+        "тоукен фильтр",
+        "фильтр токенов"
+      ],
+      "description": "Преобразует поток токенов после токенизации, например приводит их к нижнему регистру.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.normalizer",
+      "canonical": "Elasticsearch normalizer",
+      "aliases": [
+        "эластик нормалайзер",
+        "эластиксёрч нормализатор",
+        "нормализатор эластика"
+      ],
+      "description": "Нормализует значение keyword-поля, выдавая ровно один токен.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.stop-filter",
+      "canonical": "stop token filter",
+      "aliases": [
+        "стоп токен фильтр",
+        "стоп фильтр эластик",
+        "фильтр стоп-слов"
+      ],
+      "description": "Удаляет из потока токенов заданные стоп-слова.",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "elastic.synonym-filter",
+      "canonical": "synonym token filter",
+      "aliases": [
+        "синоним токен фильтр",
+        "синоним фильтр эластик",
+        "фильтр синонимов"
+      ],
+      "description": "Применяет правила синонимов к потоку токенов анализатора.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.query-dsl",
+      "canonical": "Query DSL",
+      "aliases": [
+        "квери ди эс эл",
+        "кьюэри ди эс эл",
+        "язык запросов эластика"
+      ],
+      "description": "JSON-язык Elasticsearch для описания поисковых условий и их сочетаний.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.bool-query",
+      "canonical": "bool query",
+      "aliases": [
+        "бул квери",
+        "бул кьюэри",
+        "булев запрос",
+        "логический запрос"
+      ],
+      "description": "Сочетает условия must, should, filter и must_not.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.match-query",
+      "canonical": "match query",
+      "aliases": [
+        "мэтч квери",
+        "матч кьюэри",
+        "матч запрос"
+      ],
+      "description": "Анализирует поисковый текст перед сопоставлением с полем.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.match-phrase-query",
+      "canonical": "match_phrase query",
+      "aliases": [
+        "мэтч фрейз квери",
+        "матч фрейз кьюэри",
+        "фразовый запрос",
+        "поиск по фразе"
+      ],
+      "description": "Ищет анализированную фразу с учётом порядка и расстояния между токенами.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.term-query",
+      "canonical": "term query",
+      "aliases": [
+        "терм квери",
+        "тёрм кьюэри",
+        "запрос по терму"
+      ],
+      "description": "Ищет точный индексированный терм без анализа входного текста.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "elastic.range-query",
+      "canonical": "range query",
+      "aliases": [
+        "рейндж квери",
+        "рэйндж кьюэри",
+        "диапазонный запрос",
+        "запрос по диапазону"
+      ],
+      "description": "Отбирает значения поля в заданных числовых или временных границах.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.nested-query",
+      "canonical": "nested query",
+      "aliases": [
+        "нестед квери",
+        "нэстед кьюэри",
+        "вложенный запрос"
+      ],
+      "description": "Выполняет поиск внутри объектов типа nested, сохраняя связь их полей.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.filter-context",
+      "canonical": "Elasticsearch filter context",
+      "aliases": [
+        "эластик фильтр контекст",
+        "эластиксёрч филтер контекст",
+        "контекст фильтрации",
+        "контекст фильтра"
+      ],
+      "description": "Проверяет соответствие условию без вычисления оценки релевантности.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.score",
+      "canonical": "_score",
+      "aliases": [
+        "андерскор скор",
+        "оценка релевантности",
+        "скор релевантности"
+      ],
+      "description": "Числовая оценка релевантности найденного документа Elasticsearch.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.bm25",
+      "canonical": "BM25",
+      "aliases": [
+        "би эм двадцать пять",
+        "би эм туэнти файв",
+        "бм двадцать пять"
+      ],
+      "description": "Модель релевантности с учётом частоты термов и длины документа.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.aggregation",
+      "canonical": "Elasticsearch aggregation",
+      "aliases": [
+        "эластик агрегация",
+        "эластиксёрч агрегейшн",
+        "агрегация в эластике"
+      ],
+      "description": "Вычисляет сводные метрики и группы по найденным документам.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.terms-aggregation",
+      "canonical": "terms aggregation",
+      "aliases": [
+        "тёрмс агрегация",
+        "термс агрегейшн",
+        "агрегация по термам"
+      ],
+      "description": "Группирует документы по значениям поля и возвращает наиболее частые группы.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.date-histogram",
+      "canonical": "date_histogram",
+      "aliases": [
+        "дейт хистограм",
+        "дэйт гистограмм",
+        "гистограмма по датам"
+      ],
+      "description": "Группирует документы по календарным или фиксированным временным интервалам.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.doc-values",
+      "canonical": "doc_values",
+      "aliases": [
+        "док вэльюз",
+        "док вальюс",
+        "колоночные значения полей"
+      ],
+      "description": "Столбцовое представление значений полей для сортировки, агрегаций и сценариев.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.source",
+      "canonical": "_source",
+      "aliases": [
+        "андерскор сорс",
+        "андерскор соурс",
+        "исходный документ"
+      ],
+      "description": "Метаполе с исходным содержимым документа для получения и переиндексации.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.refresh",
+      "canonical": "Elasticsearch refresh",
+      "aliases": [
+        "эластик рефреш",
+        "эластиксёрч рифреш",
+        "рефреш индекса"
+      ],
+      "description": "Делает новые изменения доступными для поиска через открытие сегментов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.segment",
+      "canonical": "Lucene segment",
+      "aliases": [
+        "люсин сегмент",
+        "лусин сегмент",
+        "сегмент люсина"
+      ],
+      "description": "Самостоятельная неизменяемая часть поискового индекса Lucene.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.translog",
+      "canonical": "Elasticsearch translog",
+      "aliases": [
+        "эластик транслог",
+        "эластиксёрч транс лог",
+        "журнал транзакций эластика"
+      ],
+      "description": "Журнал операций для восстановления изменений, ещё не закреплённых коммитом Lucene.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.ingest-pipeline",
+      "canonical": "Elasticsearch ingest pipeline",
+      "aliases": [
+        "эластик инджест пайплайн",
+        "эластиксёрч инжест пайплайн",
+        "конвейер обработки документов",
+        "инджест пайплайн"
+      ],
+      "description": "Последовательность обработчиков документа перед его индексированием.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.bulk-api",
+      "canonical": "Bulk API",
+      "aliases": [
+        "балк эй пи ай",
+        "булк апи",
+        "балк апи",
+        "массовые операции"
+      ],
+      "description": "API Elasticsearch для пакетного индексирования, обновления и удаления документов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.reindex",
+      "canonical": "_reindex",
+      "aliases": [
+        "андерскор реиндекс",
+        "андерскор рииндекс",
+        "переиндексация",
+        "реиндексация"
+      ],
+      "description": "API копирования документов в другой индекс с возможным преобразованием содержимого.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.index-alias",
+      "canonical": "Elasticsearch index alias",
+      "aliases": [
+        "эластик индекс эйлиас",
+        "эластиксёрч индекс алиас",
+        "псевдоним индекса",
+        "алиас индекса"
+      ],
+      "description": "Логическое имя одного или нескольких индексов для чтения и записи.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.index-template",
+      "canonical": "Elasticsearch index template",
+      "aliases": [
+        "эластик индекс темплейт",
+        "эластиксёрч индекс шаблон",
+        "шаблон индекса"
+      ],
+      "description": "Шаблон настроек, mappings и aliases для создаваемых индексов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.data-stream",
+      "canonical": "Elasticsearch data stream",
+      "aliases": [
+        "эластик дейта стрим",
+        "эластиксёрч дата стрим",
+        "поток данных эластика"
+      ],
+      "description": "Логический поток временных данных поверх автоматически управляемых backing-индексов.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.ilm",
+      "canonical": "ILM",
+      "aliases": [
+        "ай эл эм",
+        "и эл эм",
+        "управление жизненным циклом индекса"
+      ],
+      "description": "Управление жизненным циклом индекса через политики фаз и действий.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.search-after",
+      "canonical": "search_after",
+      "aliases": [
+        "сёрч афтер",
+        "серч афтер",
+        "пагинация по значениям сортировки"
+      ],
+      "description": "Параметр получения следующей страницы по значениям сортировки последнего результата.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "elastic.point-in-time",
+      "canonical": "Elasticsearch point in time",
+      "aliases": [
+        "эластик пойнт ин тайм",
+        "эластиксёрч пит",
+        "снимок индекса на момент времени"
+      ],
+      "description": "Снимок состояния поиска для согласованной пагинации в течение заданного времени.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "elastic.routing",
+      "canonical": "Elasticsearch routing",
+      "aliases": [
+        "эластик роутинг",
+        "эластиксёрч раутинг",
+        "маршрутизация документов",
+        "роутинг в эластике"
+      ],
+      "description": "Выбор шарда по ключу маршрутизации при записи и ограничении поиска.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "elastic.analyze-api",
+      "canonical": "_analyze",
+      "aliases": [
+        "андерскор аналайз",
+        "андерскор энайлайз",
+        "анализ текста в эластике"
+      ],
+      "description": "API проверки анализа текста с возвратом полученных токенов.",
+      "enabled": true,
+      "priority": 85
+    }
+  ],
+  "projectId": null
+}

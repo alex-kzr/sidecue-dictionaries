@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": "1",
+  "reviewedDate": "2026-10-12",
+  "policy": "Новые русские описания сформулированы самостоятельно по официальным первичным источникам; дословные выдержки и примеры кода не копировались. Ранее включённые термины повторно использованы без изменения объекта. Приоритет отражает практическую частоту и специфичность. Алиасы служат подсказками и не изменяют транскрипт.",
+  "dictionaries": [
+    {
+      "dictionaryId": "common.lang-rust",
+      "revision": 1,
+      "terms": 50,
+      "primarySources": [
+        "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+        "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+        "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+        "https://doc.rust-lang.org/book/ch10-02-traits.html",
+        "https://doc.rust-lang.org/book/ch18-02-trait-objects.html",
+        "https://doc.rust-lang.org/book/ch10-01-syntax.html",
+        "https://doc.rust-lang.org/std/index.html",
+        "https://doc.rust-lang.org/std/option/enum.Option.html",
+        "https://doc.rust-lang.org/std/result/enum.Result.html",
+        "https://doc.rust-lang.org/std/boxed/struct.Box.html",
+        "https://doc.rust-lang.org/std/rc/struct.Rc.html",
+        "https://doc.rust-lang.org/std/sync/struct.Arc.html",
+        "https://doc.rust-lang.org/std/cell/struct.Cell.html",
+        "https://doc.rust-lang.org/std/cell/struct.RefCell.html",
+        "https://doc.rust-lang.org/std/sync/struct.Mutex.html",
+        "https://doc.rust-lang.org/std/sync/struct.RwLock.html",
+        "https://doc.rust-lang.org/std/marker/trait.Send.html",
+        "https://doc.rust-lang.org/std/marker/trait.Sync.html",
+        "https://doc.rust-lang.org/std/pin/index.html",
+        "https://doc.rust-lang.org/std/marker/trait.Unpin.html",
+        "https://doc.rust-lang.org/std/future/trait.Future.html",
+        "https://doc.rust-lang.org/reference/expressions/await-expr.html",
+        "https://doc.rust-lang.org/book/ch13-01-closures.html",
+        "https://doc.rust-lang.org/book/ch13-02-iterators.html",
+        "https://doc.rust-lang.org/cargo/guide/index.html",
+        "https://doc.rust-lang.org/cargo/reference/manifest.html",
+        "https://doc.rust-lang.org/cargo/guide/cargo-toml-vs-cargo-lock.html",
+        "https://doc.rust-lang.org/rustc/what-is-rustc.html",
+        "https://doc.rust-lang.org/clippy/usage.html",
+        "https://rust-lang.github.io/rustfmt/",
+        "https://doc.rust-lang.org/rustdoc/what-is-rustdoc.html",
+        "https://doc.rust-lang.org/book/ch20-05-macros.html",
+        "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html",
+        "https://doc.rust-lang.org/book/ch19-00-patterns.html"
+      ],
+      "origins": [
+        {
+          "sourceIndex": 0,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.rust",
+            "rust.ownership",
+            "rust.move-semantics",
+            "rust.copy",
+            "rust.clone",
+            "rust.drop"
+          ]
+        },
+        {
+          "sourceIndex": 1,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.borrowing",
+            "rust.mutable-borrow"
+          ]
+        },
+        {
+          "sourceIndex": 2,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch10-03-lifetime-syntax.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.borrow-checker",
+            "rust.lifetime"
+          ]
+        },
+        {
+          "sourceIndex": 3,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch10-02-traits.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.trait",
+            "rust.trait-bound",
+            "rust.impl-trait"
+          ]
+        },
+        {
+          "sourceIndex": 4,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch18-02-trait-objects.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.trait-object"
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch10-01-syntax.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.monomorphization"
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "sourceUrl": "https://doc.rust-lang.org/std/index.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.panic",
+            "rust.vec",
+            "rust.string",
+            "rust.str",
+            "rust.slice"
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "sourceUrl": "https://doc.rust-lang.org/std/option/enum.Option.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.option",
+            "rust.unwrap"
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "sourceUrl": "https://doc.rust-lang.org/std/result/enum.Result.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.result"
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "sourceUrl": "https://doc.rust-lang.org/std/boxed/struct.Box.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.box"
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "sourceUrl": "https://doc.rust-lang.org/std/rc/struct.Rc.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.rc"
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "sourceUrl": "https://doc.rust-lang.org/std/sync/struct.Arc.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.arc"
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "sourceUrl": "https://doc.rust-lang.org/std/cell/struct.Cell.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.cell"
+          ]
+        },
+        {
+          "sourceIndex": 13,
+          "sourceUrl": "https://doc.rust-lang.org/std/cell/struct.RefCell.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.ref-cell"
+          ]
+        },
+        {
+          "sourceIndex": 14,
+          "sourceUrl": "https://doc.rust-lang.org/std/sync/struct.Mutex.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.mutex"
+          ]
+        },
+        {
+          "sourceIndex": 15,
+          "sourceUrl": "https://doc.rust-lang.org/std/sync/struct.RwLock.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.rw-lock"
+          ]
+        },
+        {
+          "sourceIndex": 16,
+          "sourceUrl": "https://doc.rust-lang.org/std/marker/trait.Send.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.send"
+          ]
+        },
+        {
+          "sourceIndex": 17,
+          "sourceUrl": "https://doc.rust-lang.org/std/marker/trait.Sync.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.sync"
+          ]
+        },
+        {
+          "sourceIndex": 18,
+          "sourceUrl": "https://doc.rust-lang.org/std/pin/index.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.pin"
+          ]
+        },
+        {
+          "sourceIndex": 19,
+          "sourceUrl": "https://doc.rust-lang.org/std/marker/trait.Unpin.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.unpin"
+          ]
+        },
+        {
+          "sourceIndex": 20,
+          "sourceUrl": "https://doc.rust-lang.org/std/future/trait.Future.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.future"
+          ]
+        },
+        {
+          "sourceIndex": 21,
+          "sourceUrl": "https://doc.rust-lang.org/reference/expressions/await-expr.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.async-await"
+          ]
+        },
+        {
+          "sourceIndex": 22,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch13-01-closures.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.closure"
+          ]
+        },
+        {
+          "sourceIndex": 23,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch13-02-iterators.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.iterator"
+          ]
+        },
+        {
+          "sourceIndex": 24,
+          "sourceUrl": "https://doc.rust-lang.org/cargo/guide/index.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.cargo",
+            "rust.crate"
+          ]
+        },
+        {
+          "sourceIndex": 25,
+          "sourceUrl": "https://doc.rust-lang.org/cargo/reference/manifest.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.cargo-toml"
+          ]
+        },
+        {
+          "sourceIndex": 26,
+          "sourceUrl": "https://doc.rust-lang.org/cargo/guide/cargo-toml-vs-cargo-lock.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.cargo-lock"
+          ]
+        },
+        {
+          "sourceIndex": 27,
+          "sourceUrl": "https://doc.rust-lang.org/rustc/what-is-rustc.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.rustc"
+          ]
+        },
+        {
+          "sourceIndex": 28,
+          "sourceUrl": "https://doc.rust-lang.org/clippy/usage.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.clippy"
+          ]
+        },
+        {
+          "sourceIndex": 29,
+          "sourceUrl": "https://rust-lang.github.io/rustfmt/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.rustfmt"
+          ]
+        },
+        {
+          "sourceIndex": 30,
+          "sourceUrl": "https://doc.rust-lang.org/rustdoc/what-is-rustdoc.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.rustdoc"
+          ]
+        },
+        {
+          "sourceIndex": 31,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch20-05-macros.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.derive",
+            "rust.macro-rules"
+          ]
+        },
+        {
+          "sourceIndex": 32,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.unsafe"
+          ]
+        },
+        {
+          "sourceIndex": 33,
+          "sourceUrl": "https://doc.rust-lang.org/book/ch19-00-patterns.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "rust.pattern-matching"
+          ]
+        }
+      ],
+      "reusedTermIds": [
+        "tech.rust"
+      ]
+    },
+    {
+      "dictionaryId": "common.lang-python",
+      "revision": 1,
+      "terms": 45,
+      "primarySources": [
+        "https://docs.python.org/3/glossary.html",
+        "https://docs.python.org/3/library/asyncio.html",
+        "https://docs.python.org/3/library/asyncio-task.html",
+        "https://docs.python.org/3/reference/compound_stmts.html",
+        "https://docs.python.org/3/library/venv.html",
+        "https://pip.pypa.io/en/stable/",
+        "https://packaging.python.org/en/latest/specifications/pyproject-toml/",
+        "https://packaging.python.org/en/latest/specifications/binary-distribution-format/",
+        "https://docs.python.org/3/tutorial/classes.html",
+        "https://docs.python.org/3/reference/datamodel.html",
+        "https://docs.python.org/3/library/contextlib.html",
+        "https://docs.python.org/3/library/dataclasses.html",
+        "https://docs.python.org/3/library/typing.html",
+        "https://docs.python.org/3/tutorial/datastructures.html",
+        "https://docs.python.org/3/reference/lexical_analysis.html",
+        "https://docs.python.org/3/tutorial/controlflow.html",
+        "https://docs.python.org/3/library/functools.html",
+        "https://docs.python.org/3/reference/expressions.html",
+        "https://docs.python.org/3/builtins/functions.html"
+      ],
+      "origins": [
+        {
+          "sourceIndex": 0,
+          "sourceUrl": "https://docs.python.org/3/glossary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.python",
+            "python.cpython",
+            "python.decorator",
+            "python.gil"
+          ]
+        },
+        {
+          "sourceIndex": 1,
+          "sourceUrl": "https://docs.python.org/3/library/asyncio.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.asyncio"
+          ]
+        },
+        {
+          "sourceIndex": 2,
+          "sourceUrl": "https://docs.python.org/3/library/asyncio-task.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.asyncio-run",
+            "python.create-task",
+            "python.task",
+            "python.task-group",
+            "python.gather",
+            "python.cancelled-error",
+            "python.future"
+          ]
+        },
+        {
+          "sourceIndex": 3,
+          "sourceUrl": "https://docs.python.org/3/reference/compound_stmts.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.async-def",
+            "python.await",
+            "python.context-manager"
+          ]
+        },
+        {
+          "sourceIndex": 4,
+          "sourceUrl": "https://docs.python.org/3/library/venv.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.venv"
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "sourceUrl": "https://pip.pypa.io/en/stable/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.pip"
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "sourceUrl": "https://packaging.python.org/en/latest/specifications/pyproject-toml/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.pyproject-toml"
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "sourceUrl": "https://packaging.python.org/en/latest/specifications/binary-distribution-format/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.wheel"
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "sourceUrl": "https://docs.python.org/3/tutorial/classes.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.generator",
+            "python.yield",
+            "python.iterator"
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "sourceUrl": "https://docs.python.org/3/reference/datamodel.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.slots",
+            "python.descriptor"
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "sourceUrl": "https://docs.python.org/3/library/contextlib.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.contextmanager"
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "sourceUrl": "https://docs.python.org/3/library/dataclasses.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.dataclass",
+            "python.dataclasses-field"
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "sourceUrl": "https://docs.python.org/3/library/typing.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.typing",
+            "python.type-hints",
+            "python.protocol",
+            "python.typed-dict",
+            "python.type-var",
+            "python.generic",
+            "python.annotated"
+          ]
+        },
+        {
+          "sourceIndex": 13,
+          "sourceUrl": "https://docs.python.org/3/tutorial/datastructures.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.list-comprehension",
+            "python.dict-comprehension",
+            "python.unpacking"
+          ]
+        },
+        {
+          "sourceIndex": 14,
+          "sourceUrl": "https://docs.python.org/3/reference/lexical_analysis.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.f-string"
+          ]
+        },
+        {
+          "sourceIndex": 15,
+          "sourceUrl": "https://docs.python.org/3/tutorial/controlflow.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.positional-only",
+            "python.keyword-only"
+          ]
+        },
+        {
+          "sourceIndex": 16,
+          "sourceUrl": "https://docs.python.org/3/library/functools.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.lru-cache"
+          ]
+        },
+        {
+          "sourceIndex": 17,
+          "sourceUrl": "https://docs.python.org/3/reference/expressions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.yield-from"
+          ]
+        },
+        {
+          "sourceIndex": 18,
+          "sourceUrl": "https://docs.python.org/3/builtins/functions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "python.property",
+            "python.classmethod",
+            "python.staticmethod"
+          ]
+        }
+      ],
+      "reusedTermIds": [
+        "tech.python"
+      ]
+    },
+    {
+      "dictionaryId": "common.lang-javascript",
+      "revision": 1,
+      "terms": 45,
+      "primarySources": [
+        "https://tc39.es/ecma262/multipage/ecmascript-data-types-and-values.html",
+        "https://tc39.es/ecma262/multipage/control-abstraction-objects.html",
+        "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html",
+        "https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick",
+        "https://nodejs.org/api/modules.html",
+        "https://nodejs.org/api/esm.html",
+        "https://tc39.es/ecma262/multipage/ecmascript-language-scripts-and-modules.html",
+        "https://tc39.es/ecma262/multipage/ordinary-and-exotic-objects-behaviours.html",
+        "https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html",
+        "https://tc39.es/ecma262/multipage/ecmascript-language-expressions.html",
+        "https://tc39.es/ecma262/multipage/keyed-collections.html",
+        "https://tc39.es/ecma262/multipage/reflection.html",
+        "https://tc39.es/ecma262/multipage/fundamental-objects.html",
+        "https://tc39.es/ecma262/multipage/indexed-collections.html",
+        "https://tc39.es/ecma262/multipage/structured-data.html"
+      ],
+      "origins": [
+        {
+          "sourceIndex": 0,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ecmascript-data-types-and-values.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.javascript",
+            "javascript.symbol",
+            "javascript.bigint",
+            "javascript.property-descriptor"
+          ]
+        },
+        {
+          "sourceIndex": 1,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/control-abstraction-objects.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.promise",
+            "javascript.promise-all",
+            "javascript.promise-all-settled",
+            "javascript.promise-race",
+            "javascript.thenable"
+          ]
+        },
+        {
+          "sourceIndex": 2,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ecmascript-language-functions-and-classes.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.async-await",
+            "rust.closure",
+            "javascript.this",
+            "javascript.arrow-function",
+            "javascript.lexical-scope",
+            "javascript.rest-parameter",
+            "javascript.generator-function"
+          ]
+        },
+        {
+          "sourceIndex": 3,
+          "sourceUrl": "https://nodejs.org/learn/asynchronous-work/event-loop-timers-and-nexttick",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.event-loop",
+            "javascript.microtask"
+          ]
+        },
+        {
+          "sourceIndex": 4,
+          "sourceUrl": "https://nodejs.org/api/modules.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.nodejs",
+            "javascript.commonjs"
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "sourceUrl": "https://nodejs.org/api/esm.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.es-modules"
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ecmascript-language-scripts-and-modules.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.dynamic-import"
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ordinary-and-exotic-objects-behaviours.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.prototype"
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ecmascript-language-statements-and-declarations.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.temporal-dead-zone",
+            "javascript.hoisting",
+            "javascript.let",
+            "javascript.const"
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/ecmascript-language-expressions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.destructuring",
+            "javascript.spread-syntax",
+            "javascript.template-literal",
+            "javascript.tagged-template",
+            "javascript.optional-chaining",
+            "javascript.nullish-coalescing",
+            "javascript.strict-equality"
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/keyed-collections.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.map",
+            "javascript.set",
+            "javascript.weak-map",
+            "javascript.weak-set"
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/reflection.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.proxy",
+            "javascript.reflect"
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/fundamental-objects.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.define-property",
+            "javascript.object-freeze"
+          ]
+        },
+        {
+          "sourceIndex": 13,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/indexed-collections.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.array-map",
+            "javascript.array-reduce"
+          ]
+        },
+        {
+          "sourceIndex": 14,
+          "sourceUrl": "https://tc39.es/ecma262/multipage/structured-data.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "javascript.json-parse"
+          ]
+        }
+      ],
+      "reusedTermIds": [
+        "tech.javascript",
+        "tech.nodejs",
+        "tech.event-loop",
+        "rust.closure"
+      ]
+    },
+    {
+      "dictionaryId": "common.lang-java",
+      "revision": 1,
+      "terms": 45,
+      "primarySources": [
+        "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/specs/man/javac.html",
+        "https://docs.oracle.com/en/java/javase/25/vm/java-hotspot-virtual-machine-performance-enhancements.html",
+        "https://docs.oracle.com/en/java/javase/25/gctuning/introduction-garbage-collection-tuning.html",
+        "https://docs.oracle.com/javase/tutorial/java/generics/index.html",
+        "https://docs.oracle.com/javase/tutorial/java/generics/erasure.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-5.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/reflect/package-summary.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-9.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html",
+        "https://docs.oracle.com/en/java/javase/25/language/records.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-11.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/package-summary.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/stream/package-summary.html",
+        "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/CompletableFuture.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/package-summary.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ThreadLocal.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html",
+        "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/package-summary.html",
+        "https://maven.apache.org/what-is-maven.html",
+        "https://docs.gradle.org/current/userguide/userguide.html",
+        "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-5.html",
+        "https://docs.oracle.com/javase/tutorial/java/generics/wildcards.html",
+        "https://docs.oracle.com/javase/8/docs/technotes/guides/index.html"
+      ],
+      "origins": [
+        {
+          "sourceIndex": 0,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-2.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.java",
+            "tech.jvm",
+            "java.bytecode"
+          ]
+        },
+        {
+          "sourceIndex": 1,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/specs/man/javac.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.jdk",
+            "java.classpath",
+            "java.module-path",
+            "java.javac"
+          ]
+        },
+        {
+          "sourceIndex": 2,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/vm/java-hotspot-virtual-machine-performance-enhancements.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.hotspot",
+            "java.jit"
+          ]
+        },
+        {
+          "sourceIndex": 3,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/gctuning/introduction-garbage-collection-tuning.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.garbage-collection"
+          ]
+        },
+        {
+          "sourceIndex": 4,
+          "sourceUrl": "https://docs.oracle.com/javase/tutorial/java/generics/index.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.generics"
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "sourceUrl": "https://docs.oracle.com/javase/tutorial/java/generics/erasure.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.type-erasure"
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-5.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.autoboxing",
+            "java.unboxing"
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/reflect/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.reflection"
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-9.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.annotation",
+            "java.functional-interface"
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.enum",
+            "java.sealed-class",
+            "java.volatile"
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/language/records.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.record"
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-11.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.checked-exception",
+            "java.unchecked-exception"
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.try-with-resources",
+            "java.synchronized"
+          ]
+        },
+        {
+          "sourceIndex": 13,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.optional",
+            "java.hash-map",
+            "java.array-list"
+          ]
+        },
+        {
+          "sourceIndex": 14,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/stream/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.stream",
+            "java.collectors"
+          ]
+        },
+        {
+          "sourceIndex": 15,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.lambda"
+          ]
+        },
+        {
+          "sourceIndex": 16,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/CompletableFuture.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.completable-future"
+          ]
+        },
+        {
+          "sourceIndex": 17,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.executor-service",
+            "java.fork-join-pool",
+            "java.concurrent-hash-map"
+          ]
+        },
+        {
+          "sourceIndex": 18,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.virtual-thread"
+          ]
+        },
+        {
+          "sourceIndex": 19,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/atomic/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.atomic-integer"
+          ]
+        },
+        {
+          "sourceIndex": 20,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ThreadLocal.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.thread-local"
+          ]
+        },
+        {
+          "sourceIndex": 21,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/math/BigDecimal.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.big-decimal"
+          ]
+        },
+        {
+          "sourceIndex": 22,
+          "sourceUrl": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/package-summary.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.nio"
+          ]
+        },
+        {
+          "sourceIndex": 23,
+          "sourceUrl": "https://maven.apache.org/what-is-maven.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.maven"
+          ]
+        },
+        {
+          "sourceIndex": 24,
+          "sourceUrl": "https://docs.gradle.org/current/userguide/userguide.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.gradle"
+          ]
+        },
+        {
+          "sourceIndex": 25,
+          "sourceUrl": "https://docs.oracle.com/javase/specs/jvms/se25/html/jvms-5.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.class-loader"
+          ]
+        },
+        {
+          "sourceIndex": 26,
+          "sourceUrl": "https://docs.oracle.com/javase/tutorial/java/generics/wildcards.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.wildcard"
+          ]
+        },
+        {
+          "sourceIndex": 27,
+          "sourceUrl": "https://docs.oracle.com/javase/8/docs/technotes/guides/index.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "java.jre"
+          ]
+        }
+      ],
+      "reusedTermIds": [
+        "tech.java",
+        "tech.jvm"
+      ]
+    },
+    {
+      "dictionaryId": "common.lang-kotlin",
+      "revision": 1,
+      "terms": 46,
+      "primarySources": [
+        "https://kotlinlang.org/docs/classes.html",
+        "https://kotlinlang.org/docs/null-safety.html",
+        "https://kotlinlang.org/docs/typecasts.html",
+        "https://kotlinlang.org/docs/properties.html",
+        "https://kotlinlang.org/docs/delegated-properties.html",
+        "https://kotlinlang.org/docs/data-classes.html",
+        "https://kotlinlang.org/docs/sealed-classes.html",
+        "https://kotlinlang.org/docs/object-declarations.html",
+        "https://kotlinlang.org/docs/extensions.html",
+        "https://kotlinlang.org/docs/inline-functions.html",
+        "https://kotlinlang.org/docs/generics.html",
+        "https://kotlinlang.org/docs/coroutines-basics.html",
+        "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/",
+        "https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html",
+        "https://kotlinlang.org/docs/coroutines-flow.html",
+        "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/",
+        "https://kotlinlang.org/docs/coroutines-and-channels.html",
+        "https://kotlinlang.org/docs/sequences.html",
+        "https://kotlinlang.org/docs/scope-functions.html",
+        "https://kotlinlang.org/docs/type-aliases.html"
+      ],
+      "origins": [
+        {
+          "sourceIndex": 0,
+          "sourceUrl": "https://kotlinlang.org/docs/classes.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "tech.kotlin"
+          ]
+        },
+        {
+          "sourceIndex": 1,
+          "sourceUrl": "https://kotlinlang.org/docs/null-safety.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.null-safety",
+            "kotlin.nullable-type",
+            "kotlin.safe-call",
+            "kotlin.elvis-operator",
+            "kotlin.not-null-assertion"
+          ]
+        },
+        {
+          "sourceIndex": 2,
+          "sourceUrl": "https://kotlinlang.org/docs/typecasts.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.smart-cast"
+          ]
+        },
+        {
+          "sourceIndex": 3,
+          "sourceUrl": "https://kotlinlang.org/docs/properties.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.lateinit"
+          ]
+        },
+        {
+          "sourceIndex": 4,
+          "sourceUrl": "https://kotlinlang.org/docs/delegated-properties.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.lazy",
+            "kotlin.delegated-property"
+          ]
+        },
+        {
+          "sourceIndex": 5,
+          "sourceUrl": "https://kotlinlang.org/docs/data-classes.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.data-class"
+          ]
+        },
+        {
+          "sourceIndex": 6,
+          "sourceUrl": "https://kotlinlang.org/docs/sealed-classes.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.sealed-class"
+          ]
+        },
+        {
+          "sourceIndex": 7,
+          "sourceUrl": "https://kotlinlang.org/docs/object-declarations.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.object-declaration",
+            "kotlin.companion-object"
+          ]
+        },
+        {
+          "sourceIndex": 8,
+          "sourceUrl": "https://kotlinlang.org/docs/extensions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.extension-function"
+          ]
+        },
+        {
+          "sourceIndex": 9,
+          "sourceUrl": "https://kotlinlang.org/docs/inline-functions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.inline-function",
+            "kotlin.reified-type"
+          ]
+        },
+        {
+          "sourceIndex": 10,
+          "sourceUrl": "https://kotlinlang.org/docs/generics.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.declaration-variance",
+            "kotlin.star-projection"
+          ]
+        },
+        {
+          "sourceIndex": 11,
+          "sourceUrl": "https://kotlinlang.org/docs/coroutines-basics.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.suspend",
+            "tech.coroutine",
+            "kotlin.structured-concurrency"
+          ]
+        },
+        {
+          "sourceIndex": 12,
+          "sourceUrl": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.kotlinx-coroutines",
+            "kotlin.coroutine-scope",
+            "kotlin.job",
+            "kotlin.supervisor-job",
+            "kotlin.deferred",
+            "kotlin.launch",
+            "kotlin.async",
+            "kotlin.with-context",
+            "kotlin.coroutine-scope-builder",
+            "kotlin.supervisor-scope",
+            "kotlin.cancellation"
+          ]
+        },
+        {
+          "sourceIndex": 13,
+          "sourceUrl": "https://kotlinlang.org/docs/coroutine-context-and-dispatchers.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.coroutine-context",
+            "kotlin.dispatchers-io",
+            "kotlin.dispatchers-default"
+          ]
+        },
+        {
+          "sourceIndex": 14,
+          "sourceUrl": "https://kotlinlang.org/docs/coroutines-flow.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.flow"
+          ]
+        },
+        {
+          "sourceIndex": 15,
+          "sourceUrl": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.flow-of",
+            "kotlin.flow-builder",
+            "kotlin.state-flow",
+            "kotlin.shared-flow",
+            "kotlin.mutable-state-flow"
+          ]
+        },
+        {
+          "sourceIndex": 16,
+          "sourceUrl": "https://kotlinlang.org/docs/coroutines-and-channels.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.channel"
+          ]
+        },
+        {
+          "sourceIndex": 17,
+          "sourceUrl": "https://kotlinlang.org/docs/sequences.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.sequence"
+          ]
+        },
+        {
+          "sourceIndex": 18,
+          "sourceUrl": "https://kotlinlang.org/docs/scope-functions.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.scope-functions"
+          ]
+        },
+        {
+          "sourceIndex": 19,
+          "sourceUrl": "https://kotlinlang.org/docs/type-aliases.html",
+          "reviewedDate": "2026-10-12",
+          "termIds": [
+            "kotlin.type-alias"
+          ]
+        }
+      ],
+      "reusedTermIds": [
+        "tech.kotlin",
+        "tech.coroutine"
+      ]
+    }
+  ]
+}

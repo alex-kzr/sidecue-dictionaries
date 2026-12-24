@@ -1,0 +1,419 @@
+{
+  "schemaVersion": "1",
+  "id": "common.ai-general",
+  "name": "AI: общая терминология",
+  "description": "Модели, обучение, inference и поиск с дополненной генерацией. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 1,
+  "terms": [
+    {
+      "id": "ml.artificial-intelligence",
+      "canonical": "AI",
+      "aliases": [
+        "эй ай",
+        "искусственный интеллект"
+      ],
+      "description": "Artificial Intelligence: методы и системы решения задач, связанных с интеллектом.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "ml.abbreviation",
+      "canonical": "ML",
+      "aliases": [
+        "эм эл"
+      ],
+      "description": "Machine Learning: принятое сокращение термина машинное обучение.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.large-language-model",
+      "canonical": "LLM",
+      "aliases": [
+        "эл эл эм",
+        "большая языковая модель"
+      ],
+      "description": "Large Language Model: большая языковая модель.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.slm",
+      "canonical": "SLM",
+      "aliases": [
+        "эс эл эм"
+      ],
+      "description": "Малая языковая модель",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.transformer",
+      "canonical": "Transformer",
+      "aliases": [
+        "трансформер"
+      ],
+      "description": "Архитектура нейронной сети на основе механизмов attention.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.token",
+      "canonical": "token",
+      "aliases": [
+        "токен"
+      ],
+      "description": "Единица последовательности, обрабатываемая моделью.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.tokenizer",
+      "canonical": "Tokenizer",
+      "aliases": [
+        "токенайзер"
+      ],
+      "description": "Разделение текста на токены",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.prompt",
+      "canonical": "prompt",
+      "aliases": [
+        "промпт"
+      ],
+      "description": "Входная инструкция или текст для модели.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.system-prompt",
+      "canonical": "system prompt",
+      "aliases": [
+        "системный промпт"
+      ],
+      "description": "Инструкция, задающая общие правила ответа модели.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.context-window",
+      "canonical": "context window",
+      "aliases": [
+        "контекстное окно"
+      ],
+      "description": "Предел контекста, обрабатываемого моделью за один вызов.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "llm.embedding",
+      "canonical": "embedding",
+      "aliases": [
+        "эмбеддинг",
+        "векторное представление"
+      ],
+      "description": "Числовое представление текста или другого объекта.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.rag",
+      "canonical": "RAG",
+      "aliases": [
+        "раг",
+        "рэг",
+        "ар эй джи"
+      ],
+      "description": "Retrieval-Augmented Generation: генерация с найденным внешним контекстом.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.retrieval",
+      "canonical": "Retrieval",
+      "aliases": [
+        "ретривал",
+        "ретривер"
+      ],
+      "description": "Поиск релевантных данных",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.chunking",
+      "canonical": "Chunking",
+      "aliases": [
+        "чанкинг"
+      ],
+      "description": "Разбиение данных на фрагменты",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.vector-search",
+      "canonical": "Vector Search",
+      "aliases": [
+        "векторный поиск"
+      ],
+      "description": "Поиск по векторам",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.semantic-search",
+      "canonical": "Semantic Search",
+      "aliases": [
+        "семантический поиск"
+      ],
+      "description": "Поиск по смысловому сходству",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.reranking",
+      "canonical": "Reranking",
+      "aliases": [
+        "реранкинг"
+      ],
+      "description": "Повторное ранжирование результатов",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.inference",
+      "canonical": "inference",
+      "aliases": [
+        "инференс",
+        "вывод модели"
+      ],
+      "description": "Получение предсказания или ответа обученной модели.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "llm.fine-tuning",
+      "canonical": "fine-tuning",
+      "aliases": [
+        "файнтюнинг",
+        "дообучение",
+        "файн тюнинг"
+      ],
+      "description": "Дополнительное обучение готовой модели на выбранных данных.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.lora",
+      "canonical": "LoRA",
+      "aliases": [
+        "лора",
+        "лоу ра"
+      ],
+      "description": "Low-Rank Adaptation: метод адаптации модели с низкоранговыми матрицами.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.quantization",
+      "canonical": "quantization",
+      "aliases": [
+        "квантизация"
+      ],
+      "description": "Представление значений модели с уменьшенной числовой точностью.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "aie.distillation",
+      "canonical": "distillation",
+      "aliases": [
+        "дистилляция"
+      ],
+      "description": "Передача поведения одной модели другой через обучающие сигналы.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "llm.hallucination",
+      "canonical": "hallucination",
+      "aliases": [
+        "галлюцинация модели",
+        "халлюцинация"
+      ],
+      "description": "Правдоподобный, но не подтверждённый ответ модели.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.temperature",
+      "canonical": "temperature",
+      "aliases": [
+        "температура генерации",
+        "температура"
+      ],
+      "description": "Параметр распределения вероятностей при выборе токенов.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "llm.top-p",
+      "canonical": "top-p",
+      "aliases": [
+        "топ пи"
+      ],
+      "description": "Выбор из набора токенов с заданной суммарной вероятностью.",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "aie.structured-output",
+      "canonical": "structured output",
+      "aliases": [
+        "структурированный ответ",
+        "структурированный вывод"
+      ],
+      "description": "Ответ модели в заданной машинно-проверяемой структуре.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.function-calling",
+      "canonical": "function calling",
+      "aliases": [
+        "фанкшн коллинг",
+        "вызов функций"
+      ],
+      "description": "Структурированное обращение модели к объявленной функции.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "aie.tool-calling",
+      "canonical": "tool calling",
+      "aliases": [
+        "тул коллинг",
+        "вызов инструментов"
+      ],
+      "description": "Запрос моделью выполнения доступного инструмента.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "aie.benchmark",
+      "canonical": "benchmark",
+      "aliases": [
+        "бенчмарк"
+      ],
+      "description": "Набор задач и методика сравнительной проверки.",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.evals",
+      "canonical": "Evals",
+      "aliases": [
+        "эвалс",
+        "ивэлс"
+      ],
+      "description": "Оценочные тесты модели",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.llm-as-judge",
+      "canonical": "LLM-as-a-Judge",
+      "aliases": [
+        "эл эл эм эз э джадж"
+      ],
+      "description": "Оценка результата другой моделью",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.human-eval",
+      "canonical": "Human Eval",
+      "aliases": [
+        "хьюман эвал"
+      ],
+      "description": "Оценка человеком",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.multimodal",
+      "canonical": "Multimodal",
+      "aliases": [
+        "мультимодальный"
+      ],
+      "description": "Работа с несколькими типами данных",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.asr",
+      "canonical": "ASR",
+      "aliases": [
+        "эй эс ар"
+      ],
+      "description": "Автоматическое распознавание речи",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.stt",
+      "canonical": "STT",
+      "aliases": [
+        "эс ти ти",
+        "спич ту текст"
+      ],
+      "description": "Преобразование речи в текст",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.tts",
+      "canonical": "TTS",
+      "aliases": [
+        "ти ти эс",
+        "текст ту спич"
+      ],
+      "description": "Преобразование текста в речь",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.deepgram",
+      "canonical": "Deepgram",
+      "aliases": [
+        "дипграм"
+      ],
+      "description": "Платформа обработки речи",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.whisper",
+      "canonical": "Whisper",
+      "aliases": [
+        "виспер"
+      ],
+      "description": "Модель распознавания речи",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.bert",
+      "canonical": "BERT",
+      "aliases": [
+        "берт"
+      ],
+      "description": "Семейство языковых моделей",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}

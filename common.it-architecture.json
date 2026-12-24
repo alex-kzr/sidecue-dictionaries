@@ -1,0 +1,559 @@
+{
+  "schemaVersion": "1",
+  "id": "common.it-architecture",
+  "name": "IT: архитектура и проектирование",
+  "description": "Архитектурные стили, шаблоны, диаграммы и абстракции. Канонические термины — подсказки; алиасы не выполняют автоматическую замену текста.",
+  "scope": "common",
+  "revision": 3,
+  "terms": [
+    {
+      "id": "tech.backend",
+      "canonical": "Backend",
+      "aliases": [
+        "бэкенд",
+        "бекенд",
+        "бэк",
+        "бек",
+        "бэкэнд",
+        "серверная часть"
+      ],
+      "description": "Серверная часть приложения",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.frontend",
+      "canonical": "Frontend",
+      "aliases": [
+        "фронтенд",
+        "фронтэнд",
+        "фронт",
+        "клиентская часть",
+        "фронт энд"
+      ],
+      "description": "Клиентская часть приложения",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.fullstack",
+      "canonical": "Fullstack",
+      "aliases": [
+        "фулстек",
+        "фуллстек",
+        "фулстэк",
+        "фуллстэк"
+      ],
+      "description": "Разработка клиентской и серверной частей",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.microservices",
+      "canonical": "Microservices",
+      "aliases": [
+        "микросервисы",
+        "микросервис",
+        "микросервисная архитектура"
+      ],
+      "description": "Микросервисная архитектура",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.monolith",
+      "canonical": "Monolith",
+      "aliases": [
+        "монолит",
+        "монолитная архитектура"
+      ],
+      "description": "Монолитное приложение",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.framework",
+      "canonical": "Framework",
+      "aliases": [
+        "фреймворк",
+        "фреймворки"
+      ],
+      "description": "Каркас для разработки",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.middleware",
+      "canonical": "Middleware",
+      "aliases": [
+        "мидлвар",
+        "мидлвейр",
+        "мидлвара",
+        "мидлварь",
+        "промежуточное по"
+      ],
+      "description": "Промежуточный обработчик запросов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.endpoint",
+      "canonical": "Endpoint",
+      "aliases": [
+        "эндпоинт",
+        "конечная точка",
+        "эндпойнт",
+        "ручка",
+        "ручки"
+      ],
+      "description": "Конечная точка API",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.dependency-injection",
+      "canonical": "Dependency Injection",
+      "aliases": [
+        "депенденси инжекшн",
+        "внедрение зависимостей",
+        "инъекция зависимостей",
+        "ди ай"
+      ],
+      "description": "Внедрение зависимостей",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.dto",
+      "canonical": "DTO",
+      "aliases": [
+        "ди ти о",
+        "объект передачи данных",
+        "дто"
+      ],
+      "description": "Объект передачи данных",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.orm",
+      "canonical": "ORM",
+      "aliases": [
+        "о эр эм",
+        "объектно-реляционное отображение",
+        "орм"
+      ],
+      "description": "Объектно-реляционное отображение",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.crud",
+      "canonical": "CRUD",
+      "aliases": [
+        "круд",
+        "си ар ю ди",
+        "круд операции"
+      ],
+      "description": "Операции создания чтения обновления удаления",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.webhook",
+      "canonical": "Webhook",
+      "aliases": [
+        "вебхук",
+        "веб-хук",
+        "веб хуки"
+      ],
+      "description": "HTTP-уведомление о событии",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.callback",
+      "canonical": "Callback",
+      "aliases": [
+        "колбэк",
+        "колбек",
+        "обратный вызов",
+        "функция обратного вызова"
+      ],
+      "description": "Обратный вызов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.async",
+      "canonical": "Async",
+      "aliases": [
+        "асинк",
+        "асинхронный",
+        "асинхронность",
+        "асинхронщина"
+      ],
+      "description": "Асинхронное исполнение",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.coroutine",
+      "canonical": "Coroutine",
+      "aliases": [
+        "корутина",
+        "сопрограмма",
+        "корутины"
+      ],
+      "description": "Лёгкая приостанавливаемая задача",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.thread",
+      "canonical": "Thread",
+      "aliases": [
+        "тред",
+        "поток",
+        "поток выполнения",
+        "треды"
+      ],
+      "description": "Поток исполнения",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.event-loop",
+      "canonical": "Event Loop",
+      "aliases": [
+        "ивент луп",
+        "цикл событий",
+        "событийный цикл",
+        "ивентлуп"
+      ],
+      "description": "Цикл событий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.c4-model",
+      "canonical": "C4 Model",
+      "aliases": [
+        "си фор",
+        "си четыре",
+        "модель си четыре"
+      ],
+      "description": "Модель архитектурных диаграмм",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.adr",
+      "canonical": "ADR",
+      "aliases": [
+        "эй ди ар",
+        "а дэ эр",
+        "запись архитектурного решения"
+      ],
+      "description": "Architecture Decision Record",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.ddd",
+      "canonical": "DDD",
+      "aliases": [
+        "ди ди ди",
+        "предметно-ориентированное проектирование"
+      ],
+      "description": "Domain-Driven Design",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.cqrs",
+      "canonical": "CQRS",
+      "aliases": [
+        "си кью ар эс",
+        "разделение команд и запросов"
+      ],
+      "description": "Разделение моделей чтения и записи",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.event-sourcing",
+      "canonical": "Event Sourcing",
+      "aliases": [
+        "ивент сорсинг",
+        "восстановление состояния по событиям"
+      ],
+      "description": "Хранение состояния через события",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.solid",
+      "canonical": "SOLID",
+      "aliases": [
+        "солид",
+        "принципы солид"
+      ],
+      "description": "Принципы объектно-ориентированного проектирования",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.dry",
+      "canonical": "DRY",
+      "aliases": [
+        "драй",
+        "не повторяйся"
+      ],
+      "description": "Принцип устранения дублирования",
+      "enabled": true,
+      "priority": 80
+    },
+    {
+      "id": "tech.kiss",
+      "canonical": "KISS",
+      "aliases": [
+        "кисс",
+        "принцип кисс"
+      ],
+      "description": "Принцип простоты решения",
+      "enabled": true,
+      "priority": 75
+    },
+    {
+      "id": "tech.bpmn",
+      "canonical": "BPMN",
+      "aliases": [
+        "би пи эм эн",
+        "нотация моделирования бизнес-процессов",
+        "бэ пэ эм эн"
+      ],
+      "description": "Нотация моделирования процессов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.uml",
+      "canonical": "UML",
+      "aliases": [
+        "ю эм эл",
+        "унифицированный язык моделирования",
+        "юмл"
+      ],
+      "description": "Унифицированный язык моделирования",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.structurizr",
+      "canonical": "Structurizr",
+      "aliases": [
+        "стракчеризер",
+        "структурайзер",
+        "стракчурайзер"
+      ],
+      "description": "Инструмент архитектурных диаграмм C4",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.plantuml",
+      "canonical": "PlantUML",
+      "aliases": [
+        "плант ю эм эл",
+        "плант юмл"
+      ],
+      "description": "Текстовое описание диаграмм",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.mermaid",
+      "canonical": "Mermaid",
+      "aliases": [
+        "мермейд",
+        "мермэйд"
+      ],
+      "description": "Текстовое описание диаграмм",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.sequence-diagram",
+      "canonical": "Sequence Diagram",
+      "aliases": [
+        "сиквенс диаграмма",
+        "диаграмма последовательности",
+        "диаграмма последовательностей",
+        "секвенс диаграмма"
+      ],
+      "description": "Диаграмма последовательности взаимодействий",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.state-machine",
+      "canonical": "State Machine",
+      "aliases": [
+        "стейт машина",
+        "машина состояний",
+        "автомат состояний",
+        "стейт машин"
+      ],
+      "description": "Модель переходов между состояниями",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.rpc",
+      "canonical": "RPC",
+      "aliases": [
+        "ар пи си",
+        "удалённый вызов процедур"
+      ],
+      "description": "Удалённый вызов процедуры",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.ipc",
+      "canonical": "IPC",
+      "aliases": [
+        "ай пи си",
+        "межпроцессное взаимодействие"
+      ],
+      "description": "Межпроцессное взаимодействие",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.rest",
+      "canonical": "REST",
+      "aliases": [
+        "рест",
+        "рэст",
+        "рест архитектура"
+      ],
+      "description": "Архитектурный стиль взаимодействия по сети.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.graphql",
+      "canonical": "GraphQL",
+      "aliases": [
+        "графкьюэл",
+        "граф ку эл",
+        "граф кью эл"
+      ],
+      "description": "Язык запросов и подход к API.",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.websocket",
+      "canonical": "WebSocket",
+      "aliases": [
+        "вебсокет",
+        "веб сокет",
+        "вебсокеты"
+      ],
+      "description": "Протокол двусторонней связи поверх TCP.",
+      "enabled": true,
+      "priority": 100
+    },
+    {
+      "id": "tech.openapi-spec",
+      "canonical": "OpenAPI Specification",
+      "aliases": [
+        "опен апи спецификация",
+        "спецификация опен апи"
+      ],
+      "description": "Стандарт описания HTTP API",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.idempotency",
+      "canonical": "Idempotency",
+      "aliases": [
+        "идемпотентность",
+        "идемпотентный",
+        "идемпотентность операции"
+      ],
+      "description": "Повтор выполнения без изменения результата после первого применения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.saga",
+      "canonical": "Saga",
+      "aliases": [
+        "сага",
+        "паттерн сага"
+      ],
+      "description": "Паттерн распределённых транзакций",
+      "enabled": true,
+      "priority": 85
+    },
+    {
+      "id": "tech.outbox-pattern",
+      "canonical": "Outbox Pattern",
+      "aliases": [
+        "аутбокс",
+        "аутбокс паттерн",
+        "паттерн аутбокс"
+      ],
+      "description": "Надёжная публикация событий при изменении БД",
+      "enabled": true,
+      "priority": 90
+    },
+    {
+      "id": "tech.circuit-breaker",
+      "canonical": "Circuit Breaker",
+      "aliases": [
+        "сёркит брейкер",
+        "циркуит брейкер",
+        "автоматический выключатель",
+        "предохранитель",
+        "серкат брейкер"
+      ],
+      "description": "Паттерн ограничения неуспешных вызовов",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.retry",
+      "canonical": "Retry",
+      "aliases": [
+        "ретрай",
+        "ретраить",
+        "повторная попытка",
+        "ретраи",
+        "заретраить"
+      ],
+      "description": "Повторная попытка выполнения",
+      "enabled": true,
+      "priority": 95
+    },
+    {
+      "id": "tech.backoff",
+      "canonical": "Backoff",
+      "aliases": [
+        "бэкофф",
+        "бекоф",
+        "задержка перед повтором",
+        "бэкоф"
+      ],
+      "description": "Интервал задержки между попытками",
+      "enabled": true,
+      "priority": 90
+    }
+  ],
+  "projectId": null
+}
